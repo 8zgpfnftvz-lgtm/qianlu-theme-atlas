@@ -2887,6 +2887,7 @@ svg {
   box-shadow: -30px 0 90px rgba(0, 0, 0, 0.26);
   animation: sheet-in 320ms cubic-bezier(0.2, 0.78, 0.16, 1) both;
   overscroll-behavior: contain;
+  touch-action: pan-y;
 }
 
 @keyframes sheet-in {
@@ -3808,6 +3809,7 @@ svg {
   background: var(--surface);
   box-shadow: var(--shadow-lg);
   overscroll-behavior: contain;
+  touch-action: pan-y;
 }
 
 .stock-modal .close-btn {

@@ -187,13 +187,47 @@ for (const width of [320, 360, 390, 430]) {
     open: !document.querySelector('#stockModal').hidden,
     title: document.querySelector('#stockModalTitle')?.textContent || '',
     chart: Boolean(document.querySelector('.stock-line-chart')),
+    candles: document.querySelectorAll('.stock-line-chart rect').length,
+    wicks: document.querySelectorAll('.stock-line-chart line').length,
+    chartLabel: document.querySelector('.stock-line-chart')?.getAttribute('aria-label') || '',
     chartEmpty: Boolean(document.querySelector('.stock-chart-empty')),
     partners: document.querySelectorAll('.partner-item').length,
     overflow: document.documentElement.scrollWidth - innerWidth
   }))()`);
-  await evaluate(client, `document.querySelector('#stockModal [data-close="stock"]').click()`);
+  const swipeTriggered = await evaluate(client, `(() => {
+    try {
+      const el = document.querySelector('.stock-modal');
+      const makeTouch = (x, y) => new Touch({
+        identifier: 1, target: el, clientX: x, clientY: y,
+        screenX: x, screenY: y, pageX: x, pageY: y,
+        radiusX: 2, radiusY: 2, force: 1
+      });
+      const start = makeTouch(5, 240);
+      const move = makeTouch(130, 242);
+      el.dispatchEvent(new TouchEvent('touchstart', {
+        bubbles: true, cancelable: true, touches: [start], changedTouches: [start]
+      }));
+      el.dispatchEvent(new TouchEvent('touchmove', {
+        bubbles: true, cancelable: true, touches: [move], changedTouches: [move]
+      }));
+      el.dispatchEvent(new TouchEvent('touchend', {
+        bubbles: true, cancelable: true, touches: [], changedTouches: [move]
+      }));
+      return true;
+    } catch {
+      return false;
+    }
+  })()`);
+  await sleep(260);
+  const swipeClosed = await evaluate(client, `document.querySelector('#stockModal').hidden`);
+  if (!swipeClosed) {
+    await evaluate(client, `document.querySelector('#stockModal [data-close="stock"]').click()`);
+  }
   await evaluate(client, `document.querySelector('[data-close="detail"]').click()`);
-  results.push({ width, home, topbarAfterScroll, library, filtered, detail, stockDetail });
+  results.push({
+    width, home, topbarAfterScroll, library, filtered, detail,
+    stockDetail: { ...stockDetail, swipeTriggered, swipeClosed }
+  });
 }
 
 console.log(JSON.stringify(results, null, 2));

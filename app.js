@@ -964,41 +964,59 @@
       return '<div class="stock-chart-empty">日线数据暂不可用</div>';
     }
     const width = 640;
-    const height = 230;
-    const pad = { left: 42, right: 16, top: 18, bottom: 30 };
-    const values = rows.map((row) => row.close);
-    let min = Math.min(...values);
-    let max = Math.max(...values);
+    const height = 336;
+    const pad = { left: 46, right: 14, top: 16, bottom: 24 };
+    const priceBottom = 238;
+    const volumeTop = 258;
+    const volumeBottom = height - pad.bottom;
+    const highs = rows.map((row) => row.high);
+    const lows = rows.map((row) => row.low);
+    let min = Math.min(...lows);
+    let max = Math.max(...highs);
     const margin = (max - min) * 0.08 || max * 0.02 || 1;
     min -= margin;
     max += margin;
-    const x = (index) => pad.left + index / Math.max(rows.length - 1, 1) * (width - pad.left - pad.right);
-    const y = (value) => pad.top + (max - value) / (max - min) * (height - pad.top - pad.bottom);
-    const line = rows.map((row, index) => `${index ? "L" : "M"}${x(index).toFixed(1)},${y(row.close).toFixed(1)}`).join(" ");
-    const area = `${line} L${x(rows.length - 1).toFixed(1)},${height - pad.bottom} L${x(0).toFixed(1)},${height - pad.bottom} Z`;
-    const rising = rows[rows.length - 1].close >= rows[0].close;
-    const color = rising ? "var(--up)" : "var(--down)";
+    const plotWidth = width - pad.left - pad.right;
+    const step = plotWidth / rows.length;
+    const bodyWidth = Math.max(2, Math.min(7, step * 0.58));
+    const x = (index) => pad.left + (index + 0.5) * step;
+    const y = (value) => pad.top + (max - value) / (max - min) * (priceBottom - pad.top);
+    const maxVolume = Math.max(...rows.map((row) => row.volume), 1);
+    const candles = rows.map((row, index) => {
+      const color = row.close >= row.open ? "var(--up)" : "var(--down)";
+      const xCenter = x(index);
+      const openY = y(row.open);
+      const closeY = y(row.close);
+      const bodyY = Math.min(openY, closeY);
+      const bodyHeight = Math.max(1.2, Math.abs(closeY - openY));
+      const volumeHeight = row.volume / maxVolume * (volumeBottom - volumeTop);
+      return `
+        <line x1="${xCenter.toFixed(1)}" y1="${y(row.high).toFixed(1)}"
+          x2="${xCenter.toFixed(1)}" y2="${y(row.low).toFixed(1)}"
+          stroke="${color}" stroke-width="1"></line>
+        <rect x="${(xCenter - bodyWidth / 2).toFixed(1)}" y="${bodyY.toFixed(1)}"
+          width="${bodyWidth.toFixed(1)}" height="${bodyHeight.toFixed(1)}"
+          rx="0.6" fill="${color}"></rect>
+        <rect x="${(xCenter - bodyWidth / 2).toFixed(1)}"
+          y="${(volumeBottom - volumeHeight).toFixed(1)}"
+          width="${bodyWidth.toFixed(1)}" height="${volumeHeight.toFixed(1)}"
+          fill="${color}" opacity="0.58"></rect>
+      `;
+    }).join("");
     const labelIndexes = [...new Set([0, Math.floor((rows.length - 1) / 2), rows.length - 1])];
     return `
       <svg class="stock-line-chart" viewBox="0 0 ${width} ${height}" role="img"
-        aria-label="近60个交易日收盘价走势">
-        <defs>
-          <linearGradient id="stockArea" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stop-color="${color}" stop-opacity="0.2"/>
-            <stop offset="1" stop-color="${color}" stop-opacity="0"/>
-          </linearGradient>
-        </defs>
-        <path d="${area}" fill="url(#stockArea)"></path>
-        <path d="${line}" fill="none" stroke="${color}" stroke-width="2.2"
-          stroke-linecap="round" stroke-linejoin="round"></path>
-        <circle cx="${x(rows.length - 1)}" cy="${y(rows[rows.length - 1].close)}"
-          r="4" fill="${color}"></circle>
-        <line x1="${pad.left}" y1="${height - pad.bottom}" x2="${width - pad.right}"
-          y2="${height - pad.bottom}" stroke="var(--line)"></line>
+        aria-label="近60个交易日K线与成交量">
+        <line x1="${pad.left}" y1="${priceBottom}" x2="${width - pad.right}"
+          y2="${priceBottom}" stroke="var(--line)"></line>
+        <line x1="${pad.left}" y1="${volumeTop - 7}" x2="${width - pad.right}"
+          y2="${volumeTop - 7}" stroke="var(--line)"></line>
+        ${candles}
         <text x="4" y="${pad.top + 5}" class="chart-axis">${max.toFixed(2)}</text>
-        <text x="4" y="${height - pad.bottom}" class="chart-axis">${min.toFixed(2)}</text>
+        <text x="4" y="${priceBottom}" class="chart-axis">${min.toFixed(2)}</text>
+        <text x="4" y="${volumeTop + 7}" class="chart-axis">VOL</text>
         ${labelIndexes.map((index) => `
-          <text x="${x(index)}" y="${height - 9}" class="chart-axis"
+          <text x="${x(index)}" y="${height - 7}" class="chart-axis"
             text-anchor="${index === 0 ? "start" : index === rows.length - 1 ? "end" : "middle"}">
             ${escapeHtml(rows[index].date.slice(5))}
           </text>
@@ -1024,8 +1042,8 @@
       <div class="stock-modal-body">
         <section>
           <div class="stock-section-head">
-            <h3>近60日走势</h3>
-            <span>前复权日线</span>
+            <h3>近60日K线与成交量</h3>
+            <span>前复权日线 · 红涨绿跌</span>
           </div>
           <div id="stockChart" class="stock-chart">正在加载日线…</div>
         </section>
@@ -1064,6 +1082,64 @@
     }
   }
 
+  function bindEdgeSwipe(element, closeFn) {
+    if (!element) return;
+    let tracking = false;
+    let startX = 0;
+    let startY = 0;
+    let direction = 0;
+
+    element.addEventListener("touchstart", (event) => {
+      if (event.touches.length !== 1) return;
+      const touch = event.touches[0];
+      const width = window.innerWidth;
+      const fromLeft = touch.clientX <= 28;
+      const fromRight = touch.clientX >= width - 28;
+      if (!fromLeft && !fromRight) return;
+      tracking = true;
+      direction = fromLeft ? 1 : -1;
+      startX = touch.clientX;
+      startY = touch.clientY;
+      element.style.transition = "none";
+    }, { passive: true });
+
+    element.addEventListener("touchmove", (event) => {
+      if (!tracking || event.touches.length !== 1) return;
+      const touch = event.touches[0];
+      const dx = (touch.clientX - startX) * direction;
+      const dy = touch.clientY - startY;
+      if (dx > 6 && Math.abs(dx) > Math.abs(dy)) {
+        event.preventDefault();
+        const translate = Math.max(0, dx) * direction;
+        element.style.transform = `translateX(${translate}px)`;
+        element.style.opacity = String(Math.max(0.55, 1 - Math.max(0, dx) / 420));
+      }
+    }, { passive: false });
+
+    const finish = (event) => {
+      if (!tracking) return;
+      tracking = false;
+      const touch = event.changedTouches?.[0];
+      const dx = touch ? (touch.clientX - startX) * direction : 0;
+      element.style.transition = "transform 180ms ease, opacity 180ms ease";
+      if (dx >= 70) {
+        element.style.transform = `translateX(${direction * window.innerWidth}px)`;
+        element.style.opacity = "0";
+        setTimeout(() => {
+          closeFn();
+          element.style.transition = "";
+          element.style.transform = "";
+          element.style.opacity = "";
+        }, 150);
+      } else {
+        element.style.transform = "";
+        element.style.opacity = "";
+      }
+    };
+    element.addEventListener("touchend", finish, { passive: true });
+    element.addEventListener("touchcancel", finish, { passive: true });
+  }
+
   let toastTimer = 0;
   function toast(message) {
     clearTimeout(toastTimer);
@@ -1091,6 +1167,9 @@
   }
 
   function bindEvents() {
+    bindEdgeSwipe($(".stock-modal"), closeStock);
+    bindEdgeSwipe($(".detail-sheet"), closeDetail);
+
     document.addEventListener("click", (event) => {
       const viewButton = event.target.closest("[data-view]");
       if (viewButton) {
