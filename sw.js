@@ -1,5 +1,5 @@
 /* 潜庐题材库 · offline shell */
-const CACHE_VERSION = "qianlu-theme-mindmap-v20261206-5";
+const CACHE_VERSION = "qianlu-theme-icon-v20261206-6";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -12,6 +12,7 @@ const APP_SHELL = [
   "./icon-192.png",
   "./icon-512.png",
   "./icon-maskable-512.png",
+  "./icon-source.svg",
 ];
 
 self.addEventListener("install", (event) => {
