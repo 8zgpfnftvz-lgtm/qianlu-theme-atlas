@@ -246,7 +246,7 @@
     const featuredCount = themes.filter((theme) => theme.featured).length;
     const stats = [
       { label: "题材条目", value: themes.length, sub: "编辑分类" },
-      { label: "关联标的", value: stocks.length, sub: "核心候选 + 盘面样本" },
+      { label: "关联标的", value: stocks.length, sub: "核心候选 + 历史涨停" },
       { label: "公开催化", value: events.length, sub: "标题级核验" },
       { label: "重点题材", value: featuredCount, sub: "持续跟踪" },
     ];
@@ -519,7 +519,7 @@
         <span class="card-footer">
           <span class="card-metrics">
             <span><b>${theme.metrics.coreCandidates || 0}</b>核心</span>
-            <span><b>${theme.metrics.uniqueStocks}</b>盘面</span>
+            <span><b>${theme.metrics.uniqueStocks}</b>历史涨停</span>
             <span><b>${theme.metrics.heat}</b>热度</span>
           </span>
           <span class="card-arrow">↗</span>
@@ -687,9 +687,29 @@
     `;
   }
 
+  function historicalStockRowsTemplate(stocks) {
+    return `
+      <div class="stock-list">
+        ${stocks.map((stock) => `
+          <div class="stock-row">
+            <span class="stock-name">
+              <strong>${escapeHtml(stock.name)}</strong>
+              <small>${escapeHtml(stock.code)}</small>
+            </span>
+            <span class="board-pill">${stock.latestBoard ? `${stock.latestBoard}板` : "历史"}</span>
+            <span class="stock-reason">${escapeHtml(stock.latestReason || stock.primaryTheme || "历史涨停样本")}</span>
+            <time class="stock-date">${escapeHtml(formatShortDate(stock.lastSeen))}</time>
+          </div>
+        `).join("")}
+      </div>
+    `;
+  }
+
   function detailTemplate(theme) {
     const category = categoryById(theme.category);
     const saved = state.bookmarks.has(theme.id);
+    const visibleStocks = theme.stocks.slice(0, 12);
+    const remainingStocks = theme.stocks.slice(12);
     return `
       <section class="detail-hero">
         <span class="detail-category">${escapeHtml(category?.name || "题材")}</span>
@@ -706,22 +726,22 @@
       </section>
       <div class="detail-metrics">
         <div class="detail-metric">
-          <span>样本热度</span>
+          <span>历史热度</span>
           <strong>${theme.metrics.heat}</strong>
-          <small>相对编辑排序</small>
+          <small>历史样本相对排序</small>
         </div>
         <div class="detail-metric">
-          <span>核心 / 盘面</span>
+          <span>核心 / 历史</span>
           <strong>${theme.metrics.coreCandidates || 0} / ${theme.metrics.uniqueStocks}</strong>
-          <small>候选池 / 涨停样本</small>
+          <small>候选池 / 历史涨停</small>
         </div>
         <div class="detail-metric">
-          <span>近30日样本</span>
+          <span>近30日历史</span>
           <strong>${theme.metrics.recent30Appearances}</strong>
-          <small>首板出现次数</small>
+          <small>历史首板出现次数</small>
         </div>
         <div class="detail-metric">
-          <span>公开催化</span>
+          <span>历史催化</span>
           <strong>${theme.eventCount}</strong>
           <small>韭研公开页</small>
         </div>
@@ -754,23 +774,17 @@
 
         <section class="detail-section">
           <div class="detail-section-head">
-            <h2>盘面涨停样本</h2>
-            <span>样本 ${formatShortDate(state.data.meta.historyStart)}—${formatShortDate(state.data.meta.historyEnd)}</span>
+            <h2>历史涨停样本</h2>
+            <span>${theme.stocks.length} 只 · ${formatShortDate(state.data.meta.historyStart)}—${formatShortDate(state.data.meta.historyEnd)}</span>
           </div>
           ${theme.stocks.length ? `
-            <div class="stock-list">
-              ${theme.stocks.slice(0, 14).map((stock) => `
-                <div class="stock-row">
-                  <span class="stock-name">
-                    <strong>${escapeHtml(stock.name)}</strong>
-                    <small>${escapeHtml(stock.code)}</small>
-                  </span>
-                  <span class="board-pill">${stock.latestBoard ? `${stock.latestBoard}板` : "线索"}</span>
-                  <span class="stock-reason">${escapeHtml(stock.latestReason || stock.primaryTheme || "公开题材样本")}</span>
-                  <time class="stock-date">${escapeHtml(formatShortDate(stock.lastSeen))}</time>
-                </div>
-              `).join("")}
-            </div>
+            ${historicalStockRowsTemplate(visibleStocks)}
+            ${remainingStocks.length ? `
+              <details class="stock-list-more">
+                <summary>展开全部 ${theme.stocks.length} 只历史涨停样本</summary>
+                ${historicalStockRowsTemplate(remainingStocks)}
+              </details>
+            ` : ""}
           ` : '<div class="no-data">暂无股票样本</div>'}
         </section>
 

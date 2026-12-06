@@ -1,5 +1,5 @@
 /* 潜庐题材库 · offline shell */
-const CACHE_VERSION = "qianlu-theme-kline-volume-v20261206-23";
+const CACHE_VERSION = "qianlu-theme-history-full-v20261206-24";
 const APP_SHELL = [
   "./",
   "./index.html",

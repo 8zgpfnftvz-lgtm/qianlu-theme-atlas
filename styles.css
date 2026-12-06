@@ -3448,6 +3448,36 @@ svg {
   background: var(--surface-soft);
 }
 
+.stock-list-more {
+  margin-top: 7px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface-soft);
+}
+
+.stock-list-more > summary {
+  padding: 11px 13px;
+  color: var(--accent);
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 650;
+  list-style: none;
+}
+
+.stock-list-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+.stock-list-more[open] > summary {
+  border-bottom: 1px solid var(--line);
+}
+
+.stock-list-more .stock-list {
+  border: 0;
+  border-radius: 0 0 11px 11px;
+  background: var(--surface);
+}
+
 .stock-row {
   display: grid;
   grid-template-columns: minmax(115px, 0.8fr) 65px minmax(0, 1.8fr) 72px;
@@ -5912,6 +5942,12 @@ svg {
   .stock-row {
     min-height: 58px;
     padding: 9px 10px;
+  }
+
+  .stock-list-more > summary {
+    min-height: 42px;
+    padding: 11px 12px;
+    font-size: 11.5px;
   }
 
   .stock-name strong {

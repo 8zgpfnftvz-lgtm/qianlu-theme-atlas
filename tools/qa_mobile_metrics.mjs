@@ -178,6 +178,9 @@ for (const width of [320, 360, 390, 430]) {
       coreCodes: document.querySelectorAll('.core-map-node small').length,
       briefLines: document.querySelectorAll('.detail-brief p').length,
       sections: [...document.querySelectorAll('.detail-section h2')].map((item) => item.textContent),
+      historicalRows: document.querySelectorAll('.stock-list .stock-row').length,
+      hasMoreHistory: Boolean(document.querySelector('.stock-list-more')),
+      moreHistoryText: document.querySelector('.stock-list-more > summary')?.textContent || '',
       stockRow: rect('.stock-row')
     };
   })()`);
