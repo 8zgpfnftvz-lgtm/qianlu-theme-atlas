@@ -3,7 +3,7 @@
   "short_name": "题材库",
   "description": "按事件、产业链和标的线索浏览 A 股题材，并支持离线安装。",
   "id": "./",
-  "start_url": "./#home",
+  "start_url": "./#library",
   "scope": "./",
   "display": "standalone",
   "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],

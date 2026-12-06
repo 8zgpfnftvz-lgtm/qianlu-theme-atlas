@@ -36,17 +36,64 @@ if not LIANBAN_FILE.exists():
     LIANBAN_FILE = WORKSPACE / "连板统计PWA-flat" / "lianban_snapshot.json"
 
 
+DIRECTIONS = [
+    {
+        "id": "ai-optics",
+        "name": "AI算力与光互连",
+        "short": "AI算力",
+        "themeIds": ["ai-compute", "optical-link", "advanced-pcb", "semiconductor"],
+    },
+    {
+        "id": "robotics",
+        "name": "人形机器人",
+        "short": "机器人",
+        "themeIds": ["robotics"],
+    },
+    {
+        "id": "space",
+        "name": "商业航天",
+        "short": "航天",
+        "themeIds": ["commercial-space"],
+    },
+    {
+        "id": "fusion",
+        "name": "可控核聚变",
+        "short": "核聚变",
+        "themeIds": ["fusion"],
+    },
+    {
+        "id": "new-storage",
+        "name": "固态电池与储能",
+        "short": "储能",
+        "themeIds": ["solid-state-battery", "renewables"],
+    },
+    {
+        "id": "edge-ai",
+        "name": "AI端侧与智能终端",
+        "short": "AI端侧",
+        "themeIds": ["ai-edge", "optical", "media-ai"],
+    },
+    {
+        "id": "other",
+        "name": "其他轮动",
+        "short": "其他",
+        "themeIds": [],
+    },
+]
+
 CATEGORIES = [
     {"id": "all", "name": "全部", "short": "全部"},
-    {"id": "ai", "name": "AI与算力", "short": "AI"},
-    {"id": "chip", "name": "半导体硬件", "short": "芯片"},
-    {"id": "manufacturing", "name": "高端制造", "short": "制造"},
-    {"id": "energy", "name": "能源与电力", "short": "能源"},
-    {"id": "health", "name": "医药医疗", "short": "医药"},
-    {"id": "consumer", "name": "消费与传媒", "short": "消费"},
-    {"id": "cycle", "name": "周期与资源", "short": "周期"},
-    {"id": "event", "name": "事件与资本", "short": "事件"},
+    *[
+        {"id": direction["id"], "name": direction["name"], "short": direction["short"]}
+        for direction in DIRECTIONS
+    ],
 ]
+
+THEME_TO_DIRECTION = {
+    theme_id: direction["id"]
+    for direction in DIRECTIONS
+    for theme_id in direction["themeIds"]
+}
 
 
 # Editorial taxonomy inspired by public Jiuyan navigation (异动 / 产业库 /
@@ -402,49 +449,24 @@ THEME_CONFIG: list[dict[str, Any]] = [
         "watch": ["市场成交额", "并购进展", "政策口径"],
         "tags": ["大金融", "并购"],
     },
-    {
-        "id": "resources",
-        "name": "资源与周期品",
-        "category": "cycle",
-        "aliases": ["稀有金属", "煤炭开采", "航运港口", "化学原料"],
-        "summary": "商品价格、供需错配和运价是最直接变量。需要辨别价格上涨能否传导至相关公司的利润。",
-        "chain": [
-            ("上游", "矿产与能源", "基础化工"),
-            ("中游", "冶炼", "运输", "加工"),
-            ("下游", "制造", "出口", "基建"),
-        ],
-        "watch": ["商品价格", "库存", "运价与成本"],
-        "tags": ["资源", "涨价链"],
-    },
-    {
-        "id": "corporate-action",
-        "name": "控制权变更",
-        "category": "event",
-        "aliases": ["控制权变更"],
-        "summary": "控制权变化提供资产注入和业务转型预期，但预期本身不是已发生事实。必须核对交易进度、受让方背景和监管风险。",
-        "chain": [
-            ("事件", "股权转让", "表决权安排"),
-            ("验证", "受让方背景", "资金来源"),
-            ("后续", "资产注入", "业务转型"),
-        ],
-        "watch": ["交易完成条件", "受让方产业背景", "后续公告"],
-        "tags": ["资本事件", "高风险"],
-    },
-    {
-        "id": "earnings",
-        "name": "业绩预增",
-        "category": "event",
-        "aliases": ["中报预增"],
-        "summary": "业绩线索需要用公告口径核对，包括是否为一次性收益、低基数或资产处置。持续经营改善与短期利润跳升不是一回事。",
-        "chain": [
-            ("事件", "业绩预告", "订单增长"),
-            ("验证", "扣非利润", "现金流"),
-            ("跟踪", "下一季度兑现"),
-        ],
-        "watch": ["扣非质量", "同比基数", "现金流"],
-        "tags": ["业绩", "事件"],
-    },
 ]
+
+KNOWN_THEME_ALIASES = {
+    alias
+    for config in THEME_CONFIG
+    for alias in config.get("aliases") or []
+}
+
+GENERIC_THEME_LABELS = {
+    "控制权变更",
+    "控制权变更预期",
+    "中报预增",
+    "三季报预增",
+    "年报预增",
+    "一季报预增",
+    "业绩预增",
+    "扭亏",
+}
 
 
 EVENTS = [
@@ -718,14 +740,24 @@ def load_history() -> tuple[dict[str, Any], dict[str, dict[str, Any]], dict[str,
                 },
             )
             item["name"] = name
-            if theme:
-                item["themes"][theme] += 1
+            reason_tokens = {
+                clean_name(token)
+                for token in re.split(r"[+＋;；,，、]", reason)
+                if clean_name(token)
+            }
+            labels = {
+                label
+                for label in ({theme} | reason_tokens)
+                if label in KNOWN_THEME_ALIASES and label not in GENERIC_THEME_LABELS
+            }
+            for label in labels:
+                item["themes"][label] += 1
             if reason:
                 item["reasons"][reason] += 1
             item["dates"].append(day)
             item["change"] = str(row.get("change") or "")
-            if theme:
-                theme_days[theme].append(day)
+            for label in labels:
+                theme_days[label].append(day)
 
     for item in stock_index.values():
         item["dates"] = sorted(set(item["dates"]))
@@ -1013,6 +1045,8 @@ def build_bundle() -> dict[str, Any]:
         )
         for config in THEME_CONFIG
     ]
+    for theme in themes:
+        theme["category"] = THEME_TO_DIRECTION.get(theme["id"], "other")
     normalize_heat(themes)
     themes.sort(
         key=lambda row: (

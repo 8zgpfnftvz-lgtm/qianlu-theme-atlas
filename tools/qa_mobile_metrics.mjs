@@ -173,6 +173,8 @@ for (const width of [320, 360, 390, 430]) {
       coreNode: rect('.core-map-node'),
       coreGroups: document.querySelectorAll('.core-map-group').length,
       coreNodes: document.querySelectorAll('.core-map-node').length,
+      briefLines: document.querySelectorAll('.detail-brief p').length,
+      sections: [...document.querySelectorAll('.detail-section h2')].map((item) => item.textContent),
       stockRow: rect('.stock-row')
     };
   })()`);

@@ -2948,6 +2948,28 @@ svg {
   gap: 8px;
 }
 
+.detail-brief {
+  display: grid;
+  gap: 7px;
+  padding: 1px 0 1px 12px;
+  border-left: 2px solid color-mix(in srgb, var(--jade) 45%, var(--line));
+}
+
+.detail-brief p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 10.5px;
+  line-height: 1.7;
+}
+
+.detail-brief b {
+  display: inline-block;
+  min-width: 55px;
+  margin-right: 5px;
+  color: var(--jade);
+  font-size: 9.5px;
+}
+
 .chain-mini-row {
   display: grid;
   grid-template-columns: 53px minmax(0, 1fr);
@@ -3827,7 +3849,7 @@ svg {
     bottom: calc(8px + env(safe-area-inset-bottom, 0px));
     left: 10px;
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     height: 61px;
     padding: 6px;
     border: 1px solid rgba(255, 255, 255, 0.1);
@@ -5352,6 +5374,19 @@ svg {
   .chain-mini-row {
     grid-template-columns: 54px minmax(0, 1fr);
     padding: 12px;
+  }
+
+  .detail-brief {
+    padding-left: 11px;
+  }
+
+  .detail-brief p {
+    font-size: 12px;
+  }
+
+  .detail-brief b {
+    min-width: 58px;
+    font-size: 10.5px;
   }
 
   .chain-mini-row > strong,

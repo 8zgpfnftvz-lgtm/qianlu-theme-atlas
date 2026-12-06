@@ -3,23 +3,21 @@
 
   const DATA_URL = "data/themes.json";
   const BOOKMARK_KEY = "qianlu-theme-bookmarks-v1";
-  const VALID_VIEWS = new Set(["home", "library", "chain", "events", "bookmarks"]);
+  const VALID_VIEWS = new Set(["home", "library", "events", "bookmarks"]);
   const VIEW_TITLES = {
     home: "潜庐 · 题材库",
     library: "题材库 · 潜庐",
-    chain: "产业链 · 潜庐题材库",
     events: "催化时间轴 · 潜庐题材库",
     bookmarks: "收藏 · 潜庐题材库",
   };
 
   const state = {
     data: null,
-    view: "home",
+    view: "library",
     category: "all",
     query: "",
     sort: "heat",
     libraryLayout: loadLibraryLayout(),
-    chainTheme: "",
     bookmarks: loadBookmarks(),
     installPrompt: null,
   };
@@ -58,9 +56,6 @@
       "themeGrid",
       "libraryEmpty",
       "clearSearchBtn",
-      "chainPicker",
-      "chainStage",
-      "chainDirectory",
       "eventTimeline",
       "bookmarkGrid",
       "bookmarkCount",
@@ -225,7 +220,6 @@
     renderHome();
     renderLibrarySearch();
     renderLibrary();
-    renderChain();
     renderEvents();
     renderBookmarks();
     updateBookmarkChrome();
@@ -367,6 +361,10 @@
     ].filter(Boolean).join(" · ");
     els.libraryEmpty.hidden = themes.length > 0;
     const showMindmap = state.libraryLayout === "mindmap";
+    els.librarySearchWrap.hidden = showMindmap;
+    els.categoryFilters.hidden = showMindmap;
+    const sortControl = $(".sort-control");
+    if (sortControl) sortControl.hidden = showMindmap;
     els.themeMindmap.hidden = themes.length === 0 || !showMindmap;
     els.themeGrid.hidden = themes.length === 0 || showMindmap;
     els.themeGrid.innerHTML = themes.map((theme) => themeCardTemplate(theme)).join("");
@@ -385,7 +383,7 @@
     const rootMode = state.category === "all" && !state.query;
     const rootTitle = rootMode ? "题材库" : state.query ? "搜索结果" : category?.name || "题材库";
     const rootSub = rootMode
-      ? `${themes.length} 个题材 · ${state.data.categories.length - 1} 个方向`
+      ? `${themes.length} 个题材 · ${state.data.categories.filter((item) => item.id !== "all" && item.id !== "other").length} 个重点方向`
       : `${themes.length} 个匹配题材`;
     const accents = ["var(--accent)", "var(--jade)", "var(--gold)", "#617ed1", "#b2657d", "#4f8b76"];
     const categories = state.data.categories
@@ -476,58 +474,6 @@
         </span>
       </button>
     `;
-  }
-
-  function renderChain() {
-    const chainThemes = state.data.themes
-      .filter((theme) => theme.chain?.length)
-      .sort((a, b) => b.metrics.heat - a.metrics.heat);
-    if (!state.chainTheme || !chainThemes.some((theme) => theme.id === state.chainTheme)) {
-      state.chainTheme = chainThemes[0]?.id || "";
-    }
-    els.chainPicker.innerHTML = chainThemes.map((theme) => `
-      <button type="button" data-chain-theme="${escapeHtml(theme.id)}"
-        class="${state.chainTheme === theme.id ? "is-active" : ""}">
-        ${escapeHtml(theme.name)}
-      </button>
-    `).join("");
-
-    const selected = themeById(state.chainTheme);
-    if (!selected) {
-      els.chainStage.innerHTML = '<div class="no-data">暂无产业链数据</div>';
-    } else {
-      els.chainStage.innerHTML = `
-        <div class="chain-stage-head">
-          <div>
-            <p class="eyebrow">SELECTED CHAIN</p>
-            <h2>${escapeHtml(selected.name)}</h2>
-            <p>${escapeHtml(selected.summary)}</p>
-          </div>
-          <button type="button" data-theme="${escapeHtml(selected.id)}">打开题材卡 ↗</button>
-        </div>
-        ${selected.chain.map((stage, index) => `
-          <div class="chain-column">
-            <span>STAGE ${String(index + 1).padStart(2, "0")}</span>
-            <h3>${escapeHtml(stage.stage)}</h3>
-            <div class="chain-items">
-              ${stage.items.map((item) => `<span>${escapeHtml(item)}</span>`).join("")}
-            </div>
-            ${index < selected.chain.length - 1 ? '<i class="chain-connector" aria-hidden="true">→</i>' : ""}
-          </div>
-        `).join("")}
-      `;
-    }
-
-    els.chainDirectory.innerHTML = chainThemes.map((theme) => {
-      const middle = theme.chain[1]?.items || theme.chain[0]?.items || [];
-      return `
-        <button class="chain-row" type="button" data-theme="${escapeHtml(theme.id)}">
-          <strong>${escapeHtml(theme.name)}</strong>
-          <span>${escapeHtml(middle.join(" · "))}</span>
-          <i>↗</i>
-        </button>
-      `;
-    }).join("");
   }
 
   function renderEvents() {
@@ -688,8 +634,6 @@
   function detailTemplate(theme) {
     const category = categoryById(theme.category);
     const saved = state.bookmarks.has(theme.id);
-    const series = theme.metrics.series || [];
-    const recentSeries = series.slice(-6);
     return `
       <section class="detail-hero">
         <span class="detail-category">${escapeHtml(category?.name || "题材")}</span>
@@ -729,31 +673,15 @@
       <div class="detail-body">
         <section class="detail-section">
           <div class="detail-section-head">
-            <h2>产业链框架</h2>
-            <span>研究路径 · 非业务认定</span>
+            <h2>一句话框架</h2>
+            <span>产业路径 + 核心验证</span>
           </div>
-          <div class="chain-mini">
-            ${theme.chain.map((stage) => `
-              <div class="chain-mini-row">
-                <strong>${escapeHtml(stage.stage)}</strong>
-                <div>${stage.items.map((item) => `<span>${escapeHtml(item)}</span>`).join("")}</div>
-              </div>
-            `).join("")}
-          </div>
-        </section>
-
-        <section class="detail-section">
-          <div class="detail-section-head">
-            <h2>继续验证什么</h2>
-            <span>证据优先级从高到低</span>
-          </div>
-          <div class="watch-list">
-            ${theme.watch.map((item, index) => `
-              <div class="watch-card">
-                <span>0${index + 1}</span>
-                <p>${escapeHtml(item)}</p>
-              </div>
-            `).join("")}
+          <div class="detail-brief">
+            <p>
+              <b>产业链</b>
+              ${theme.chain.map((stage) => `${escapeHtml(stage.stage)}：${escapeHtml(stage.items.join(" / "))}`).join(" → ")}
+            </p>
+            <p><b>验证点</b>${theme.watch.map(escapeHtml).join("、")}</p>
           </div>
         </section>
 
@@ -808,20 +736,6 @@
           ` : '<div class="no-data">近期公开页暂无该题材的可追溯标题线索</div>'}
         </section>
 
-        <section class="detail-section">
-          <div class="detail-section-head">
-            <h2>近期样本曲线</h2>
-            <span>周度首板出现次数</span>
-          </div>
-          <div class="watch-list">
-            ${recentSeries.map((point) => `
-              <div class="watch-card">
-                <span>${escapeHtml(formatShortDate(point.week))}</span>
-                <p>样本出现 ${point.count} 次</p>
-              </div>
-            `).join("") || '<div class="no-data">本题材主要来自公开事件线索，暂无历史首板别名样本</div>'}
-          </div>
-        </section>
       </div>
     `;
   }
@@ -956,7 +870,7 @@
       openTheme(id, { hash: false });
       return;
     }
-    const view = VALID_VIEWS.has(raw) ? raw : "home";
+    const view = VALID_VIEWS.has(raw) ? raw : "library";
     switchView(view, { hash: false, scroll: false });
   }
 
@@ -993,13 +907,6 @@
         state.category = categoryButton.dataset.category;
         if (state.view !== "library") switchView("library");
         renderLibrary();
-        return;
-      }
-
-      const chainButton = event.target.closest("[data-chain-theme]");
-      if (chainButton) {
-        state.chainTheme = chainButton.dataset.chainTheme;
-        renderChain();
         return;
       }
 
