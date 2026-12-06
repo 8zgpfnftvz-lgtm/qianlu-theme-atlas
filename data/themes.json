@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "潜庐题材库",
-    "generatedAt": "2026-12-06T14:25:25+08:00",
+    "generatedAt": "2026-12-06T14:37:04+08:00",
     "historyStart": "2026-01-05",
     "historyEnd": "2026-12-04",
     "historyDays": 215,
@@ -23,7 +23,7 @@
       "id": "all",
       "name": "全部",
       "short": "全部",
-      "count": 24
+      "count": 26
     },
     {
       "id": "ai-optics",
@@ -53,7 +53,7 @@
       "id": "new-storage",
       "name": "固态电池与储能",
       "short": "储能",
-      "count": 2
+      "count": 4
     },
     {
       "id": "edge-ai",
@@ -241,7 +241,7 @@
         {
           "code": "002845",
           "name": "同兴达",
-          "primaryTheme": "芯片",
+          "primaryTheme": "机器人概念",
           "appearances": 5,
           "lastSeen": "2026-11-19",
           "latestReason": "MicroLED+芯片+机器人概念",
@@ -3325,7 +3325,7 @@
         {
           "code": "603650",
           "name": "彤程新材",
-          "primaryTheme": "芯片",
+          "primaryTheme": "光刻机",
           "appearances": 6,
           "lastSeen": "2026-09-09",
           "latestReason": "光刻机+芯片+国产替代",
@@ -4223,7 +4223,7 @@
         {
           "code": "600171",
           "name": "上海贝岭",
-          "primaryTheme": "光通信",
+          "primaryTheme": "存储芯片",
           "appearances": 3,
           "lastSeen": "2026-12-04",
           "latestReason": "智能电网",
@@ -4314,7 +4314,7 @@
         {
           "code": "002414",
           "name": "高德红外",
-          "primaryTheme": "芯片",
+          "primaryTheme": "商业航天",
           "appearances": 3,
           "lastSeen": "2026-11-23",
           "latestReason": "商业航天+车载红外+芯片",
@@ -4483,7 +4483,7 @@
         {
           "code": "002845",
           "name": "同兴达",
-          "primaryTheme": "芯片",
+          "primaryTheme": "机器人概念",
           "appearances": 5,
           "lastSeen": "2026-11-19",
           "latestReason": "MicroLED+芯片+机器人概念",
@@ -6336,7 +6336,7 @@
         {
           "code": "600171",
           "name": "上海贝岭",
-          "primaryTheme": "光通信",
+          "primaryTheme": "存储芯片",
           "appearances": 3,
           "lastSeen": "2026-12-04",
           "latestReason": "智能电网",
@@ -6952,7 +6952,7 @@
       "metrics": {
         "sampleAppearances": 1095,
         "uniqueStocks": 172,
-        "coreCandidates": 30,
+        "coreCandidates": 25,
         "recent30Appearances": 32,
         "series": [
           {
@@ -7671,76 +7671,6 @@
           "observed": false,
           "appearances": 0,
           "lastSeen": "",
-          "latestBoard": 0
-        },
-        {
-          "name": "均胜电子",
-          "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "BMS与PACK",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / BMS与PACK",
-          "evidence": "产业核心候选",
-          "verification": "待公告与收入占比核验",
-          "observed": true,
-          "appearances": 6,
-          "lastSeen": "2026-11-04",
-          "latestBoard": 0
-        },
-        {
-          "name": "德赛电池",
-          "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "BMS与PACK",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / BMS与PACK",
-          "evidence": "产业核心候选",
-          "verification": "待公告与收入占比核验",
-          "observed": false,
-          "appearances": 0,
-          "lastSeen": "",
-          "latestBoard": 0
-        },
-        {
-          "name": "欣旺达",
-          "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "BMS与PACK",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / BMS与PACK",
-          "evidence": "产业核心候选",
-          "verification": "待公告与收入占比核验",
-          "observed": true,
-          "appearances": 1,
-          "lastSeen": "2026-04-10",
-          "latestBoard": 0
-        },
-        {
-          "name": "星云股份",
-          "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "电池安全检测",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / 电池安全检测",
-          "evidence": "产业核心候选",
-          "verification": "待公告与收入占比核验",
-          "observed": false,
-          "appearances": 0,
-          "lastSeen": "",
-          "latestBoard": 0
-        },
-        {
-          "name": "杭可科技",
-          "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "电池安全检测",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / 电池安全检测",
-          "evidence": "产业核心候选",
-          "verification": "待公告与收入占比核验",
-          "observed": true,
-          "appearances": 1,
-          "lastSeen": "2026-05-28",
           "latestBoard": 0
         }
       ],
@@ -8615,7 +8545,9 @@
         "AI智能体",
         "AI应用",
         "AI营销",
+        "广告营销",
         "影视院线",
+        "文化传媒",
         "短剧游戏",
         "游戏",
         "出版业"
@@ -8658,18 +8590,18 @@
       ],
       "featured": false,
       "metrics": {
-        "sampleAppearances": 1599,
-        "uniqueStocks": 292,
-        "coreCandidates": 11,
-        "recent30Appearances": 114,
+        "sampleAppearances": 1611,
+        "uniqueStocks": 297,
+        "coreCandidates": 32,
+        "recent30Appearances": 115,
         "series": [
           {
             "week": "2026-09-14",
-            "count": 29
+            "count": 31
           },
           {
             "week": "2026-09-21",
-            "count": 30
+            "count": 32
           },
           {
             "week": "2026-09-28",
@@ -8681,7 +8613,7 @@
           },
           {
             "week": "2026-10-12",
-            "count": 45
+            "count": 47
           },
           {
             "week": "2026-10-19",
@@ -8701,7 +8633,7 @@
           },
           {
             "week": "2026-11-16",
-            "count": 28
+            "count": 29
           },
           {
             "week": "2026-11-23",
@@ -8980,7 +8912,7 @@
         {
           "code": "000607",
           "name": "华媒控股",
-          "primaryTheme": "AI应用",
+          "primaryTheme": "文化传媒",
           "appearances": 8,
           "lastSeen": "2026-11-20",
           "latestReason": "文化传媒+AI漫剧+华字辈",
@@ -9184,538 +9116,294 @@
           "appearances": 4,
           "lastSeen": "2026-10-28",
           "latestBoard": 0
-        }
-      ],
-      "events": [],
-      "eventCount": 0,
-      "freshness": "2026-12-04"
-    },
-    {
-      "id": "renewables",
-      "name": "光储风",
-      "category": "new-storage",
-      "aliases": [
-        "光伏设备",
-        "储能",
-        "风电设备",
-        "风电"
-      ],
-      "summary": "光伏、储能和风电处在产能、价格与需求再平衡阶段。关注价格企稳、海外订单和新技术渗透，而不是只看装机数字。",
-      "chain": [
-        {
-          "stage": "上游",
-          "items": [
-            "硅料",
-            "玻纤",
-            "锂电材料"
-          ]
         },
         {
-          "stage": "中游",
-          "items": [
-            "组件",
-            "风机",
-            "储能系统"
-          ]
+          "name": "蓝色光标",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "AI营销与广告投放",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 4,
+          "lastSeen": "2026-11-12",
+          "latestBoard": 0
         },
         {
-          "stage": "下游",
-          "items": [
-            "电站",
-            "工商业储能",
-            "海外项目"
-          ]
-        }
-      ],
-      "watch": [
-        "产业链价格",
-        "海外订单",
-        "现金流与产能出清"
-      ],
-      "tags": [
-        "新能源",
-        "周期"
-      ],
-      "featured": false,
-      "metrics": {
-        "sampleAppearances": 2004,
-        "uniqueStocks": 302,
-        "coreCandidates": 8,
-        "recent30Appearances": 95,
-        "series": [
-          {
-            "week": "2026-09-14",
-            "count": 29
-          },
-          {
-            "week": "2026-09-21",
-            "count": 12
-          },
-          {
-            "week": "2026-09-28",
-            "count": 16
-          },
-          {
-            "week": "2026-10-05",
-            "count": 10
-          },
-          {
-            "week": "2026-10-12",
-            "count": 27
-          },
-          {
-            "week": "2026-10-19",
-            "count": 29
-          },
-          {
-            "week": "2026-10-26",
-            "count": 31
-          },
-          {
-            "week": "2026-11-02",
-            "count": 66
-          },
-          {
-            "week": "2026-11-09",
-            "count": 29
-          },
-          {
-            "week": "2026-11-16",
-            "count": 18
-          },
-          {
-            "week": "2026-11-23",
-            "count": 12
-          },
-          {
-            "week": "2026-11-30",
-            "count": 1
-          }
-        ],
-        "latestPoolDate": "2026-12-04",
-        "latestBoard": 3,
-        "heat": 74
-      },
-      "stocks": [
+          "name": "利欧股份",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "AI营销与广告投放",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 9,
+          "lastSeen": "2026-11-05",
+          "latestBoard": 0
+        },
         {
-          "code": "002298",
-          "name": "中电鑫龙",
-          "primaryTheme": "储能",
+          "name": "引力传媒",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "AI营销与广告投放",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 22,
+          "lastSeen": "2026-11-23",
+          "latestBoard": 0
+        },
+        {
+          "name": "省广集团",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "AI营销与广告投放",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
           "appearances": 7,
-          "lastSeen": "2026-12-04",
-          "latestReason": "智能电网+算电协同+储能",
-          "latestBoard": 1,
-          "latestSealTime": "09:39:45",
-          "latestOpens": 0,
-          "industry": "电网设备",
-          "evidence": "近期涨停样本"
+          "lastSeen": "2026-08-13",
+          "latestBoard": 0
         },
         {
-          "code": "001400",
-          "name": "江顺科技",
-          "primaryTheme": "商业航天",
-          "appearances": 23,
-          "lastSeen": "2026-11-23",
-          "latestReason": "商业航天+3D打印+铝挤压模具",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
+          "name": "易点天下",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "AI营销与广告投放",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 4,
+          "lastSeen": "2026-09-04",
+          "latestBoard": 0
         },
         {
-          "code": "603626",
-          "name": "科森科技",
-          "primaryTheme": "消费电子",
-          "appearances": 21,
-          "lastSeen": "2026-11-23",
-          "latestReason": "消费电子",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
+          "name": "因赛集团",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "AI营销与广告投放",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-11-02",
+          "latestBoard": 0
         },
         {
-          "code": "603278",
-          "name": "大业股份",
-          "primaryTheme": "人形机器人",
+          "name": "思美传媒",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "AI营销与广告投放",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 6,
+          "lastSeen": "2026-11-12",
+          "latestBoard": 0
+        },
+        {
+          "name": "天地在线",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "AI营销与广告投放",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 18,
+          "lastSeen": "2026-11-10",
+          "latestBoard": 0
+        },
+        {
+          "name": "三人行",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "AI营销与广告投放",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 13,
+          "lastSeen": "2026-10-09",
+          "latestBoard": 0
+        },
+        {
+          "name": "华扬联众",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "AI营销与广告投放",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "浙文互联",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "AI营销与广告投放",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 15,
+          "lastSeen": "2026-11-05",
+          "latestBoard": 0
+        },
+        {
+          "name": "视觉中国",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "视觉版权与数字内容",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / 视觉版权与数字内容",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 7,
+          "lastSeen": "2026-11-02",
+          "latestBoard": 0
+        },
+        {
+          "name": "捷成股份",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "视觉版权与数字内容",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / 视觉版权与数字内容",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 3,
+          "lastSeen": "2026-11-02",
+          "latestBoard": 0
+        },
+        {
+          "name": "掌阅科技",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "视觉版权与数字内容",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / 视觉版权与数字内容",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
           "appearances": 15,
           "lastSeen": "2026-11-23",
-          "latestReason": "人形机器人+腱绳+胎圈钢丝",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
+          "latestBoard": 0
         },
         {
-          "code": "001326",
-          "name": "联域股份",
-          "primaryTheme": "光学光电",
-          "appearances": 13,
-          "lastSeen": "2026-11-23",
-          "latestReason": "光学光电+植物照明+机器人概念",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002623",
-          "name": "亚玛顿",
-          "primaryTheme": "光伏设备",
-          "appearances": 12,
-          "lastSeen": "2026-11-23",
-          "latestReason": "光伏玻璃+电子玻璃+钙钛矿玻璃",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002009",
-          "name": "天奇股份",
-          "primaryTheme": "人形机器人",
-          "appearances": 11,
-          "lastSeen": "2026-11-23",
-          "latestReason": "人形机器人+银河通用+优必选",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002046",
-          "name": "国机精工",
-          "primaryTheme": "商业航天",
-          "appearances": 11,
-          "lastSeen": "2026-11-23",
-          "latestReason": "机器人概念",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "000559",
-          "name": "万向钱潮",
-          "primaryTheme": "人形机器人",
-          "appearances": 9,
-          "lastSeen": "2026-11-23",
-          "latestReason": "人形机器人",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "001266",
-          "name": "宏英智能",
-          "primaryTheme": "商业航天",
-          "appearances": 9,
-          "lastSeen": "2026-11-23",
-          "latestReason": "商业航天+AI智能体+智能电控",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "601188",
-          "name": "龙江交通",
-          "primaryTheme": "风电",
-          "appearances": 8,
-          "lastSeen": "2026-11-23",
-          "latestReason": "冰雪产业+高速公路运营+黑龙江国资",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "001283",
-          "name": "豪鹏科技",
-          "primaryTheme": "固态电池",
-          "appearances": 7,
-          "lastSeen": "2026-11-23",
-          "latestReason": "储能+机器人概念+AI端侧",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "603037",
-          "name": "凯众股份",
-          "primaryTheme": "储能",
-          "appearances": 7,
-          "lastSeen": "2026-11-23",
-          "latestReason": "储能",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "000530",
-          "name": "冰山冷热",
-          "primaryTheme": "液冷服务器",
-          "appearances": 10,
-          "lastSeen": "2026-11-20",
-          "latestReason": "液冷服务器+冰雪工程+冷热设备",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002638",
-          "name": "勤上股份",
-          "primaryTheme": "光学光电",
-          "appearances": 10,
-          "lastSeen": "2026-11-20",
-          "latestReason": "光学光电",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "001258",
-          "name": "立新能源",
-          "primaryTheme": "储能",
-          "appearances": 12,
-          "lastSeen": "2026-11-19",
-          "latestReason": "电力+储能+国企改革",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "600863",
-          "name": "华能蒙电",
-          "primaryTheme": "电力",
-          "appearances": 7,
-          "lastSeen": "2026-11-19",
-          "latestReason": "电力+新能源+煤电联营",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002420",
-          "name": "毅昌科技",
-          "primaryTheme": "人形机器人",
-          "appearances": 5,
-          "lastSeen": "2026-11-19",
-          "latestReason": "人形机器人+滁州国资入主+年报预增",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002272",
-          "name": "川润股份",
-          "primaryTheme": "液冷服务器",
-          "appearances": 11,
-          "lastSeen": "2026-11-18",
-          "latestReason": "液冷服务器+北美订单+绿色算力",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "603985",
-          "name": "恒润股份",
-          "primaryTheme": "风电设备",
-          "appearances": 9,
-          "lastSeen": "2026-11-18",
-          "latestReason": "风电设备",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002226",
-          "name": "江南化工",
-          "primaryTheme": "风电",
+          "name": "芒果超媒",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "影视与传媒内容",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
           "appearances": 3,
-          "lastSeen": "2026-11-17",
-          "latestReason": "风电+民爆重组+西藏民爆",
-          "latestBoard": 2,
-          "latestSealTime": "09:25:00",
-          "latestOpens": 0,
-          "industry": "化学制品",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002843",
-          "name": "泰嘉股份",
-          "primaryTheme": "商业航天",
-          "appearances": 13,
-          "lastSeen": "2026-11-17",
-          "latestReason": "数据中心电源+商业航天+锯切龙头",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002535",
-          "name": "林州重机",
-          "primaryTheme": "储能",
-          "appearances": 7,
-          "lastSeen": "2026-11-17",
-          "latestReason": "军工配套+煤矿机械",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "000533",
-          "name": "顺钠股份",
-          "primaryTheme": "数据中心",
-          "appearances": 13,
-          "lastSeen": "2026-11-16",
-          "latestReason": "数据中心+变压器+核电",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        }
-      ],
-      "coreStocks": [
-        {
-          "name": "阳光电源",
-          "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "储能集成与PCS",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
-          "evidence": "产业核心候选",
-          "verification": "待公告与收入占比核验",
-          "observed": false,
-          "appearances": 0,
-          "lastSeen": "",
+          "lastSeen": "2026-11-02",
           "latestBoard": 0
         },
         {
-          "name": "科华数据",
+          "name": "光线传媒",
           "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "储能集成与PCS",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
-          "evidence": "产业核心候选",
-          "verification": "待公告与收入占比核验",
-          "observed": true,
-          "appearances": 5,
-          "lastSeen": "2026-09-23",
-          "latestBoard": 0
-        },
-        {
-          "name": "上能电气",
-          "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "储能集成与PCS",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "影视与传媒内容",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
           "evidence": "产业核心候选",
           "verification": "待公告与收入占比核验",
           "observed": true,
           "appearances": 1,
-          "lastSeen": "2026-03-20",
+          "lastSeen": "2026-02-10",
           "latestBoard": 0
         },
         {
-          "name": "盛弘股份",
+          "name": "华策影视",
           "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "储能集成与PCS",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
-          "evidence": "产业核心候选",
-          "verification": "待公告与收入占比核验",
-          "observed": false,
-          "appearances": 0,
-          "lastSeen": "",
-          "latestBoard": 0
-        },
-        {
-          "name": "南都电源",
-          "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "储能集成与PCS",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
-          "evidence": "产业核心候选",
-          "verification": "待公告与收入占比核验",
-          "observed": false,
-          "appearances": 0,
-          "lastSeen": "",
-          "latestBoard": 0
-        },
-        {
-          "name": "英维克",
-          "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "热管理与消防",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / 热管理与消防",
-          "evidence": "产业核心候选",
-          "verification": "待公告与收入占比核验",
-          "observed": true,
-          "appearances": 7,
-          "lastSeen": "2026-11-11",
-          "latestBoard": 0
-        },
-        {
-          "name": "申菱环境",
-          "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "热管理与消防",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / 热管理与消防",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "影视与传媒内容",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
           "evidence": "产业核心候选",
           "verification": "待公告与收入占比核验",
           "observed": true,
           "appearances": 1,
-          "lastSeen": "2026-02-12",
+          "lastSeen": "2026-11-10",
           "latestBoard": 0
         },
         {
-          "name": "青鸟消防",
+          "name": "上海电影",
           "code": "",
-          "direction": "固态电池与新型储能",
-          "group": "系统与储能",
-          "segment": "热管理与消防",
-          "chainPath": "固态电池与新型储能 / 系统与储能 / 热管理与消防",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "影视与传媒内容",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 9,
+          "lastSeen": "2026-11-23",
+          "latestBoard": 0
+        },
+        {
+          "name": "博纳影业",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "影视与传媒内容",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 18,
+          "lastSeen": "2026-11-23",
+          "latestBoard": 0
+        },
+        {
+          "name": "万达电影",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "影视与传媒内容",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "分众传媒",
+          "code": "",
+          "direction": "AI端侧与智能终端",
+          "group": "应用与生态",
+          "segment": "影视与传媒内容",
+          "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
           "evidence": "产业核心候选",
           "verification": "待公告与收入占比核验",
           "observed": false,
@@ -10056,7 +9744,7 @@
         {
           "code": "002414",
           "name": "高德红外",
-          "primaryTheme": "芯片",
+          "primaryTheme": "商业航天",
           "appearances": 3,
           "lastSeen": "2026-11-23",
           "latestReason": "商业航天+车载红外+芯片",
@@ -10668,6 +10356,723 @@
       "events": [],
       "eventCount": 0,
       "freshness": "2026-12-05"
+    },
+    {
+      "id": "energy-storage",
+      "name": "储能系统",
+      "category": "new-storage",
+      "aliases": [
+        "储能"
+      ],
+      "summary": "覆盖储能电芯、PCS、BMS、系统集成、温控消防和电池安全。关注招标价格、海外大储、利用率和盈利兑现。",
+      "chain": [
+        {
+          "stage": "上游",
+          "items": [
+            "电芯",
+            "电力电子",
+            "温控消防"
+          ]
+        },
+        {
+          "stage": "中游",
+          "items": [
+            "PCS",
+            "BMS",
+            "系统集成"
+          ]
+        },
+        {
+          "stage": "下游",
+          "items": [
+            "独立储能",
+            "工商业储能",
+            "海外大储"
+          ]
+        }
+      ],
+      "watch": [
+        "储能招标价格",
+        "海外订单",
+        "利用率和回款"
+      ],
+      "tags": [
+        "储能",
+        "新能源"
+      ],
+      "featured": false,
+      "metrics": {
+        "sampleAppearances": 1407,
+        "uniqueStocks": 207,
+        "coreCandidates": 21,
+        "recent30Appearances": 64,
+        "series": [
+          {
+            "week": "2026-09-14",
+            "count": 17
+          },
+          {
+            "week": "2026-09-21",
+            "count": 7
+          },
+          {
+            "week": "2026-09-28",
+            "count": 8
+          },
+          {
+            "week": "2026-10-05",
+            "count": 9
+          },
+          {
+            "week": "2026-10-12",
+            "count": 15
+          },
+          {
+            "week": "2026-10-19",
+            "count": 24
+          },
+          {
+            "week": "2026-10-26",
+            "count": 20
+          },
+          {
+            "week": "2026-11-02",
+            "count": 46
+          },
+          {
+            "week": "2026-11-09",
+            "count": 20
+          },
+          {
+            "week": "2026-11-16",
+            "count": 12
+          },
+          {
+            "week": "2026-11-23",
+            "count": 7
+          },
+          {
+            "week": "2026-11-30",
+            "count": 1
+          }
+        ],
+        "latestPoolDate": "2026-12-04",
+        "latestBoard": 2,
+        "heat": 66
+      },
+      "stocks": [
+        {
+          "code": "002298",
+          "name": "中电鑫龙",
+          "primaryTheme": "储能",
+          "appearances": 7,
+          "lastSeen": "2026-12-04",
+          "latestReason": "智能电网+算电协同+储能",
+          "latestBoard": 1,
+          "latestSealTime": "09:39:45",
+          "latestOpens": 0,
+          "industry": "电网设备",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603626",
+          "name": "科森科技",
+          "primaryTheme": "消费电子",
+          "appearances": 21,
+          "lastSeen": "2026-11-23",
+          "latestReason": "消费电子",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "001326",
+          "name": "联域股份",
+          "primaryTheme": "光学光电",
+          "appearances": 13,
+          "lastSeen": "2026-11-23",
+          "latestReason": "光学光电+植物照明+机器人概念",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002009",
+          "name": "天奇股份",
+          "primaryTheme": "人形机器人",
+          "appearances": 11,
+          "lastSeen": "2026-11-23",
+          "latestReason": "人形机器人+银河通用+优必选",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "000559",
+          "name": "万向钱潮",
+          "primaryTheme": "人形机器人",
+          "appearances": 9,
+          "lastSeen": "2026-11-23",
+          "latestReason": "人形机器人",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "001266",
+          "name": "宏英智能",
+          "primaryTheme": "商业航天",
+          "appearances": 9,
+          "lastSeen": "2026-11-23",
+          "latestReason": "商业航天+AI智能体+智能电控",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "001283",
+          "name": "豪鹏科技",
+          "primaryTheme": "固态电池",
+          "appearances": 7,
+          "lastSeen": "2026-11-23",
+          "latestReason": "储能+机器人概念+AI端侧",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603037",
+          "name": "凯众股份",
+          "primaryTheme": "储能",
+          "appearances": 7,
+          "lastSeen": "2026-11-23",
+          "latestReason": "储能",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "000530",
+          "name": "冰山冷热",
+          "primaryTheme": "液冷服务器",
+          "appearances": 10,
+          "lastSeen": "2026-11-20",
+          "latestReason": "液冷服务器+冰雪工程+冷热设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002638",
+          "name": "勤上股份",
+          "primaryTheme": "光学光电",
+          "appearances": 10,
+          "lastSeen": "2026-11-20",
+          "latestReason": "光学光电",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "001258",
+          "name": "立新能源",
+          "primaryTheme": "储能",
+          "appearances": 12,
+          "lastSeen": "2026-11-19",
+          "latestReason": "电力+储能+国企改革",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002420",
+          "name": "毅昌科技",
+          "primaryTheme": "人形机器人",
+          "appearances": 5,
+          "lastSeen": "2026-11-19",
+          "latestReason": "人形机器人+滁州国资入主+年报预增",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002272",
+          "name": "川润股份",
+          "primaryTheme": "液冷服务器",
+          "appearances": 11,
+          "lastSeen": "2026-11-18",
+          "latestReason": "液冷服务器+北美订单+绿色算力",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002843",
+          "name": "泰嘉股份",
+          "primaryTheme": "商业航天",
+          "appearances": 13,
+          "lastSeen": "2026-11-17",
+          "latestReason": "数据中心电源+商业航天+锯切龙头",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002535",
+          "name": "林州重机",
+          "primaryTheme": "储能",
+          "appearances": 7,
+          "lastSeen": "2026-11-17",
+          "latestReason": "军工配套+煤矿机械",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "000533",
+          "name": "顺钠股份",
+          "primaryTheme": "数据中心",
+          "appearances": 13,
+          "lastSeen": "2026-11-16",
+          "latestReason": "数据中心+变压器+核电",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "300530",
+          "name": "领湃科技",
+          "primaryTheme": "储能",
+          "appearances": 4,
+          "lastSeen": "2026-11-16",
+          "latestReason": "电池",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "000820",
+          "name": "神雾节能",
+          "primaryTheme": "储能",
+          "appearances": 3,
+          "lastSeen": "2026-11-16",
+          "latestReason": "撤销退市风险警示+储能+再生铜",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "000151",
+          "name": "中成股份",
+          "primaryTheme": "储能",
+          "appearances": 5,
+          "lastSeen": "2026-11-13",
+          "latestReason": "储能+设备出口+国企改革",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "001393",
+          "name": "维通利",
+          "primaryTheme": "数据中心",
+          "appearances": 4,
+          "lastSeen": "2026-11-13",
+          "latestReason": "储能+数据中心+电连接",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002506",
+          "name": "协鑫集成",
+          "primaryTheme": "光伏设备",
+          "appearances": 11,
+          "lastSeen": "2026-11-12",
+          "latestReason": "光伏设备+TOPCon电池+储能",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603381",
+          "name": "永臻股份",
+          "primaryTheme": "人形机器人",
+          "appearances": 11,
+          "lastSeen": "2026-11-12",
+          "latestReason": "人形机器人",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603421",
+          "name": "鼎信通讯",
+          "primaryTheme": "储能",
+          "appearances": 9,
+          "lastSeen": "2026-11-11",
+          "latestReason": "电网设备+储能+芯片",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002837",
+          "name": "英维克",
+          "primaryTheme": "液冷服务器",
+          "appearances": 7,
+          "lastSeen": "2026-11-11",
+          "latestReason": "液冷服务器+英伟达概念+储能",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        }
+      ],
+      "coreStocks": [
+        {
+          "name": "阳光电源",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能集成与PCS",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "科华数据",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能集成与PCS",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 5,
+          "lastSeen": "2026-09-23",
+          "latestBoard": 0
+        },
+        {
+          "name": "上能电气",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能集成与PCS",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 1,
+          "lastSeen": "2026-03-20",
+          "latestBoard": 0
+        },
+        {
+          "name": "盛弘股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能集成与PCS",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "南都电源",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能集成与PCS",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "科陆电子",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能集成与PCS",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 4,
+          "lastSeen": "2026-09-09",
+          "latestBoard": 0
+        },
+        {
+          "name": "智光电气",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能集成与PCS",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 6,
+          "lastSeen": "2026-09-21",
+          "latestBoard": 0
+        },
+        {
+          "name": "宁德时代",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能电芯与PACK",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能电芯与PACK",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "亿纬锂能",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能电芯与PACK",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能电芯与PACK",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "比亚迪",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能电芯与PACK",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能电芯与PACK",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "鹏辉能源",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能电芯与PACK",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能电芯与PACK",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-11-05",
+          "latestBoard": 0
+        },
+        {
+          "name": "派能科技",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能电芯与PACK",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能电芯与PACK",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "均胜电子",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能电芯与PACK",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能电芯与PACK",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 6,
+          "lastSeen": "2026-11-04",
+          "latestBoard": 0
+        },
+        {
+          "name": "德赛电池",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能电芯与PACK",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能电芯与PACK",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "欣旺达",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "储能电芯与PACK",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 储能电芯与PACK",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 1,
+          "lastSeen": "2026-04-10",
+          "latestBoard": 0
+        },
+        {
+          "name": "英维克",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "热管理与消防",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 热管理与消防",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 7,
+          "lastSeen": "2026-11-11",
+          "latestBoard": 0
+        },
+        {
+          "name": "申菱环境",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "热管理与消防",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 热管理与消防",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 1,
+          "lastSeen": "2026-02-12",
+          "latestBoard": 0
+        },
+        {
+          "name": "青鸟消防",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "热管理与消防",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 热管理与消防",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "国安达",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "热管理与消防",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 热管理与消防",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "星云股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "电池安全检测",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 电池安全检测",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "杭可科技",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "系统与储能",
+          "segment": "电池安全检测",
+          "chainPath": "固态电池与新型储能 / 系统与储能 / 电池安全检测",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 1,
+          "lastSeen": "2026-05-28",
+          "latestBoard": 0
+        }
+      ],
+      "events": [],
+      "eventCount": 0,
+      "freshness": "2026-12-04"
     },
     {
       "id": "semiconductor",
@@ -12739,7 +13144,7 @@
         {
           "code": "603955",
           "name": "大千生态",
-          "primaryTheme": "基础建设",
+          "primaryTheme": "机器人概念",
           "appearances": 9,
           "lastSeen": "2026-11-10",
           "latestReason": "羽毛球机器人+宠物经济+定增完成",
@@ -12894,6 +13299,1484 @@
         }
       ],
       "coreStocks": [],
+      "events": [],
+      "eventCount": 0,
+      "freshness": "2026-11-23"
+    },
+    {
+      "id": "wind-power",
+      "name": "风电与海风",
+      "category": "new-storage",
+      "aliases": [
+        "风电设备",
+        "风电"
+      ],
+      "summary": "覆盖整机、塔筒桩基、海缆、铸锻件和叶片材料。关注海风招标、并网节奏、出口和零部件盈利修复。",
+      "chain": [
+        {
+          "stage": "上游",
+          "items": [
+            "铸锻件",
+            "叶片材料",
+            "轴承"
+          ]
+        },
+        {
+          "stage": "中游",
+          "items": [
+            "整机",
+            "塔筒桩基",
+            "海缆"
+          ]
+        },
+        {
+          "stage": "下游",
+          "items": [
+            "陆上风场",
+            "海上风场",
+            "海外项目"
+          ]
+        }
+      ],
+      "watch": [
+        "海风招标与并网",
+        "整机价格",
+        "出口订单"
+      ],
+      "tags": [
+        "风电",
+        "海风"
+      ],
+      "featured": false,
+      "metrics": {
+        "sampleAppearances": 612,
+        "uniqueStocks": 89,
+        "coreCandidates": 18,
+        "recent30Appearances": 24,
+        "series": [
+          {
+            "week": "2026-09-14",
+            "count": 12
+          },
+          {
+            "week": "2026-09-21",
+            "count": 4
+          },
+          {
+            "week": "2026-09-28",
+            "count": 6
+          },
+          {
+            "week": "2026-10-05",
+            "count": 2
+          },
+          {
+            "week": "2026-10-12",
+            "count": 10
+          },
+          {
+            "week": "2026-10-19",
+            "count": 7
+          },
+          {
+            "week": "2026-10-26",
+            "count": 9
+          },
+          {
+            "week": "2026-11-02",
+            "count": 13
+          },
+          {
+            "week": "2026-11-09",
+            "count": 4
+          },
+          {
+            "week": "2026-11-16",
+            "count": 8
+          },
+          {
+            "week": "2026-11-23",
+            "count": 4
+          },
+          {
+            "week": "2026-11-30",
+            "count": 0
+          }
+        ],
+        "latestPoolDate": "2026-12-04",
+        "latestBoard": 3,
+        "heat": 52
+      },
+      "stocks": [
+        {
+          "code": "001400",
+          "name": "江顺科技",
+          "primaryTheme": "商业航天",
+          "appearances": 23,
+          "lastSeen": "2026-11-23",
+          "latestReason": "商业航天+3D打印+铝挤压模具",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603278",
+          "name": "大业股份",
+          "primaryTheme": "人形机器人",
+          "appearances": 15,
+          "lastSeen": "2026-11-23",
+          "latestReason": "人形机器人+腱绳+胎圈钢丝",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002046",
+          "name": "国机精工",
+          "primaryTheme": "商业航天",
+          "appearances": 11,
+          "lastSeen": "2026-11-23",
+          "latestReason": "机器人概念",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "601188",
+          "name": "龙江交通",
+          "primaryTheme": "风电",
+          "appearances": 8,
+          "lastSeen": "2026-11-23",
+          "latestReason": "冰雪产业+高速公路运营+黑龙江国资",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "001258",
+          "name": "立新能源",
+          "primaryTheme": "储能",
+          "appearances": 12,
+          "lastSeen": "2026-11-19",
+          "latestReason": "电力+储能+国企改革",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "600863",
+          "name": "华能蒙电",
+          "primaryTheme": "电力",
+          "appearances": 7,
+          "lastSeen": "2026-11-19",
+          "latestReason": "电力+新能源+煤电联营",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002272",
+          "name": "川润股份",
+          "primaryTheme": "液冷服务器",
+          "appearances": 11,
+          "lastSeen": "2026-11-18",
+          "latestReason": "液冷服务器+北美订单+绿色算力",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603985",
+          "name": "恒润股份",
+          "primaryTheme": "风电设备",
+          "appearances": 9,
+          "lastSeen": "2026-11-18",
+          "latestReason": "风电设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002226",
+          "name": "江南化工",
+          "primaryTheme": "风电",
+          "appearances": 3,
+          "lastSeen": "2026-11-17",
+          "latestReason": "风电+民爆重组+西藏民爆",
+          "latestBoard": 2,
+          "latestSealTime": "09:25:00",
+          "latestOpens": 0,
+          "industry": "化学制品",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002356",
+          "name": "鹏飞绿能",
+          "primaryTheme": "风电",
+          "appearances": 5,
+          "lastSeen": "2026-11-16",
+          "latestReason": "一般零售",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "605222",
+          "name": "起帆电缆",
+          "primaryTheme": "商业航天",
+          "appearances": 9,
+          "lastSeen": "2026-11-12",
+          "latestReason": "电网设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "000631",
+          "name": "顺发恒能",
+          "primaryTheme": "储能",
+          "appearances": 5,
+          "lastSeen": "2026-11-11",
+          "latestReason": "光伏储能+回购计划",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002310",
+          "name": "东方新能",
+          "primaryTheme": "风电",
+          "appearances": 10,
+          "lastSeen": "2026-11-06",
+          "latestReason": "重大资产重组+风电+国企改革",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "600396",
+          "name": "华电辽能",
+          "primaryTheme": "电力",
+          "appearances": 17,
+          "lastSeen": "2026-11-05",
+          "latestReason": "电力+绿色电力+国企改革",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603063",
+          "name": "禾望电气",
+          "primaryTheme": "风电设备",
+          "appearances": 8,
+          "lastSeen": "2026-11-05",
+          "latestReason": "风电设备+储能+氢能",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002487",
+          "name": "大金重工",
+          "primaryTheme": "风电设备",
+          "appearances": 5,
+          "lastSeen": "2026-11-05",
+          "latestReason": "风电设备+业绩高增+出口欧洲",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "300093",
+          "name": "金刚光伏",
+          "primaryTheme": "算力租赁",
+          "appearances": 2,
+          "lastSeen": "2026-11-05",
+          "latestReason": "算力租赁+HJT电池+风电",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603248",
+          "name": "锡华科技",
+          "primaryTheme": "风电设备",
+          "appearances": 7,
+          "lastSeen": "2026-11-04",
+          "latestReason": "风电设备+大兆瓦产品",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002112",
+          "name": "三变科技",
+          "primaryTheme": "电网设备",
+          "appearances": 14,
+          "lastSeen": "2026-11-03",
+          "latestReason": "电网设备+变压器+地方国资",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002047",
+          "name": "宝鹰股份",
+          "primaryTheme": "装修装饰",
+          "appearances": 5,
+          "lastSeen": "2026-11-03",
+          "latestReason": "装修装饰+股权转让获批+光耦合器",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002201",
+          "name": "九鼎新材",
+          "primaryTheme": "商业航天",
+          "appearances": 11,
+          "lastSeen": "2026-11-02",
+          "latestReason": "玻璃玻纤+商业航天+风电叶片",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002531",
+          "name": "天顺风能",
+          "primaryTheme": "风电设备",
+          "appearances": 7,
+          "lastSeen": "2026-10-29",
+          "latestReason": "风电设备+中标+导管架龙头",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "301079",
+          "name": "邵阳液压",
+          "primaryTheme": "商业航天",
+          "appearances": 4,
+          "lastSeen": "2026-10-29",
+          "latestReason": "拟收购新承航锐+商业航天+液压龙头",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "605060",
+          "name": "联德股份",
+          "primaryTheme": "燃气轮机",
+          "appearances": 13,
+          "lastSeen": "2026-10-28",
+          "latestReason": "磁悬浮压缩机+风电+数据中心",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        }
+      ],
+      "coreStocks": [
+        {
+          "name": "金风科技",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "风电整机",
+          "chainPath": "固态电池与新型储能 / 风电 / 风电整机",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 7,
+          "lastSeen": "2026-08-19",
+          "latestBoard": 0
+        },
+        {
+          "name": "明阳智能",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "风电整机",
+          "chainPath": "固态电池与新型储能 / 风电 / 风电整机",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 4,
+          "lastSeen": "2026-07-10",
+          "latestBoard": 0
+        },
+        {
+          "name": "运达股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "风电整机",
+          "chainPath": "固态电池与新型储能 / 风电 / 风电整机",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "三一重能",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "风电整机",
+          "chainPath": "固态电池与新型储能 / 风电 / 风电整机",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "大金重工",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "塔筒桩基与海工",
+          "chainPath": "固态电池与新型储能 / 风电 / 塔筒桩基与海工",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 5,
+          "lastSeen": "2026-11-05",
+          "latestBoard": 0
+        },
+        {
+          "name": "天顺风能",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "塔筒桩基与海工",
+          "chainPath": "固态电池与新型储能 / 风电 / 塔筒桩基与海工",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 7,
+          "lastSeen": "2026-10-29",
+          "latestBoard": 0
+        },
+        {
+          "name": "泰胜风能",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "塔筒桩基与海工",
+          "chainPath": "固态电池与新型储能 / 风电 / 塔筒桩基与海工",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-07-03",
+          "latestBoard": 0
+        },
+        {
+          "name": "海力风电",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "塔筒桩基与海工",
+          "chainPath": "固态电池与新型储能 / 风电 / 塔筒桩基与海工",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "润邦股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "塔筒桩基与海工",
+          "chainPath": "固态电池与新型储能 / 风电 / 塔筒桩基与海工",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-09-07",
+          "latestBoard": 0
+        },
+        {
+          "name": "东方电缆",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "海缆与电气",
+          "chainPath": "固态电池与新型储能 / 风电 / 海缆与电气",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-06-29",
+          "latestBoard": 0
+        },
+        {
+          "name": "中天科技",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "海缆与电气",
+          "chainPath": "固态电池与新型储能 / 风电 / 海缆与电气",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 7,
+          "lastSeen": "2026-06-08",
+          "latestBoard": 0
+        },
+        {
+          "name": "起帆电缆",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "海缆与电气",
+          "chainPath": "固态电池与新型储能 / 风电 / 海缆与电气",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 9,
+          "lastSeen": "2026-11-12",
+          "latestBoard": 0
+        },
+        {
+          "name": "日月股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "铸锻件与轴承",
+          "chainPath": "固态电池与新型储能 / 风电 / 铸锻件与轴承",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "新强联",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "铸锻件与轴承",
+          "chainPath": "固态电池与新型储能 / 风电 / 铸锻件与轴承",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "金雷股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "铸锻件与轴承",
+          "chainPath": "固态电池与新型储能 / 风电 / 铸锻件与轴承",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "中材科技",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "叶片与复材",
+          "chainPath": "固态电池与新型储能 / 风电 / 叶片与复材",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 15,
+          "lastSeen": "2026-09-21",
+          "latestBoard": 0
+        },
+        {
+          "name": "时代新材",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "叶片与复材",
+          "chainPath": "固态电池与新型储能 / 风电 / 叶片与复材",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 5,
+          "lastSeen": "2026-07-02",
+          "latestBoard": 0
+        },
+        {
+          "name": "双一科技",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "风电",
+          "segment": "叶片与复材",
+          "chainPath": "固态电池与新型储能 / 风电 / 叶片与复材",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-10-12",
+          "latestBoard": 0
+        }
+      ],
+      "events": [],
+      "eventCount": 0,
+      "freshness": "2026-11-23"
+    },
+    {
+      "id": "solar-power",
+      "name": "光伏产业链",
+      "category": "new-storage",
+      "aliases": [
+        "光伏设备"
+      ],
+      "summary": "覆盖硅料、硅片、电池片、组件、逆变器、玻璃胶膜和光伏设备。核心看产业链价格、排产、技术迭代和海外需求。",
+      "chain": [
+        {
+          "stage": "上游",
+          "items": [
+            "硅料",
+            "硅片",
+            "玻璃与胶膜"
+          ]
+        },
+        {
+          "stage": "中游",
+          "items": [
+            "电池片",
+            "组件",
+            "逆变器",
+            "设备"
+          ]
+        },
+        {
+          "stage": "下游",
+          "items": [
+            "集中式电站",
+            "分布式光伏",
+            "海外市场"
+          ]
+        }
+      ],
+      "watch": [
+        "硅料与组件价格",
+        "排产和库存",
+        "新技术与海外订单"
+      ],
+      "tags": [
+        "光伏",
+        "新能源"
+      ],
+      "featured": false,
+      "metrics": {
+        "sampleAppearances": 300,
+        "uniqueStocks": 45,
+        "coreCandidates": 27,
+        "recent30Appearances": 25,
+        "series": [
+          {
+            "week": "2026-09-14",
+            "count": 2
+          },
+          {
+            "week": "2026-09-21",
+            "count": 1
+          },
+          {
+            "week": "2026-09-28",
+            "count": 4
+          },
+          {
+            "week": "2026-10-05",
+            "count": 1
+          },
+          {
+            "week": "2026-10-12",
+            "count": 3
+          },
+          {
+            "week": "2026-10-19",
+            "count": 1
+          },
+          {
+            "week": "2026-10-26",
+            "count": 5
+          },
+          {
+            "week": "2026-11-02",
+            "count": 21
+          },
+          {
+            "week": "2026-11-09",
+            "count": 10
+          },
+          {
+            "week": "2026-11-16",
+            "count": 0
+          },
+          {
+            "week": "2026-11-23",
+            "count": 1
+          },
+          {
+            "week": "2026-11-30",
+            "count": 0
+          }
+        ],
+        "latestPoolDate": "2026-12-04",
+        "latestBoard": 3,
+        "heat": 50
+      },
+      "stocks": [
+        {
+          "code": "002623",
+          "name": "亚玛顿",
+          "primaryTheme": "光伏设备",
+          "appearances": 12,
+          "lastSeen": "2026-11-23",
+          "latestReason": "光伏玻璃+电子玻璃+钙钛矿玻璃",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002506",
+          "name": "协鑫集成",
+          "primaryTheme": "光伏设备",
+          "appearances": 11,
+          "lastSeen": "2026-11-12",
+          "latestReason": "光伏设备+TOPCon电池+储能",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603381",
+          "name": "永臻股份",
+          "primaryTheme": "人形机器人",
+          "appearances": 11,
+          "lastSeen": "2026-11-12",
+          "latestReason": "人形机器人",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603396",
+          "name": "金辰股份",
+          "primaryTheme": "光伏设备",
+          "appearances": 11,
+          "lastSeen": "2026-11-11",
+          "latestReason": "光伏设备+半导体装备+玻璃基封装",
+          "latestBoard": 3,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "301636",
+          "name": "泽润新能",
+          "primaryTheme": "光伏设备",
+          "appearances": 4,
+          "lastSeen": "2026-11-11",
+          "latestReason": "钙钛矿电池",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603628",
+          "name": "清源股份",
+          "primaryTheme": "光伏设备",
+          "appearances": 4,
+          "lastSeen": "2026-11-11",
+          "latestReason": "光伏设备+回购+海外支架",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002865",
+          "name": "钧达股份",
+          "primaryTheme": "商业航天",
+          "appearances": 18,
+          "lastSeen": "2026-11-10",
+          "latestReason": "商业航天",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603778",
+          "name": "国晟科技",
+          "primaryTheme": "光伏设备",
+          "appearances": 23,
+          "lastSeen": "2026-11-09",
+          "latestReason": "光伏设备+固态电池+孚悦科技",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002943",
+          "name": "宇晶股份",
+          "primaryTheme": "半导体设备",
+          "appearances": 17,
+          "lastSeen": "2026-11-09",
+          "latestReason": "通用设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "600207",
+          "name": "安彩高科",
+          "primaryTheme": "光伏设备",
+          "appearances": 11,
+          "lastSeen": "2026-11-06",
+          "latestReason": "光伏设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002150",
+          "name": "正泰电源",
+          "primaryTheme": "储能",
+          "appearances": 13,
+          "lastSeen": "2026-11-05",
+          "latestReason": "光伏设备+储能+外销",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "600481",
+          "name": "双良节能",
+          "primaryTheme": "光伏设备",
+          "appearances": 13,
+          "lastSeen": "2026-11-05",
+          "latestReason": "数据中心",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603212",
+          "name": "赛伍技术",
+          "primaryTheme": "光伏设备",
+          "appearances": 10,
+          "lastSeen": "2026-11-05",
+          "latestReason": "固态电池",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "001269",
+          "name": "欧晶科技",
+          "primaryTheme": "光伏设备",
+          "appearances": 7,
+          "lastSeen": "2026-11-05",
+          "latestReason": "光伏设备+半导体石英坩埚+大尺寸光伏坩埚",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603806",
+          "name": "福斯特",
+          "primaryTheme": "PCB概念",
+          "appearances": 6,
+          "lastSeen": "2026-11-05",
+          "latestReason": "太空光伏+光伏胶膜+固态电池",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603185",
+          "name": "弘元绿能",
+          "primaryTheme": "光伏设备",
+          "appearances": 4,
+          "lastSeen": "2026-11-05",
+          "latestReason": "光伏设备+硅料硅片+TOPCon组件",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "688516",
+          "name": "奥特维",
+          "primaryTheme": "光伏设备",
+          "appearances": 3,
+          "lastSeen": "2026-11-05",
+          "latestReason": "太空光伏+钙钛矿电池+半导体封测",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "300751",
+          "name": "迈为股份",
+          "primaryTheme": "光伏设备",
+          "appearances": 2,
+          "lastSeen": "2026-11-05",
+          "latestReason": "光伏设备+钙钛矿电池+HJT设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "688429",
+          "name": "时创能源",
+          "primaryTheme": "光伏设备",
+          "appearances": 2,
+          "lastSeen": "2026-11-05",
+          "latestReason": "光伏设备+BC电池+减亏",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002309",
+          "name": "中利集团",
+          "primaryTheme": "光伏设备",
+          "appearances": 12,
+          "lastSeen": "2026-11-04",
+          "latestReason": "光伏设备+光纤概念+国企改革",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "301658",
+          "name": "首航新能",
+          "primaryTheme": "储能",
+          "appearances": 6,
+          "lastSeen": "2026-11-04",
+          "latestReason": "光伏设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "600732",
+          "name": "爱旭股份",
+          "primaryTheme": "光伏设备",
+          "appearances": 5,
+          "lastSeen": "2026-10-16",
+          "latestReason": "光伏设备+BC电池+业绩减亏",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002513",
+          "name": "蓝丰生化",
+          "primaryTheme": "光伏设备",
+          "appearances": 3,
+          "lastSeen": "2026-09-30",
+          "latestReason": "光伏设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "600330",
+          "name": "天通股份",
+          "primaryTheme": "商业航天",
+          "appearances": 25,
+          "lastSeen": "2026-09-14",
+          "latestReason": "铌酸锂晶体+光模块+商业航天",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        }
+      ],
+      "coreStocks": [
+        {
+          "name": "通威股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "硅料与硅片",
+          "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-08-03",
+          "latestBoard": 0
+        },
+        {
+          "name": "大全能源",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "硅料与硅片",
+          "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 1,
+          "lastSeen": "2026-06-04",
+          "latestBoard": 0
+        },
+        {
+          "name": "TCL中环",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "硅料与硅片",
+          "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 9,
+          "lastSeen": "2026-07-07",
+          "latestBoard": 0
+        },
+        {
+          "name": "隆基绿能",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "硅料与硅片",
+          "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 1,
+          "lastSeen": "2026-01-23",
+          "latestBoard": 0
+        },
+        {
+          "name": "弘元绿能",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "硅料与硅片",
+          "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 4,
+          "lastSeen": "2026-11-05",
+          "latestBoard": 0
+        },
+        {
+          "name": "双良节能",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "硅料与硅片",
+          "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 13,
+          "lastSeen": "2026-11-05",
+          "latestBoard": 0
+        },
+        {
+          "name": "晶澳科技",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "电池片与组件",
+          "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 1,
+          "lastSeen": "2026-06-10",
+          "latestBoard": 0
+        },
+        {
+          "name": "天合光能",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "电池片与组件",
+          "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "晶科能源",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "电池片与组件",
+          "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-02-04",
+          "latestBoard": 0
+        },
+        {
+          "name": "爱旭股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "电池片与组件",
+          "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 5,
+          "lastSeen": "2026-10-16",
+          "latestBoard": 0
+        },
+        {
+          "name": "钧达股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "电池片与组件",
+          "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 18,
+          "lastSeen": "2026-11-10",
+          "latestBoard": 0
+        },
+        {
+          "name": "东方日升",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "电池片与组件",
+          "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 3,
+          "lastSeen": "2026-11-06",
+          "latestBoard": 0
+        },
+        {
+          "name": "阳光电源",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "逆变器",
+          "chainPath": "固态电池与新型储能 / 光伏 / 逆变器",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "锦浪科技",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "逆变器",
+          "chainPath": "固态电池与新型储能 / 光伏 / 逆变器",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "固德威",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "逆变器",
+          "chainPath": "固态电池与新型储能 / 光伏 / 逆变器",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "德业股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "逆变器",
+          "chainPath": "固态电池与新型储能 / 光伏 / 逆变器",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 6,
+          "lastSeen": "2026-07-23",
+          "latestBoard": 0
+        },
+        {
+          "name": "禾迈股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "逆变器",
+          "chainPath": "固态电池与新型储能 / 光伏 / 逆变器",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "昱能科技",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "逆变器",
+          "chainPath": "固态电池与新型储能 / 光伏 / 逆变器",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": false,
+          "appearances": 0,
+          "lastSeen": "",
+          "latestBoard": 0
+        },
+        {
+          "name": "迈为股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "光伏设备",
+          "chainPath": "固态电池与新型储能 / 光伏 / 光伏设备",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-11-05",
+          "latestBoard": 0
+        },
+        {
+          "name": "捷佳伟创",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "光伏设备",
+          "chainPath": "固态电池与新型储能 / 光伏 / 光伏设备",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-03-20",
+          "latestBoard": 0
+        },
+        {
+          "name": "奥特维",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "光伏设备",
+          "chainPath": "固态电池与新型储能 / 光伏 / 光伏设备",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 3,
+          "lastSeen": "2026-11-05",
+          "latestBoard": 0
+        },
+        {
+          "name": "帝尔激光",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "光伏设备",
+          "chainPath": "固态电池与新型储能 / 光伏 / 光伏设备",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 1,
+          "lastSeen": "2026-04-17",
+          "latestBoard": 0
+        },
+        {
+          "name": "高测股份",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "光伏设备",
+          "chainPath": "固态电池与新型储能 / 光伏 / 光伏设备",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-01-23",
+          "latestBoard": 0
+        },
+        {
+          "name": "福莱特",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "玻璃胶膜与支架",
+          "chainPath": "固态电池与新型储能 / 光伏 / 玻璃胶膜与支架",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 2,
+          "lastSeen": "2026-08-07",
+          "latestBoard": 0
+        },
+        {
+          "name": "亚玛顿",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "玻璃胶膜与支架",
+          "chainPath": "固态电池与新型储能 / 光伏 / 玻璃胶膜与支架",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 12,
+          "lastSeen": "2026-11-23",
+          "latestBoard": 0
+        },
+        {
+          "name": "福斯特",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "玻璃胶膜与支架",
+          "chainPath": "固态电池与新型储能 / 光伏 / 玻璃胶膜与支架",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 6,
+          "lastSeen": "2026-11-05",
+          "latestBoard": 0
+        },
+        {
+          "name": "中信博",
+          "code": "",
+          "direction": "固态电池与新型储能",
+          "group": "光伏",
+          "segment": "玻璃胶膜与支架",
+          "chainPath": "固态电池与新型储能 / 光伏 / 玻璃胶膜与支架",
+          "evidence": "产业核心候选",
+          "verification": "待公告与收入占比核验",
+          "observed": true,
+          "appearances": 1,
+          "lastSeen": "2026-06-24",
+          "latestBoard": 0
+        }
+      ],
       "events": [],
       "eventCount": 0,
       "freshness": "2026-11-23"
@@ -13292,7 +15175,7 @@
         {
           "code": "002534",
           "name": "西子洁能",
-          "primaryTheme": "数据中心",
+          "primaryTheme": "可控核聚变",
           "appearances": 4,
           "lastSeen": "2026-10-28",
           "latestReason": "算力储能+燃机锅炉+在手订单",
@@ -14028,7 +15911,7 @@
         {
           "code": "688626",
           "name": "翔宇医疗",
-          "primaryTheme": "医疗器械",
+          "primaryTheme": "机器人概念",
           "appearances": 2,
           "lastSeen": "2026-10-20",
           "latestReason": "人脑工程+机器人概念+医疗器械",
@@ -14319,7 +16202,7 @@
         {
           "code": "688626",
           "name": "翔宇医疗",
-          "primaryTheme": "医疗器械",
+          "primaryTheme": "机器人概念",
           "appearances": 2,
           "lastSeen": "2026-10-20",
           "latestReason": "人脑工程+机器人概念+医疗器械",
@@ -15741,12 +17624,12 @@
       "themeIds": [
         "power-grid",
         "compute-service",
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
         "特高压与电网设备",
         "算力租赁与运营",
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -15892,7 +17775,7 @@
     {
       "code": "600171",
       "name": "上海贝岭",
-      "primaryTheme": "光通信",
+      "primaryTheme": "存储芯片",
       "appearances": 3,
       "lastSeen": "2026-12-04",
       "latestReason": "智能电网",
@@ -16222,13 +18105,13 @@
       "evidence": "近期涨停样本",
       "themeIds": [
         "ai-infra",
-        "renewables",
-        "commercial-space"
+        "commercial-space",
+        "wind-power"
       ],
       "themeNames": [
         "AI算力基建",
-        "光储风",
-        "商业航天"
+        "商业航天",
+        "风电与海风"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -16287,6 +18170,29 @@
       ]
     },
     {
+      "name": "引力传媒",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "AI营销与广告投放",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 22,
+      "lastSeen": "2026-11-23",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "603626",
       "name": "科森科技",
       "primaryTheme": "消费电子",
@@ -16302,13 +18208,13 @@
         "robotics",
         "ai-edge",
         "solid-state-battery",
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
         "人形机器人",
         "AI端侧与智能终端",
         "固态电池",
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -16379,6 +18285,29 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "name": "博纳影业",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "影视与传媒内容",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 18,
+      "lastSeen": "2026-11-23",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -16493,13 +18422,13 @@
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics",
-        "renewables",
-        "commercial-space"
+        "commercial-space",
+        "wind-power"
       ],
       "themeNames": [
         "人形机器人",
-        "光储风",
-        "商业航天"
+        "商业航天",
+        "风电与海风"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -16597,6 +18526,29 @@
       ]
     },
     {
+      "name": "掌阅科技",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "视觉版权与数字内容",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / 视觉版权与数字内容",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 15,
+      "lastSeen": "2026-11-23",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "001331",
       "name": "胜通能源",
       "primaryTheme": "机器人概念",
@@ -16655,12 +18607,12 @@
       "themeIds": [
         "robotics",
         "ai-edge",
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
         "人形机器人",
         "AI端侧与智能终端",
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -16801,15 +18753,38 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "renewables",
-        "advanced-pcb"
+        "advanced-pcb",
+        "solar-power"
       ],
       "themeNames": [
-        "光储风",
-        "高阶PCB"
+        "高阶PCB",
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "name": "亚玛顿",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "玻璃胶膜与支架",
+      "chainPath": "固态电池与新型储能 / 光伏 / 玻璃胶膜与支架",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 12,
+      "lastSeen": "2026-11-23",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -16913,28 +18888,6 @@
       ]
     },
     {
-      "code": "002009",
-      "name": "天奇股份",
-      "primaryTheme": "人形机器人",
-      "appearances": 11,
-      "lastSeen": "2026-11-23",
-      "latestReason": "人形机器人+银河通用+优必选",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "renewables"
-      ],
-      "themeNames": [
-        "光储风"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "002046",
       "name": "国机精工",
       "primaryTheme": "商业航天",
@@ -16947,12 +18900,34 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "renewables",
-        "commercial-space"
+        "commercial-space",
+        "wind-power"
       ],
       "themeNames": [
-        "光储风",
-        "商业航天"
+        "商业航天",
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "002009",
+      "name": "天奇股份",
+      "primaryTheme": "人形机器人",
+      "appearances": 11,
+      "lastSeen": "2026-11-23",
+      "latestReason": "人形机器人+银河通用+优必选",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -17163,11 +19138,11 @@
       "evidence": "近期涨停样本",
       "themeIds": [
         "solid-state-battery",
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
         "固态电池",
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -17187,14 +19162,14 @@
       "evidence": "近期涨停样本",
       "themeIds": [
         "media-ai",
-        "renewables",
         "commercial-space",
+        "energy-storage",
         "advanced-pcb"
       ],
       "themeNames": [
         "AI应用与传媒",
-        "光储风",
         "商业航天",
+        "储能系统",
         "高阶PCB"
       ],
       "evidenceTypes": [
@@ -17221,6 +19196,29 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "name": "上海电影",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "影视与传媒内容",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 9,
+      "lastSeen": "2026-11-23",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -17362,28 +19360,6 @@
       ]
     },
     {
-      "code": "601188",
-      "name": "龙江交通",
-      "primaryTheme": "风电",
-      "appearances": 8,
-      "lastSeen": "2026-11-23",
-      "latestReason": "冰雪产业+高速公路运营+黑龙江国资",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "renewables"
-      ],
-      "themeNames": [
-        "光储风"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "603131",
       "name": "上海沪工",
       "primaryTheme": "机器人概念",
@@ -17451,6 +19427,28 @@
       ]
     },
     {
+      "code": "601188",
+      "name": "龙江交通",
+      "primaryTheme": "风电",
+      "appearances": 8,
+      "lastSeen": "2026-11-23",
+      "latestReason": "冰雪产业+高速公路运营+黑龙江国资",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "name": "五洲新春",
       "code": "",
       "direction": "人形机器人与具身智能",
@@ -17511,12 +19509,12 @@
       "themeIds": [
         "ai-infra",
         "solid-state-battery",
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
         "AI算力基建",
         "固态电池",
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -17567,28 +19565,6 @@
       ]
     },
     {
-      "code": "603037",
-      "name": "凯众股份",
-      "primaryTheme": "储能",
-      "appearances": 7,
-      "lastSeen": "2026-11-23",
-      "latestReason": "储能",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "renewables"
-      ],
-      "themeNames": [
-        "光储风"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "603667",
       "name": "五洲新春",
       "primaryTheme": "人形机器人",
@@ -17605,6 +19581,28 @@
       ],
       "themeNames": [
         "商业航天"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "603037",
+      "name": "凯众股份",
+      "primaryTheme": "储能",
+      "appearances": 7,
+      "lastSeen": "2026-11-23",
+      "latestReason": "储能",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -17815,7 +19813,7 @@
     {
       "code": "002414",
       "name": "高德红外",
-      "primaryTheme": "芯片",
+      "primaryTheme": "商业航天",
       "appearances": 3,
       "lastSeen": "2026-11-23",
       "latestReason": "商业航天+车载红外+芯片",
@@ -18079,11 +20077,11 @@
       "evidence": "近期涨停样本",
       "themeIds": [
         "ai-infra",
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
         "AI算力基建",
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -18103,11 +20101,11 @@
       "evidence": "近期涨停样本",
       "themeIds": [
         "ai-edge",
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
         "AI端侧与智能终端",
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -18166,7 +20164,7 @@
     {
       "code": "000607",
       "name": "华媒控股",
-      "primaryTheme": "AI应用",
+      "primaryTheme": "文化传媒",
       "appearances": 8,
       "lastSeen": "2026-11-20",
       "latestReason": "文化传媒+AI漫剧+华字辈",
@@ -18541,11 +20539,13 @@
       "evidence": "近期涨停样本",
       "themeIds": [
         "power-grid",
-        "renewables"
+        "energy-storage",
+        "wind-power"
       ],
       "themeNames": [
         "特高压与电网设备",
-        "光储风"
+        "储能系统",
+        "风电与海风"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -18711,11 +20711,11 @@
       "evidence": "近期涨停样本",
       "themeIds": [
         "power-grid",
-        "renewables"
+        "wind-power"
       ],
       "themeNames": [
         "特高压与电网设备",
-        "光储风"
+        "风电与海风"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -18770,7 +20770,7 @@
     {
       "code": "002845",
       "name": "同兴达",
-      "primaryTheme": "芯片",
+      "primaryTheme": "机器人概念",
       "appearances": 5,
       "lastSeen": "2026-11-19",
       "latestReason": "MicroLED+芯片+机器人概念",
@@ -18826,10 +20826,10 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -19320,10 +21320,12 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "renewables"
+        "energy-storage",
+        "wind-power"
       ],
       "themeNames": [
-        "光储风"
+        "储能系统",
+        "风电与海风"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -19410,12 +21412,12 @@
       "evidence": "近期涨停样本",
       "themeIds": [
         "compute-service",
-        "renewables",
+        "wind-power",
         "fusion"
       ],
       "themeNames": [
         "算力租赁与运营",
-        "光储风",
+        "风电与海风",
         "可控核聚变"
       ],
       "evidenceTypes": [
@@ -19709,10 +21711,10 @@
       "industry": "化学制品",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "renewables"
+        "wind-power"
       ],
       "themeNames": [
-        "光储风"
+        "风电与海风"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -19842,10 +21844,10 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -19986,10 +21988,10 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -20143,12 +22145,12 @@
       "evidence": "近期涨停样本",
       "themeIds": [
         "power-grid",
-        "renewables",
+        "energy-storage",
         "fusion"
       ],
       "themeNames": [
         "特高压与电网设备",
-        "光储风",
+        "储能系统",
         "可控核聚变"
       ],
       "evidenceTypes": [
@@ -20200,6 +22202,28 @@
       ]
     },
     {
+      "code": "002356",
+      "name": "鹏飞绿能",
+      "primaryTheme": "风电",
+      "appearances": 5,
+      "lastSeen": "2026-11-16",
+      "latestReason": "一般零售",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "601366",
       "name": "利群股份",
       "primaryTheme": "新零售",
@@ -20222,6 +22246,28 @@
       ]
     },
     {
+      "code": "300530",
+      "name": "领湃科技",
+      "primaryTheme": "储能",
+      "appearances": 4,
+      "lastSeen": "2026-11-16",
+      "latestReason": "电池",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "001379",
       "name": "腾达科技",
       "primaryTheme": "商业航天",
@@ -20238,6 +22284,28 @@
       ],
       "themeNames": [
         "可控核聚变"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "000820",
+      "name": "神雾节能",
+      "primaryTheme": "储能",
+      "appearances": 3,
+      "lastSeen": "2026-11-16",
+      "latestReason": "撤销退市风险警示+储能+再生铜",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -20398,6 +22466,28 @@
       ]
     },
     {
+      "code": "000151",
+      "name": "中成股份",
+      "primaryTheme": "储能",
+      "appearances": 5,
+      "lastSeen": "2026-11-13",
+      "latestReason": "储能+设备出口+国企改革",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "001393",
       "name": "维通利",
       "primaryTheme": "数据中心",
@@ -20410,10 +22500,12 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "power-grid"
+        "power-grid",
+        "energy-storage"
       ],
       "themeNames": [
-        "特高压与电网设备"
+        "特高压与电网设备",
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -20669,6 +22761,54 @@
       ]
     },
     {
+      "code": "002506",
+      "name": "协鑫集成",
+      "primaryTheme": "光伏设备",
+      "appearances": 11,
+      "lastSeen": "2026-11-12",
+      "latestReason": "光伏设备+TOPCon电池+储能",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "energy-storage",
+        "solar-power"
+      ],
+      "themeNames": [
+        "储能系统",
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "603381",
+      "name": "永臻股份",
+      "primaryTheme": "人形机器人",
+      "appearances": 11,
+      "lastSeen": "2026-11-12",
+      "latestReason": "人形机器人",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "energy-storage",
+        "solar-power"
+      ],
+      "themeNames": [
+        "储能系统",
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "002156",
       "name": "通富微电",
       "primaryTheme": "先进封装",
@@ -20794,10 +22934,12 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "power-grid"
+        "power-grid",
+        "wind-power"
       ],
       "themeNames": [
-        "特高压与电网设备"
+        "特高压与电网设备",
+        "风电与海风"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -20848,6 +22990,29 @@
       ]
     },
     {
+      "name": "起帆电缆",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "海缆与电气",
+      "chainPath": "固态电池与新型储能 / 风电 / 海缆与电气",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 9,
+      "lastSeen": "2026-11-12",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "601566",
       "name": "九牧王",
       "primaryTheme": "新零售",
@@ -20870,6 +23035,29 @@
       ]
     },
     {
+      "name": "思美传媒",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "AI营销与广告投放",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 6,
+      "lastSeen": "2026-11-12",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "000573",
       "name": "粤宏远Ａ",
       "primaryTheme": "房地产开发",
@@ -20889,6 +23077,29 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "name": "蓝色光标",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "AI营销与广告投放",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 4,
+      "lastSeen": "2026-11-12",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -20932,6 +23143,28 @@
       "themeNames": [
         "半导体材料",
         "高阶PCB"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "603396",
+      "name": "金辰股份",
+      "primaryTheme": "光伏设备",
+      "appearances": 11,
+      "lastSeen": "2026-11-11",
+      "latestReason": "光伏设备+半导体装备+玻璃基封装",
+      "latestBoard": 3,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -21200,10 +23433,12 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "power-grid"
+        "power-grid",
+        "energy-storage"
       ],
       "themeNames": [
-        "特高压与电网设备"
+        "特高压与电网设备",
+        "储能系统"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -21291,14 +23526,36 @@
       "latestBoard": 0,
       "themeIds": [
         "ai-infra",
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
         "AI算力基建",
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
+      ]
+    },
+    {
+      "code": "002837",
+      "name": "英维克",
+      "primaryTheme": "液冷服务器",
+      "appearances": 7,
+      "lastSeen": "2026-11-11",
+      "latestReason": "液冷服务器+英伟达概念+储能",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
       ]
     },
     {
@@ -21368,6 +23625,28 @@
       ]
     },
     {
+      "code": "000631",
+      "name": "顺发恒能",
+      "primaryTheme": "储能",
+      "appearances": 5,
+      "lastSeen": "2026-11-11",
+      "latestReason": "光伏储能+回购计划",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "603877",
       "name": "太平鸟",
       "primaryTheme": "新零售",
@@ -21384,6 +23663,50 @@
       ],
       "themeNames": [
         "新零售与黄金消费"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "301636",
+      "name": "泽润新能",
+      "primaryTheme": "光伏设备",
+      "appearances": 4,
+      "lastSeen": "2026-11-11",
+      "latestReason": "钙钛矿电池",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "603628",
+      "name": "清源股份",
+      "primaryTheme": "光伏设备",
+      "appearances": 4,
+      "lastSeen": "2026-11-11",
+      "latestReason": "光伏设备+回购+海外支架",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -21570,6 +23893,74 @@
       ]
     },
     {
+      "name": "天地在线",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "AI营销与广告投放",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 18,
+      "lastSeen": "2026-11-10",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "code": "002865",
+      "name": "钧达股份",
+      "primaryTheme": "商业航天",
+      "appearances": 18,
+      "lastSeen": "2026-11-10",
+      "latestReason": "商业航天",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "name": "钧达股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "电池片与组件",
+      "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 18,
+      "lastSeen": "2026-11-10",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "002631",
       "name": "德尔未来",
       "primaryTheme": "家居用品",
@@ -21616,7 +24007,7 @@
     {
       "code": "603955",
       "name": "大千生态",
-      "primaryTheme": "基础建设",
+      "primaryTheme": "机器人概念",
       "appearances": 9,
       "lastSeen": "2026-11-10",
       "latestReason": "羽毛球机器人+宠物经济+定增完成",
@@ -21768,6 +24159,29 @@
       ]
     },
     {
+      "name": "华策影视",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "影视与传媒内容",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 1,
+      "lastSeen": "2026-11-10",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "603778",
       "name": "国晟科技",
       "primaryTheme": "光伏设备",
@@ -21780,10 +24194,34 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "solid-state-battery"
+        "solid-state-battery",
+        "solar-power"
       ],
       "themeNames": [
-        "固态电池"
+        "固态电池",
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "002943",
+      "name": "宇晶股份",
+      "primaryTheme": "半导体设备",
+      "appearances": 17,
+      "lastSeen": "2026-11-09",
+      "latestReason": "通用设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -22128,6 +24566,28 @@
       ]
     },
     {
+      "code": "600207",
+      "name": "安彩高科",
+      "primaryTheme": "光伏设备",
+      "appearances": 11,
+      "lastSeen": "2026-11-06",
+      "latestReason": "光伏设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "002310",
       "name": "东方新能",
       "primaryTheme": "风电",
@@ -22140,10 +24600,12 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "power-grid"
+        "power-grid",
+        "wind-power"
       ],
       "themeNames": [
-        "特高压与电网设备"
+        "特高压与电网设备",
+        "风电与海风"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -22282,6 +24744,29 @@
       ]
     },
     {
+      "name": "东方日升",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "电池片与组件",
+      "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 3,
+      "lastSeen": "2026-11-06",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "600683",
       "name": "京投发展",
       "primaryTheme": "房地产开发",
@@ -22316,10 +24801,12 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "power-grid"
+        "power-grid",
+        "wind-power"
       ],
       "themeNames": [
-        "特高压与电网设备"
+        "特高压与电网设备",
+        "风电与海风"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -22345,6 +24832,96 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "name": "浙文互联",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "AI营销与广告投放",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 15,
+      "lastSeen": "2026-11-05",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "code": "002150",
+      "name": "正泰电源",
+      "primaryTheme": "储能",
+      "appearances": 13,
+      "lastSeen": "2026-11-05",
+      "latestReason": "光伏设备+储能+外销",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "600481",
+      "name": "双良节能",
+      "primaryTheme": "光伏设备",
+      "appearances": 13,
+      "lastSeen": "2026-11-05",
+      "latestReason": "数据中心",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "name": "双良节能",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "硅料与硅片",
+      "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 13,
+      "lastSeen": "2026-11-05",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -22404,13 +24981,38 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "solid-state-battery"
+        "solid-state-battery",
+        "solar-power"
       ],
       "themeNames": [
-        "固态电池"
+        "固态电池",
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "name": "利欧股份",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "AI营销与广告投放",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 9,
+      "lastSeen": "2026-11-05",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -22458,6 +25060,50 @@
       ]
     },
     {
+      "code": "603063",
+      "name": "禾望电气",
+      "primaryTheme": "风电设备",
+      "appearances": 8,
+      "lastSeen": "2026-11-05",
+      "latestReason": "风电设备+储能+氢能",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "001269",
+      "name": "欧晶科技",
+      "primaryTheme": "光伏设备",
+      "appearances": 7,
+      "lastSeen": "2026-11-05",
+      "latestReason": "光伏设备+半导体石英坩埚+大尺寸光伏坩埚",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "603806",
       "name": "福斯特",
       "primaryTheme": "PCB概念",
@@ -22470,10 +25116,12 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "solid-state-battery"
+        "solid-state-battery",
+        "solar-power"
       ],
       "themeNames": [
-        "固态电池"
+        "固态电池",
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -22502,6 +25150,74 @@
       ]
     },
     {
+      "name": "福斯特",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "玻璃胶膜与支架",
+      "chainPath": "固态电池与新型储能 / 光伏 / 玻璃胶膜与支架",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 6,
+      "lastSeen": "2026-11-05",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "code": "002487",
+      "name": "大金重工",
+      "primaryTheme": "风电设备",
+      "appearances": 5,
+      "lastSeen": "2026-11-05",
+      "latestReason": "风电设备+业绩高增+出口欧洲",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "name": "大金重工",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "塔筒桩基与海工",
+      "chainPath": "固态电池与新型储能 / 风电 / 塔筒桩基与海工",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 5,
+      "lastSeen": "2026-11-05",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "002135",
       "name": "东南网架",
       "primaryTheme": "可控核聚变",
@@ -22521,6 +25237,51 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "code": "603185",
+      "name": "弘元绿能",
+      "primaryTheme": "光伏设备",
+      "appearances": 4,
+      "lastSeen": "2026-11-05",
+      "latestReason": "光伏设备+硅料硅片+TOPCon组件",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "name": "弘元绿能",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "硅料与硅片",
+      "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 4,
+      "lastSeen": "2026-11-05",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -22568,6 +25329,51 @@
       ]
     },
     {
+      "code": "688516",
+      "name": "奥特维",
+      "primaryTheme": "光伏设备",
+      "appearances": 3,
+      "lastSeen": "2026-11-05",
+      "latestReason": "太空光伏+钙钛矿电池+半导体封测",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "name": "奥特维",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "光伏设备",
+      "chainPath": "固态电池与新型储能 / 光伏 / 光伏设备",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 3,
+      "lastSeen": "2026-11-05",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "300438",
       "name": "鹏辉能源",
       "primaryTheme": "固态电池",
@@ -22587,6 +25393,118 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "name": "鹏辉能源",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "系统与储能",
+      "segment": "储能电芯与PACK",
+      "chainPath": "固态电池与新型储能 / 系统与储能 / 储能电芯与PACK",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-11-05",
+      "latestBoard": 0,
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "code": "300093",
+      "name": "金刚光伏",
+      "primaryTheme": "算力租赁",
+      "appearances": 2,
+      "lastSeen": "2026-11-05",
+      "latestReason": "算力租赁+HJT电池+风电",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "300751",
+      "name": "迈为股份",
+      "primaryTheme": "光伏设备",
+      "appearances": 2,
+      "lastSeen": "2026-11-05",
+      "latestReason": "光伏设备+钙钛矿电池+HJT设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "688429",
+      "name": "时创能源",
+      "primaryTheme": "光伏设备",
+      "appearances": 2,
+      "lastSeen": "2026-11-05",
+      "latestReason": "光伏设备+BC电池+减亏",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "name": "迈为股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "光伏设备",
+      "chainPath": "固态电池与新型储能 / 光伏 / 光伏设备",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-11-05",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -22891,6 +25809,28 @@
       ]
     },
     {
+      "code": "002309",
+      "name": "中利集团",
+      "primaryTheme": "光伏设备",
+      "appearances": 12,
+      "lastSeen": "2026-11-04",
+      "latestReason": "光伏设备+光纤概念+国企改革",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "600584",
       "name": "长电科技",
       "primaryTheme": "先进封装",
@@ -23052,6 +25992,28 @@
       ]
     },
     {
+      "code": "603248",
+      "name": "锡华科技",
+      "primaryTheme": "风电设备",
+      "appearances": 7,
+      "lastSeen": "2026-11-04",
+      "latestReason": "风电设备+大兆瓦产品",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "300489",
       "name": "光智科技",
       "primaryTheme": "先进封装",
@@ -23110,14 +26072,36 @@
       "latestBoard": 0,
       "themeIds": [
         "robotics",
-        "solid-state-battery"
+        "energy-storage"
       ],
       "themeNames": [
         "人形机器人",
-        "固态电池"
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
+      ]
+    },
+    {
+      "code": "301658",
+      "name": "首航新能",
+      "primaryTheme": "储能",
+      "appearances": 6,
+      "lastSeen": "2026-11-04",
+      "latestReason": "光伏设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
       ]
     },
     {
@@ -23386,10 +26370,12 @@
       "evidence": "近期涨停样本",
       "themeIds": [
         "power-grid",
+        "wind-power",
         "fusion"
       ],
       "themeNames": [
         "特高压与电网设备",
+        "风电与海风",
         "可控核聚变"
       ],
       "evidenceTypes": [
@@ -23521,10 +26507,12 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
-        "real-estate"
+        "real-estate",
+        "wind-power"
       ],
       "themeNames": [
-        "地产与基建"
+        "地产与基建",
+        "风电与海风"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -23641,6 +26629,28 @@
       ]
     },
     {
+      "code": "002201",
+      "name": "九鼎新材",
+      "primaryTheme": "商业航天",
+      "appearances": 11,
+      "lastSeen": "2026-11-02",
+      "latestReason": "玻璃玻纤+商业航天+风电叶片",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "000037",
       "name": "深南电A",
       "primaryTheme": "电力",
@@ -23685,6 +26695,29 @@
       ]
     },
     {
+      "name": "视觉中国",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "视觉版权与数字内容",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / 视觉版权与数字内容",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 7,
+      "lastSeen": "2026-11-02",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "000813",
       "name": "德展健康",
       "primaryTheme": "创新药",
@@ -23726,6 +26759,75 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "name": "捷成股份",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "视觉版权与数字内容",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / 视觉版权与数字内容",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 3,
+      "lastSeen": "2026-11-02",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "芒果超媒",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "影视与传媒内容",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 3,
+      "lastSeen": "2026-11-02",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "因赛集团",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "AI营销与广告投放",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-11-02",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -24069,6 +27171,73 @@
       ]
     },
     {
+      "code": "002531",
+      "name": "天顺风能",
+      "primaryTheme": "风电设备",
+      "appearances": 7,
+      "lastSeen": "2026-10-29",
+      "latestReason": "风电设备+中标+导管架龙头",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "name": "天顺风能",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "塔筒桩基与海工",
+      "chainPath": "固态电池与新型储能 / 风电 / 塔筒桩基与海工",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 7,
+      "lastSeen": "2026-10-29",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "code": "301079",
+      "name": "邵阳液压",
+      "primaryTheme": "商业航天",
+      "appearances": 4,
+      "lastSeen": "2026-10-29",
+      "latestReason": "拟收购新承航锐+商业航天+液压龙头",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "600501",
       "name": "航天晨光",
       "primaryTheme": "可控核聚变",
@@ -24103,9 +27272,11 @@
       "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
+        "wind-power",
         "fusion"
       ],
       "themeNames": [
+        "风电与海风",
         "可控核聚变"
       ],
       "evidenceTypes": [
@@ -24251,7 +27422,7 @@
     {
       "code": "002534",
       "name": "西子洁能",
-      "primaryTheme": "数据中心",
+      "primaryTheme": "可控核聚变",
       "appearances": 4,
       "lastSeen": "2026-10-28",
       "latestReason": "算力储能+燃机锅炉+在手订单",
@@ -24746,7 +27917,7 @@
     {
       "code": "688626",
       "name": "翔宇医疗",
-      "primaryTheme": "医疗器械",
+      "primaryTheme": "机器人概念",
       "appearances": 2,
       "lastSeen": "2026-10-20",
       "latestReason": "人脑工程+机器人概念+医疗器械",
@@ -24878,6 +28049,51 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "code": "600732",
+      "name": "爱旭股份",
+      "primaryTheme": "光伏设备",
+      "appearances": 5,
+      "lastSeen": "2026-10-16",
+      "latestReason": "光伏设备+BC电池+业绩减亏",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "name": "爱旭股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "电池片与组件",
+      "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 5,
+      "lastSeen": "2026-10-16",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -25150,6 +28366,52 @@
       ]
     },
     {
+      "name": "双一科技",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "叶片与复材",
+      "chainPath": "固态电池与新型储能 / 风电 / 叶片与复材",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-10-12",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "三人行",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "AI营销与广告投放",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 13,
+      "lastSeen": "2026-10-09",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "605399",
       "name": "晨光新材",
       "primaryTheme": "化学制品",
@@ -25329,6 +28591,28 @@
       ]
     },
     {
+      "code": "002513",
+      "name": "蓝丰生化",
+      "primaryTheme": "光伏设备",
+      "appearances": 3,
+      "lastSeen": "2026-09-30",
+      "latestReason": "光伏设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "name": "国轩高科",
       "code": "",
       "direction": "固态电池与新型储能",
@@ -25433,11 +28717,11 @@
       "latestBoard": 0,
       "themeIds": [
         "ai-infra",
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
         "AI算力基建",
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -25502,10 +28786,12 @@
       "lastSeen": "2026-09-21",
       "latestBoard": 0,
       "themeIds": [
-        "advanced-pcb"
+        "advanced-pcb",
+        "wind-power"
       ],
       "themeNames": [
-        "高阶PCB"
+        "高阶PCB",
+        "风电与海风"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -25576,6 +28862,29 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "name": "智光电气",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "系统与储能",
+      "segment": "储能集成与PCS",
+      "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 6,
+      "lastSeen": "2026-09-21",
+      "latestBoard": 0,
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -25809,6 +29118,28 @@
       ]
     },
     {
+      "code": "600330",
+      "name": "天通股份",
+      "primaryTheme": "商业航天",
+      "appearances": 25,
+      "lastSeen": "2026-09-14",
+      "latestReason": "铌酸锂晶体+光模块+商业航天",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "603285",
       "name": "键邦股份",
       "primaryTheme": "锂电池概念",
@@ -25858,7 +29189,7 @@
     {
       "code": "603650",
       "name": "彤程新材",
-      "primaryTheme": "芯片",
+      "primaryTheme": "光刻机",
       "appearances": 6,
       "lastSeen": "2026-09-09",
       "latestReason": "光刻机+芯片+国产替代",
@@ -25922,6 +29253,75 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "name": "科陆电子",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "系统与储能",
+      "segment": "储能集成与PCS",
+      "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 4,
+      "lastSeen": "2026-09-09",
+      "latestBoard": 0,
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "润邦股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "塔筒桩基与海工",
+      "chainPath": "固态电池与新型储能 / 风电 / 塔筒桩基与海工",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-09-07",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "易点天下",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "AI营销与广告投放",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 4,
+      "lastSeen": "2026-09-04",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -26195,6 +29595,29 @@
       ]
     },
     {
+      "name": "金风科技",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "风电整机",
+      "chainPath": "固态电池与新型储能 / 风电 / 风电整机",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 7,
+      "lastSeen": "2026-08-19",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "name": "斯达半导",
       "code": "",
       "direction": "AI算力与光互连",
@@ -26380,6 +29803,29 @@
       ]
     },
     {
+      "name": "省广集团",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "AI营销与广告投放",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 7,
+      "lastSeen": "2026-08-13",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "601108",
       "name": "财通证券",
       "primaryTheme": "证券",
@@ -26467,6 +29913,29 @@
       ],
       "themeNames": [
         "固态电池"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "福莱特",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "玻璃胶膜与支架",
+      "chainPath": "固态电池与新型储能 / 光伏 / 玻璃胶膜与支架",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-08-07",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -26602,6 +30071,29 @@
       ],
       "themeNames": [
         "可控核聚变"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "通威股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "硅料与硅片",
+      "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-08-03",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -26902,6 +30394,29 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "name": "德业股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "逆变器",
+      "chainPath": "固态电池与新型储能 / 光伏 / 逆变器",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 6,
+      "lastSeen": "2026-07-23",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
       ]
     },
     {
@@ -27251,6 +30766,29 @@
       ]
     },
     {
+      "name": "明阳智能",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "风电整机",
+      "chainPath": "固态电池与新型储能 / 风电 / 风电整机",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 4,
+      "lastSeen": "2026-07-10",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "name": "抚顺特钢",
       "code": "",
       "direction": "可控核聚变与核能材料",
@@ -27342,6 +30880,29 @@
       ]
     },
     {
+      "name": "TCL中环",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "硅料与硅片",
+      "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 9,
+      "lastSeen": "2026-07-07",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "name": "银轮股份",
       "code": "",
       "direction": "人形机器人与具身智能",
@@ -27405,6 +30966,29 @@
       ],
       "themeNames": [
         "人形机器人"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "泰胜风能",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "塔筒桩基与海工",
+      "chainPath": "固态电池与新型储能 / 风电 / 塔筒桩基与海工",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-07-03",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -27497,6 +31081,29 @@
       ],
       "themeNames": [
         "人形机器人"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "时代新材",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "叶片与复材",
+      "chainPath": "固态电池与新型储能 / 风电 / 叶片与复材",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 5,
+      "lastSeen": "2026-07-02",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -27829,6 +31436,29 @@
       ]
     },
     {
+      "name": "东方电缆",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "海缆与电气",
+      "chainPath": "固态电池与新型储能 / 风电 / 海缆与电气",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-06-29",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "code": "301033",
       "name": "迈普医学",
       "primaryTheme": "医疗器械",
@@ -27890,6 +31520,29 @@
       ],
       "themeNames": [
         "AI算力基建"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "中信博",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "玻璃胶膜与支架",
+      "chainPath": "固态电池与新型储能 / 光伏 / 玻璃胶膜与支架",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 1,
+      "lastSeen": "2026-06-24",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -28012,6 +31665,29 @@
       ]
     },
     {
+      "name": "晶澳科技",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "电池片与组件",
+      "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 1,
+      "lastSeen": "2026-06-10",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "name": "沪硅产业",
       "code": "",
       "direction": "AI算力与光互连",
@@ -28060,6 +31736,29 @@
       ]
     },
     {
+      "name": "中天科技",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "海缆与电气",
+      "chainPath": "固态电池与新型储能 / 风电 / 海缆与电气",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 7,
+      "lastSeen": "2026-06-08",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "name": "格灵深瞳",
       "code": "",
       "direction": "AI端侧与智能终端",
@@ -28100,6 +31799,29 @@
       ],
       "themeNames": [
         "AI算力基建"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "大全能源",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "硅料与硅片",
+      "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 1,
+      "lastSeen": "2026-06-04",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -28165,10 +31887,10 @@
       "lastSeen": "2026-05-28",
       "latestBoard": 0,
       "themeIds": [
-        "solid-state-battery"
+        "energy-storage"
       ],
       "themeNames": [
-        "固态电池"
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -28385,6 +32107,29 @@
       ]
     },
     {
+      "name": "帝尔激光",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "光伏设备",
+      "chainPath": "固态电池与新型储能 / 光伏 / 光伏设备",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 1,
+      "lastSeen": "2026-04-17",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "name": "欣旺达",
       "code": "",
       "direction": "AI端侧与智能终端",
@@ -28399,11 +32144,11 @@
       "latestBoard": 0,
       "themeIds": [
         "ai-edge",
-        "solid-state-battery"
+        "energy-storage"
       ],
       "themeNames": [
         "AI端侧与智能终端",
-        "固态电池"
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -28529,6 +32274,29 @@
       ]
     },
     {
+      "name": "捷佳伟创",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "光伏设备",
+      "chainPath": "固态电池与新型储能 / 光伏 / 光伏设备",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-03-20",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "name": "上能电气",
       "code": "",
       "direction": "固态电池与新型储能",
@@ -28542,10 +32310,10 @@
       "lastSeen": "2026-03-20",
       "latestBoard": 0,
       "themeIds": [
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -28658,11 +32426,11 @@
       "latestBoard": 0,
       "themeIds": [
         "ai-infra",
-        "renewables"
+        "energy-storage"
       ],
       "themeNames": [
         "AI算力基建",
-        "光储风"
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -28692,6 +32460,29 @@
       ]
     },
     {
+      "name": "光线传媒",
+      "code": "",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "影视与传媒内容",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 1,
+      "lastSeen": "2026-02-10",
+      "latestBoard": 0,
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "name": "天孚通信",
       "code": "",
       "direction": "AI算力与光互连",
@@ -28709,6 +32500,29 @@
       ],
       "themeNames": [
         "光通信与CPO"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "晶科能源",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "电池片与组件",
+      "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-02-04",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -28738,6 +32552,29 @@
       ]
     },
     {
+      "name": "高测股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "光伏设备",
+      "chainPath": "固态电池与新型储能 / 光伏 / 光伏设备",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 2,
+      "lastSeen": "2026-01-23",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
       "name": "四维图新",
       "code": "",
       "direction": "商业航天与卫星互联网",
@@ -28755,6 +32592,29 @@
       ],
       "themeNames": [
         "商业航天"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "隆基绿能",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "硅料与硅片",
+      "chainPath": "固态电池与新型储能 / 光伏 / 硅料与硅片",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": true,
+      "appearances": 1,
+      "lastSeen": "2026-01-23",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -29899,11 +33759,11 @@
       "latestBoard": 0,
       "themeIds": [
         "ai-edge",
-        "solid-state-battery"
+        "energy-storage"
       ],
       "themeNames": [
         "AI端侧与智能终端",
-        "固态电池"
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -30199,10 +34059,12 @@
       "lastSeen": "",
       "latestBoard": 0,
       "themeIds": [
-        "solid-state-battery"
+        "solid-state-battery",
+        "energy-storage"
       ],
       "themeNames": [
-        "固态电池"
+        "固态电池",
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -30222,10 +34084,12 @@
       "lastSeen": "",
       "latestBoard": 0,
       "themeIds": [
-        "solid-state-battery"
+        "solid-state-battery",
+        "energy-storage"
       ],
       "themeNames": [
-        "固态电池"
+        "固态电池",
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -30268,10 +34132,12 @@
       "lastSeen": "",
       "latestBoard": 0,
       "themeIds": [
-        "solid-state-battery"
+        "solid-state-battery",
+        "energy-storage"
       ],
       "themeNames": [
-        "固态电池"
+        "固态电池",
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -30324,29 +34190,6 @@
       ]
     },
     {
-      "name": "星云股份",
-      "code": "",
-      "direction": "固态电池与新型储能",
-      "group": "系统与储能",
-      "segment": "电池安全检测",
-      "chainPath": "固态电池与新型储能 / 系统与储能 / 电池安全检测",
-      "evidence": "产业核心候选",
-      "verification": "待公告与收入占比核验",
-      "observed": false,
-      "appearances": 0,
-      "lastSeen": "",
-      "latestBoard": 0,
-      "themeIds": [
-        "solid-state-battery"
-      ],
-      "themeNames": [
-        "固态电池"
-      ],
-      "evidenceTypes": [
-        "产业核心候选"
-      ]
-    },
-    {
       "name": "金山办公",
       "code": "",
       "direction": "AI端侧与智能终端",
@@ -30370,12 +34213,12 @@
       ]
     },
     {
-      "name": "阳光电源",
+      "name": "华扬联众",
       "code": "",
-      "direction": "固态电池与新型储能",
-      "group": "系统与储能",
-      "segment": "储能集成与PCS",
-      "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "AI营销与广告投放",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / AI营销与广告投放",
       "evidence": "产业核心候选",
       "verification": "待公告与收入占比核验",
       "observed": false,
@@ -30383,22 +34226,22 @@
       "lastSeen": "",
       "latestBoard": 0,
       "themeIds": [
-        "renewables"
+        "media-ai"
       ],
       "themeNames": [
-        "光储风"
+        "AI应用与传媒"
       ],
       "evidenceTypes": [
         "产业核心候选"
       ]
     },
     {
-      "name": "盛弘股份",
+      "name": "万达电影",
       "code": "",
-      "direction": "固态电池与新型储能",
-      "group": "系统与储能",
-      "segment": "储能集成与PCS",
-      "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "影视与传媒内容",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
       "evidence": "产业核心候选",
       "verification": "待公告与收入占比核验",
       "observed": false,
@@ -30406,22 +34249,22 @@
       "lastSeen": "",
       "latestBoard": 0,
       "themeIds": [
-        "renewables"
+        "media-ai"
       ],
       "themeNames": [
-        "光储风"
+        "AI应用与传媒"
       ],
       "evidenceTypes": [
         "产业核心候选"
       ]
     },
     {
-      "name": "南都电源",
+      "name": "分众传媒",
       "code": "",
-      "direction": "固态电池与新型储能",
-      "group": "系统与储能",
-      "segment": "储能集成与PCS",
-      "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+      "direction": "AI端侧与智能终端",
+      "group": "应用与生态",
+      "segment": "影视与传媒内容",
+      "chainPath": "AI端侧与智能终端 / 应用与生态 / 影视与传媒内容",
       "evidence": "产业核心候选",
       "verification": "待公告与收入占比核验",
       "observed": false,
@@ -30429,33 +34272,10 @@
       "lastSeen": "",
       "latestBoard": 0,
       "themeIds": [
-        "renewables"
+        "media-ai"
       ],
       "themeNames": [
-        "光储风"
-      ],
-      "evidenceTypes": [
-        "产业核心候选"
-      ]
-    },
-    {
-      "name": "青鸟消防",
-      "code": "",
-      "direction": "固态电池与新型储能",
-      "group": "系统与储能",
-      "segment": "热管理与消防",
-      "chainPath": "固态电池与新型储能 / 系统与储能 / 热管理与消防",
-      "evidence": "产业核心候选",
-      "verification": "待公告与收入占比核验",
-      "observed": false,
-      "appearances": 0,
-      "lastSeen": "",
-      "latestBoard": 0,
-      "themeIds": [
-        "renewables"
-      ],
-      "themeNames": [
-        "光储风"
+        "AI应用与传媒"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -30617,6 +34437,169 @@
       ],
       "themeNames": [
         "商业航天"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "阳光电源",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "系统与储能",
+      "segment": "储能集成与PCS",
+      "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "energy-storage",
+        "solar-power"
+      ],
+      "themeNames": [
+        "储能系统",
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "盛弘股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "系统与储能",
+      "segment": "储能集成与PCS",
+      "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "南都电源",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "系统与储能",
+      "segment": "储能集成与PCS",
+      "chainPath": "固态电池与新型储能 / 系统与储能 / 储能集成与PCS",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "派能科技",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "系统与储能",
+      "segment": "储能电芯与PACK",
+      "chainPath": "固态电池与新型储能 / 系统与储能 / 储能电芯与PACK",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "青鸟消防",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "系统与储能",
+      "segment": "热管理与消防",
+      "chainPath": "固态电池与新型储能 / 系统与储能 / 热管理与消防",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "国安达",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "系统与储能",
+      "segment": "热管理与消防",
+      "chainPath": "固态电池与新型储能 / 系统与储能 / 热管理与消防",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "星云股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "系统与储能",
+      "segment": "电池安全检测",
+      "chainPath": "固态电池与新型储能 / 系统与储能 / 电池安全检测",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "energy-storage"
+      ],
+      "themeNames": [
+        "储能系统"
       ],
       "evidenceTypes": [
         "产业核心候选"
@@ -30893,6 +34876,259 @@
       ],
       "themeNames": [
         "高阶PCB"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "运达股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "风电整机",
+      "chainPath": "固态电池与新型储能 / 风电 / 风电整机",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "三一重能",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "风电整机",
+      "chainPath": "固态电池与新型储能 / 风电 / 风电整机",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "海力风电",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "塔筒桩基与海工",
+      "chainPath": "固态电池与新型储能 / 风电 / 塔筒桩基与海工",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "日月股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "铸锻件与轴承",
+      "chainPath": "固态电池与新型储能 / 风电 / 铸锻件与轴承",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "新强联",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "铸锻件与轴承",
+      "chainPath": "固态电池与新型储能 / 风电 / 铸锻件与轴承",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "金雷股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "风电",
+      "segment": "铸锻件与轴承",
+      "chainPath": "固态电池与新型储能 / 风电 / 铸锻件与轴承",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "wind-power"
+      ],
+      "themeNames": [
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "天合光能",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "电池片与组件",
+      "chainPath": "固态电池与新型储能 / 光伏 / 电池片与组件",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "锦浪科技",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "逆变器",
+      "chainPath": "固态电池与新型储能 / 光伏 / 逆变器",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "固德威",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "逆变器",
+      "chainPath": "固态电池与新型储能 / 光伏 / 逆变器",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "禾迈股份",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "逆变器",
+      "chainPath": "固态电池与新型储能 / 光伏 / 逆变器",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
+      ],
+      "evidenceTypes": [
+        "产业核心候选"
+      ]
+    },
+    {
+      "name": "昱能科技",
+      "code": "",
+      "direction": "固态电池与新型储能",
+      "group": "光伏",
+      "segment": "逆变器",
+      "chainPath": "固态电池与新型储能 / 光伏 / 逆变器",
+      "evidence": "产业核心候选",
+      "verification": "待公告与收入占比核验",
+      "observed": false,
+      "appearances": 0,
+      "lastSeen": "",
+      "latestBoard": 0,
+      "themeIds": [
+        "solar-power"
+      ],
+      "themeNames": [
+        "光伏产业链"
       ],
       "evidenceTypes": [
         "产业核心候选"

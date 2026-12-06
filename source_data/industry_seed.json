@@ -259,12 +259,32 @@
           ]
         },
         {
+          "name": "风电",
+          "segments": [
+            {"name": "风电整机", "themeIds": ["wind-power"], "stocks": ["金风科技", "明阳智能", "运达股份", "三一重能"]},
+            {"name": "塔筒桩基与海工", "themeIds": ["wind-power"], "stocks": ["大金重工", "天顺风能", "泰胜风能", "海力风电", "润邦股份"]},
+            {"name": "海缆与电气", "themeIds": ["wind-power"], "stocks": ["东方电缆", "中天科技", "起帆电缆"]},
+            {"name": "铸锻件与轴承", "themeIds": ["wind-power"], "stocks": ["日月股份", "新强联", "金雷股份"]},
+            {"name": "叶片与复材", "themeIds": ["wind-power"], "stocks": ["中材科技", "时代新材", "双一科技"]}
+          ]
+        },
+        {
+          "name": "光伏",
+          "segments": [
+            {"name": "硅料与硅片", "themeIds": ["solar-power"], "stocks": ["通威股份", "大全能源", "TCL中环", "隆基绿能", "弘元绿能", "双良节能"]},
+            {"name": "电池片与组件", "themeIds": ["solar-power"], "stocks": ["通威股份", "隆基绿能", "晶澳科技", "天合光能", "晶科能源", "爱旭股份", "钧达股份", "东方日升"]},
+            {"name": "逆变器", "themeIds": ["solar-power"], "stocks": ["阳光电源", "锦浪科技", "固德威", "德业股份", "禾迈股份", "昱能科技"]},
+            {"name": "光伏设备", "themeIds": ["solar-power"], "stocks": ["迈为股份", "捷佳伟创", "奥特维", "帝尔激光", "高测股份"]},
+            {"name": "玻璃胶膜与支架", "themeIds": ["solar-power"], "stocks": ["福莱特", "亚玛顿", "福斯特", "中信博"]}
+          ]
+        },
+        {
           "name": "系统与储能",
           "segments": [
-            {"name": "储能集成与PCS", "themeIds": ["renewables"], "stocks": ["阳光电源", "科华数据", "上能电气", "盛弘股份", "南都电源"]},
-            {"name": "BMS与PACK", "themeIds": ["solid-state-battery"], "stocks": ["均胜电子", "德赛电池", "欣旺达", "亿纬锂能"]},
-            {"name": "热管理与消防", "themeIds": ["renewables"], "stocks": ["英维克", "申菱环境", "青鸟消防"]},
-            {"name": "电池安全检测", "themeIds": ["solid-state-battery"], "stocks": ["星云股份", "杭可科技"]}
+            {"name": "储能集成与PCS", "themeIds": ["energy-storage"], "stocks": ["阳光电源", "科华数据", "上能电气", "盛弘股份", "南都电源", "科陆电子", "智光电气"]},
+            {"name": "储能电芯与PACK", "themeIds": ["energy-storage"], "stocks": ["宁德时代", "亿纬锂能", "比亚迪", "鹏辉能源", "派能科技", "均胜电子", "德赛电池", "欣旺达"]},
+            {"name": "热管理与消防", "themeIds": ["energy-storage"], "stocks": ["英维克", "申菱环境", "青鸟消防", "国安达"]},
+            {"name": "电池安全检测", "themeIds": ["energy-storage"], "stocks": ["星云股份", "杭可科技"]}
           ]
         }
       ]
@@ -314,6 +334,9 @@
           "segments": [
             {"name": "办公与生产力Agent", "themeIds": ["media-ai"], "stocks": ["金山办公", "科大讯飞", "万兴科技", "彩讯股份", "汉得信息", "致远互联", "用友网络", "泛微网络"]},
             {"name": "AI视频与内容", "themeIds": ["media-ai"], "stocks": ["万兴科技", "昆仑万维", "中文在线", "当虹科技"]},
+            {"name": "AI营销与广告投放", "themeIds": ["media-ai"], "stocks": ["蓝色光标", "利欧股份", "引力传媒", "省广集团", "易点天下", "因赛集团", "思美传媒", "天地在线", "三人行", "华扬联众", "浙文互联"]},
+            {"name": "视觉版权与数字内容", "themeIds": ["media-ai"], "stocks": ["视觉中国", "捷成股份", "中文在线", "掌阅科技"]},
+            {"name": "影视与传媒内容", "themeIds": ["media-ai"], "stocks": ["芒果超媒", "光线传媒", "华策影视", "上海电影", "博纳影业", "万达电影", "分众传媒"]},
             {"name": "端侧视觉与交互", "themeIds": ["ai-edge"], "stocks": ["虹软科技", "当虹科技", "格灵深瞳"]}
           ]
         }
