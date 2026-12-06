@@ -130,33 +130,28 @@ for (const width of [320, 360, 390, 430]) {
     return {
       overflow: document.documentElement.scrollWidth - innerWidth,
       filter: rect('.filter-chip'),
-      layout: document.querySelector('[data-layout].is-active')?.dataset.layout,
-      mindRoot: rect('.mind-focus'),
-      mindCategory: rect('.mind-leaf.is-category'),
-      mindCategoryCopy: rect('.mind-leaf.is-category .mind-leaf-copy strong')
+      card: rect('.theme-card'),
+      cardTitle: rect('.theme-card h3')
     };
   })()`);
 
-  await evaluate(client, `document.querySelector('.mind-leaf.is-category').click()`);
+  await evaluate(client, `document.querySelectorAll('.filter-chip')[1].click()`);
   await sleep(100);
-  const mindmapOpen = await evaluate(client, `(() => {
-    const leaves = [...document.querySelectorAll('.mind-leaf.is-theme')];
-    const leaf = leaves.find((item) => item.textContent.includes('半导体')) || leaves[0];
-    const box = leaf.getBoundingClientRect();
-    const root = document.querySelector('.mind-focus').getBoundingClientRect();
+  const filtered = await evaluate(client, `(() => {
+    const cards = [...document.querySelectorAll('.theme-card')];
+    const card = cards.find((item) => item.textContent.includes('半导体')) || cards[0];
+    const box = card.getBoundingClientRect();
     return {
-      categoryFocused: document.querySelector('.mind-focus-copy strong')?.textContent,
-      leafWidth: Math.round(box.width),
-      leafHeight: Math.round(box.height),
-      rootWidth: Math.round(root.width),
-      themeLeaves: document.querySelectorAll('.mind-leaf.is-theme').length,
+      cardWidth: Math.round(box.width),
+      cardHeight: Math.round(box.height),
+      themeCards: cards.length,
       overflow: document.documentElement.scrollWidth - innerWidth
     };
   })()`);
   await evaluate(client, `(() => {
-    const leaves = [...document.querySelectorAll('.mind-leaf.is-theme')];
-    const leaf = leaves.find((item) => item.textContent.includes('半导体')) || leaves[0];
-    leaf.click();
+    const cards = [...document.querySelectorAll('.theme-card')];
+    const card = cards.find((item) => item.textContent.includes('半导体')) || cards[0];
+    card.click();
   })()`);
   await sleep(120);
   const detail = await evaluate(client, `(() => {
@@ -186,7 +181,7 @@ for (const width of [320, 360, 390, 430]) {
     };
   })()`);
   await evaluate(client, `document.querySelector('[data-close="detail"]').click()`);
-  results.push({ width, home, topbarAfterScroll, library, mindmapOpen, detail });
+  results.push({ width, home, topbarAfterScroll, library, filtered, detail });
 }
 
 console.log(JSON.stringify(results, null, 2));

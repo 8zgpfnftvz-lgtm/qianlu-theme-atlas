@@ -1,5 +1,5 @@
 /* 潜庐题材库 · offline shell */
-const CACHE_VERSION = "qianlu-theme-gaps-v20261206-19";
+const CACHE_VERSION = "qianlu-theme-cardlist-v20261206-20";
 const APP_SHELL = [
   "./",
   "./index.html",

@@ -19,7 +19,6 @@
     category: "all",
     query: "",
     sort: "heat",
-    libraryLayout: loadLibraryLayout(),
     bookmarks: loadBookmarks(),
     installPrompt: null,
   };
@@ -58,7 +57,6 @@
       "categoryFilters",
       "activeFilterText",
       "sortSelect",
-      "themeMindmap",
       "themeGrid",
       "libraryEmpty",
       "clearSearchBtn",
@@ -108,22 +106,6 @@
       return new Set(Array.isArray(parsed) ? parsed.map(String) : []);
     } catch {
       return new Set();
-    }
-  }
-
-  function loadLibraryLayout() {
-    try {
-      return localStorage.getItem("qianlu-theme-layout") === "cards" ? "cards" : "mindmap";
-    } catch {
-      return "mindmap";
-    }
-  }
-
-  function saveLibraryLayout(layout) {
-    try {
-      localStorage.setItem("qianlu-theme-layout", layout);
-    } catch {
-      // Layout preference is optional.
     }
   }
 
@@ -411,20 +393,12 @@
       state.query ? `“${state.query}”` : "",
     ].filter(Boolean).join(" · ");
     els.libraryEmpty.hidden = themes.length > 0;
-    const showMindmap = state.libraryLayout === "mindmap";
-    els.librarySearchWrap.hidden = showMindmap;
-    els.categoryFilters.hidden = showMindmap;
+    els.librarySearchWrap.hidden = false;
+    els.categoryFilters.hidden = false;
     const sortControl = $(".sort-control");
-    if (sortControl) sortControl.hidden = showMindmap;
-    els.themeMindmap.hidden = themes.length === 0 || !showMindmap;
-    els.themeGrid.hidden = themes.length === 0 || showMindmap;
+    if (sortControl) sortControl.hidden = false;
+    els.themeGrid.hidden = themes.length === 0;
     els.themeGrid.innerHTML = themes.map((theme) => themeCardTemplate(theme)).join("");
-    els.themeMindmap.innerHTML = themes.length ? mindmapTemplate(themes) : "";
-    $$("[data-layout]").forEach((button) => {
-      const active = button.dataset.layout === state.libraryLayout;
-      button.classList.toggle("is-active", active);
-      button.setAttribute("aria-pressed", String(active));
-    });
     const inlineCount = $("#inlineSearchCount");
     if (inlineCount) inlineCount.textContent = `${themes.length} 条`;
   }
@@ -504,7 +478,6 @@
 
   function themeCardTemplate(theme) {
     const category = categoryById(theme.category);
-    const tags = [...(theme.tags || []), ...(theme.aliases || []).slice(0, 1)];
     return `
       <button class="theme-card" type="button" data-theme="${escapeHtml(theme.id)}">
         <span class="card-topline">
@@ -512,13 +485,10 @@
           <span class="freshness">${theme.freshness ? formatShortDate(theme.freshness) : "样本"}</span>
         </span>
         <h3>${escapeHtml(theme.name)}</h3>
-        <span class="card-tags">
-          ${tags.slice(0, 3).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("")}
-        </span>
         <span class="card-footer">
           <span class="card-metrics">
-            <span><b>${theme.metrics.uniqueStocks}</b>标的</span>
-            <span><b>${theme.eventCount}</b>催化</span>
+            <span><b>${theme.metrics.coreCandidates || 0}</b>核心</span>
+            <span><b>${theme.metrics.uniqueStocks}</b>盘面</span>
             <span><b>${theme.metrics.heat}</b>热度</span>
           </span>
           <span class="card-arrow">↗</span>
@@ -936,14 +906,6 @@
       const jump = event.target.closest("[data-jump]");
       if (jump) {
         switchView(jump.dataset.jump);
-        return;
-      }
-
-      const layoutButton = event.target.closest("[data-layout]");
-      if (layoutButton) {
-        state.libraryLayout = layoutButton.dataset.layout === "cards" ? "cards" : "mindmap";
-        saveLibraryLayout(state.libraryLayout);
-        renderLibrary();
         return;
       }
 
