@@ -1,0 +1,152 @@
+#!/usr/bin/env node
+/* Multi-viewport mobile layout metrics for the static PWA. */
+
+const endpoint = process.env.CDP_ENDPOINT || "http://127.0.0.1:9222";
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function target() {
+  const targets = await (await fetch(`${endpoint}/json/list`)).json();
+  const page = targets.find((item) => item.type === "page" && item.url.includes("127.0.0.1"));
+  if (!page) throw new Error("No localhost page target");
+  return page;
+}
+
+async function websocket(url) {
+  const socket = new WebSocket(url);
+  const pending = new Map();
+  let id = 0;
+  await new Promise((resolve, reject) => {
+    socket.addEventListener("open", resolve, { once: true });
+    socket.addEventListener("error", reject, { once: true });
+  });
+  socket.addEventListener("message", (event) => {
+    const message = JSON.parse(event.data);
+    const item = pending.get(message.id);
+    if (!item) return;
+    pending.delete(message.id);
+    if (message.error) item.reject(new Error(message.error.message));
+    else item.resolve(message.result);
+  });
+  return {
+    send(method, params = {}) {
+      const requestId = ++id;
+      return new Promise((resolve, reject) => {
+        pending.set(requestId, { resolve, reject });
+        socket.send(JSON.stringify({ id: requestId, method, params }));
+      });
+    },
+    close: () => socket.close(),
+  };
+}
+
+async function evaluate(client, expression) {
+  const response = await client.send("Runtime.evaluate", {
+    expression,
+    returnByValue: true,
+    awaitPromise: true,
+  });
+  if (response.exceptionDetails) throw new Error(response.exceptionDetails.text);
+  return response.result.value;
+}
+
+const page = await target();
+const client = await websocket(page.webSocketDebuggerUrl);
+await client.send("Runtime.enable");
+await client.send("Page.enable");
+await client.send("Network.enable");
+await client.send("Network.setCacheDisabled", { cacheDisabled: true });
+await client.send("Network.setBypassServiceWorker", { bypass: true });
+await evaluate(client, `navigator.serviceWorker?.getRegistrations().then((items) => Promise.all(items.map((item) => item.unregister())))`);
+
+const base = page.url.split("?")[0].split("#")[0];
+const results = [];
+
+for (const width of [320, 360, 390, 430]) {
+  await client.send("Emulation.setDeviceMetricsOverride", {
+    width,
+    height: 844,
+    deviceScaleFactor: 2,
+    mobile: true,
+  });
+  await client.send("Page.navigate", { url: `${base}?m=${width}-${Date.now()}#home` });
+  await sleep(650);
+  const home = await evaluate(client, `(() => {
+    const rect = (selector) => {
+      const el = document.querySelector(selector);
+      if (!el) return null;
+      const box = el.getBoundingClientRect();
+      const style = getComputedStyle(el);
+      return {
+        x: Math.round(box.x), y: Math.round(box.y),
+        w: Math.round(box.width), h: Math.round(box.height),
+        font: style.fontSize, line: style.lineHeight
+      };
+    };
+    return {
+      viewport: [innerWidth, innerHeight],
+      overflow: document.documentElement.scrollWidth - innerWidth,
+      topbar: rect('.topbar'),
+      search: rect('.global-search'),
+      hero: rect('.hero-story'),
+      heroTitle: rect('.hero-copy > strong'),
+      heroSummary: rect('.hero-summary'),
+      statCard: rect('.stat-card'),
+      signalCard: rect('.signal-card'),
+      pulseRow: rect('.pulse-row'),
+      categoryTile: rect('.category-tile'),
+      mobileNav: rect('.mobile-nav'),
+      navButton: rect('.mobile-nav button'),
+      bodyFont: getComputedStyle(document.body).fontSize
+    };
+  })()`);
+
+  await evaluate(client, `document.querySelector('.mobile-nav [data-view="library"]').click()`);
+  await sleep(100);
+  const library = await evaluate(client, `(() => {
+    const rect = (selector) => {
+      const el = document.querySelector(selector);
+      if (!el) return null;
+      const box = el.getBoundingClientRect();
+      const style = getComputedStyle(el);
+      return {
+        w: Math.round(box.width), h: Math.round(box.height),
+        font: style.fontSize, line: style.lineHeight
+      };
+    };
+    return {
+      overflow: document.documentElement.scrollWidth - innerWidth,
+      filter: rect('.filter-chip'),
+      card: rect('.theme-card'),
+      cardTitle: rect('.theme-card h3'),
+      cardBody: rect('.theme-card p')
+    };
+  })()`);
+
+  await evaluate(client, `document.querySelector('.theme-card').click()`);
+  await sleep(120);
+  const detail = await evaluate(client, `(() => {
+    const rect = (selector) => {
+      const el = document.querySelector(selector);
+      if (!el) return null;
+      const box = el.getBoundingClientRect();
+      const style = getComputedStyle(el);
+      return {
+        w: Math.round(box.width), h: Math.round(box.height),
+        font: style.fontSize, line: style.lineHeight
+      };
+    };
+    return {
+      open: !document.querySelector('#detailSheet').hidden,
+      overflow: document.documentElement.scrollWidth - innerWidth,
+      sheet: rect('.detail-sheet'),
+      title: rect('.detail-hero h1'),
+      bookmark: rect('.bookmark-btn'),
+      stockRow: rect('.stock-row')
+    };
+  })()`);
+  await evaluate(client, `document.querySelector('[data-close="detail"]').click()`);
+  results.push({ width, home, library, detail });
+}
+
+console.log(JSON.stringify(results, null, 2));
+client.close();
