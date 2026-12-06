@@ -203,16 +203,23 @@
         <div id="categoryFilters" class="filter-row" aria-label="题材分类"></div>
         <div class="toolbar">
           <div id="activeFilterText" class="active-filter">全部题材</div>
-          <label class="sort-control">
-            <span>排序</span>
-            <select id="sortSelect">
-              <option value="heat">样本热度</option>
-              <option value="fresh">最新线索</option>
-              <option value="events">催化数量</option>
-              <option value="name">名称</option>
-            </select>
-          </label>
+          <div class="toolbar-actions">
+            <div class="layout-switch" role="group" aria-label="显示方式">
+              <button class="is-active" type="button" data-layout="mindmap" aria-pressed="true">导图</button>
+              <button type="button" data-layout="cards" aria-pressed="false">列表</button>
+            </div>
+            <label class="sort-control">
+              <span>排序</span>
+              <select id="sortSelect">
+                <option value="heat">样本热度</option>
+                <option value="fresh">最新线索</option>
+                <option value="events">催化数量</option>
+                <option value="name">名称</option>
+              </select>
+            </label>
+          </div>
         </div>
+        <div id="themeMindmap" class="theme-mindmap" aria-label="题材思维导图"></div>
         <div id="themeGrid" class="theme-grid"></div>
         <div id="libraryEmpty" class="empty-state" hidden>
           <span>⌕</span>

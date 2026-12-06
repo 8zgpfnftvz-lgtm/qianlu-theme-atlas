@@ -53,6 +53,13 @@
       "type": "image/png",
       "form_factor": "narrow",
       "label": "潜庐题材库移动端首页"
+    },
+    {
+      "src": "mindmap-preview.png",
+      "sizes": "780x1688",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "潜庐题材库移动端思维导图"
     }
   ],
   "shortcuts": [

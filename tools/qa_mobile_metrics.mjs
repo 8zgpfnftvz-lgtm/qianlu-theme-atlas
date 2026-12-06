@@ -56,7 +56,7 @@ await client.send("Page.enable");
 await client.send("Network.enable");
 await client.send("Network.setCacheDisabled", { cacheDisabled: true });
 await client.send("Network.setBypassServiceWorker", { bypass: true });
-await evaluate(client, `navigator.serviceWorker?.getRegistrations().then((items) => Promise.all(items.map((item) => item.unregister())))`);
+await evaluate(client, `localStorage.removeItem('qianlu-theme-layout'); navigator.serviceWorker?.getRegistrations().then((items) => Promise.all(items.map((item) => item.unregister())))`);
 
 const base = page.url.split("?")[0].split("#")[0];
 const results = [];
@@ -116,13 +116,27 @@ for (const width of [320, 360, 390, 430]) {
     return {
       overflow: document.documentElement.scrollWidth - innerWidth,
       filter: rect('.filter-chip'),
-      card: rect('.theme-card'),
-      cardTitle: rect('.theme-card h3'),
-      cardBody: rect('.theme-card p')
+      layout: document.querySelector('[data-layout].is-active')?.dataset.layout,
+      mindRoot: rect('.mind-root'),
+      mindCategory: rect('.mind-category-summary'),
+      mindTheme: rect('.mind-theme-summary'),
+      mindThemeCopy: rect('.mind-theme-copy strong')
     };
   })()`);
 
-  await evaluate(client, `document.querySelector('.theme-card').click()`);
+  await evaluate(client, `document.querySelector('.mind-theme > summary').click()`);
+  await sleep(100);
+  const mindmapOpen = await evaluate(client, `(() => {
+    const panel = document.querySelector('.mind-theme-panel');
+    const box = panel.getBoundingClientRect();
+    return {
+      open: document.querySelector('.mind-theme').open,
+      panelWidth: Math.round(box.width),
+      branches: document.querySelectorAll('.mind-theme-panel .mind-branch').length,
+      overflow: document.documentElement.scrollWidth - innerWidth
+    };
+  })()`);
+  await evaluate(client, `document.querySelector('.mind-theme-footer button').click()`);
   await sleep(120);
   const detail = await evaluate(client, `(() => {
     const rect = (selector) => {
@@ -145,7 +159,7 @@ for (const width of [320, 360, 390, 430]) {
     };
   })()`);
   await evaluate(client, `document.querySelector('[data-close="detail"]').click()`);
-  results.push({ width, home, library, detail });
+  results.push({ width, home, library, mindmapOpen, detail });
 }
 
 console.log(JSON.stringify(results, null, 2));

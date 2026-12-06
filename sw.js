@@ -1,5 +1,5 @@
 /* 潜庐题材库 · offline shell */
-const CACHE_VERSION = "qianlu-theme-pwa-v20261206-4";
+const CACHE_VERSION = "qianlu-theme-mindmap-v20261206-5";
 const APP_SHELL = [
   "./",
   "./index.html",
