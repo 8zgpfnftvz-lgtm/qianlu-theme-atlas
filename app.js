@@ -931,20 +931,63 @@
   async function loadStockChart(symbol) {
     if (state.stockChartCache.has(symbol)) return state.stockChartCache.get(symbol);
     let rows = [];
+    let source = "";
+    const code = symbol.slice(2);
+
+    // Tonghuashun is the primary source.
     try {
       const response = await fetch(
-        `https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=${encodeURIComponent(symbol)},day,,,60,qfq`
+        `https://d.10jqka.com.cn/v6/line/hs_${encodeURIComponent(code)}/01/last.js`
       );
       if (response.ok) {
-        const payload = await response.json();
-        const item = payload?.data?.[symbol] || {};
-        rows = item.qfqday || item.day || [];
+        const text = await response.text();
+        const matched = text.match(/^[\s\S]*?\((\{[\s\S]*\})\)\s*;?\s*$/);
+        if (matched) {
+          const payload = JSON.parse(matched[1]);
+          rows = String(payload.data || "").split(";").filter(Boolean).slice(-60).map((line) => {
+            const fields = line.split(",");
+            return {
+              date: fields[0],
+              open: Number(fields[1]),
+              high: Number(fields[2]),
+              low: Number(fields[3]),
+              close: Number(fields[4]),
+              volume: Number(fields[5]),
+            };
+          });
+          source = "同花顺";
+        }
       }
     } catch {
       rows = [];
     }
+
+    // Tencent fallback.
     if (!rows.length) {
-      const code = symbol.slice(2);
+      try {
+        const response = await fetch(
+          `https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=${encodeURIComponent(symbol)},day,,,60,qfq`
+        );
+        if (response.ok) {
+          const payload = await response.json();
+          const item = payload?.data?.[symbol] || {};
+          rows = (item.qfqday || item.day || []).slice(-60).map((row) => ({
+            date: row[0],
+            open: Number(row[1]),
+            close: Number(row[2]),
+            high: Number(row[3]),
+            low: Number(row[4]),
+            volume: Number(row[5]),
+          }));
+          if (rows.length) source = "腾讯行情";
+        }
+      } catch {
+        rows = [];
+      }
+    }
+
+    // Eastmoney final fallback.
+    if (!rows.length) {
       const market = symbol.startsWith("sh") ? "1" : "0";
       try {
         const response = await fetch(
@@ -954,23 +997,33 @@
           const payload = await response.json();
           rows = (payload?.data?.klines || []).slice(-60).map((line) => {
             const fields = line.split(",");
-            return [fields[0], fields[1], fields[2], fields[3], fields[4], fields[5]];
+            return {
+              date: fields[0],
+              open: Number(fields[1]),
+              close: Number(fields[2]),
+              high: Number(fields[3]),
+              low: Number(fields[4]),
+              volume: Number(fields[5]),
+            };
           });
+          if (rows.length) source = "东方财富";
         }
       } catch {
         rows = [];
       }
     }
-    const chart = rows.map((row) => ({
-      date: row[0],
-      open: Number(row[1]),
-      close: Number(row[2]),
-      high: Number(row[3]),
-      low: Number(row[4]),
-      volume: Number(row[5]),
-    })).filter((row) => Number.isFinite(row.close) && row.close > 0);
-    state.stockChartCache.set(symbol, chart);
-    return chart;
+    const chart = rows.filter((row) =>
+      row.date &&
+      Number.isFinite(row.open) &&
+      Number.isFinite(row.close) &&
+      Number.isFinite(row.high) &&
+      Number.isFinite(row.low) &&
+      Number.isFinite(row.volume) &&
+      row.close > 0
+    );
+    if (!chart.length) source = "";
+    state.stockChartCache.set(symbol, { rows: chart, source });
+    return { rows: chart, source };
   }
 
   function chartSvg(rows) {
@@ -1049,7 +1102,7 @@
         <div class="stock-modal-meta">
           ${stock.code ? `<code>${escapeHtml(stock.code)}</code>` : ""}
           ${theme ? `<span>${escapeHtml(theme.name)}</span>` : ""}
-          ${stock.observed ? "<b>近期有涨停样本</b>" : ""}
+          ${stock.observed ? "<b>历史有涨停样本</b>" : ""}
         </div>
         ${stock.chainPath ? `<p>${escapeHtml(stock.chainPath)}</p>` : ""}
       </header>
@@ -1057,7 +1110,7 @@
         <section>
           <div class="stock-section-head">
             <h3>近60日K线与成交量</h3>
-            <span>前复权日线 · 红涨绿跌</span>
+            <span id="stockChartSource">同花顺 · 前复权 · 红涨绿跌</span>
           </div>
           <div id="stockChart" class="stock-chart">正在加载日线…</div>
         </section>
@@ -1084,9 +1137,13 @@
     els.stockModal.hidden = false;
     document.body.classList.add("is-locked");
     const symbol = stockSymbol(stock.code);
-    const chartRows = await loadStockChart(symbol);
+    const chartData = await loadStockChart(symbol);
     const chartEl = $("#stockChart");
-    if (chartEl) chartEl.innerHTML = chartSvg(chartRows);
+    const sourceEl = $("#stockChartSource");
+    if (chartEl) chartEl.innerHTML = chartSvg(chartData.rows);
+    if (sourceEl && chartData.source) {
+      sourceEl.textContent = `${chartData.source} · 前复权 · 红涨绿跌`;
+    }
   }
 
   function closeStock() {

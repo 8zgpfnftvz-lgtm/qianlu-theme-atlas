@@ -193,6 +193,7 @@ for (const width of [320, 360, 390, 430]) {
     candles: document.querySelectorAll('.stock-line-chart rect').length,
     wicks: document.querySelectorAll('.stock-line-chart line').length,
     chartLabel: document.querySelector('.stock-line-chart')?.getAttribute('aria-label') || '',
+    chartSource: document.querySelector('#stockChartSource')?.textContent || '',
     chartEmpty: Boolean(document.querySelector('.stock-chart-empty')),
     partners: document.querySelectorAll('.partner-item').length,
     overflow: document.documentElement.scrollWidth - innerWidth
