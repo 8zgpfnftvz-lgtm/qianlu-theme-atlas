@@ -184,6 +184,12 @@
         stock.primaryTheme,
         stock.latestReason,
       ]),
+      ...(theme.coreStocks || []).flatMap((stock) => [
+        stock.name,
+        stock.code,
+        stock.chainPath,
+        stock.evidence,
+      ]),
       ...(theme.events || []).flatMap((event) => [event.title, event.summary, event.author]),
     ].join(" "));
   }
@@ -248,7 +254,7 @@
     const featuredCount = themes.filter((theme) => theme.featured).length;
     const stats = [
       { label: "题材条目", value: themes.length, sub: "编辑分类" },
-      { label: "关联标的", value: stocks.length, sub: "含历史样本" },
+      { label: "关联标的", value: stocks.length, sub: "核心候选 + 盘面样本" },
       { label: "公开催化", value: events.length, sub: "标题级核验" },
       { label: "重点题材", value: featuredCount, sub: "持续跟踪" },
     ];
@@ -412,7 +418,7 @@
         kind: "theme",
         attribute: `data-theme="${escapeHtml(theme.id)}"`,
         name: theme.name,
-        meta: categoryById(theme.category)?.name || "题材",
+        meta: `${theme.metrics.coreCandidates || 0} 核心候选 · ${theme.metrics.uniqueStocks} 盘面样本`,
         value: theme.metrics.heat,
         valueLabel: "热度",
         accent: accents[index % accents.length],
@@ -656,9 +662,9 @@
           <small>相对编辑排序</small>
         </div>
         <div class="detail-metric">
-          <span>关联标的</span>
-          <strong>${theme.metrics.uniqueStocks}</strong>
-          <small>含历史样本</small>
+          <span>核心 / 盘面</span>
+          <strong>${theme.metrics.coreCandidates || 0} / ${theme.metrics.uniqueStocks}</strong>
+          <small>候选池 / 涨停样本</small>
         </div>
         <div class="detail-metric">
           <span>近30日样本</span>
@@ -704,7 +710,32 @@
 
         <section class="detail-section">
           <div class="detail-section-head">
-            <h2>关联标样本</h2>
+            <h2>产业核心候选</h2>
+            <span>来自产业清单 · 待公告核验</span>
+          </div>
+          <p class="core-pool-note">这些公司不一定近期涨停，但属于对应产业链环节的核心候选。清单只证明产业方向归属，不证明收入占比、订单或题材纯度。</p>
+          ${theme.coreStocks?.length ? `
+            <div class="core-stock-list">
+              ${theme.coreStocks.map((stock) => `
+                <article class="core-stock-card">
+                  <div class="core-stock-title">
+                    <strong>${escapeHtml(stock.name)}</strong>
+                    <span>${stock.observed ? "核心 + 涨停样本" : "核心候选"}</span>
+                  </div>
+                  <p>${escapeHtml(stock.chainPath)}</p>
+                  <footer>
+                    <span>${escapeHtml(stock.verification)}</span>
+                    ${stock.appearances ? `<small>历史涨停 ${stock.appearances} 次${stock.latestBoard ? ` · 最近 ${stock.latestBoard} 板` : ""}</small>` : "<small>近期未见涨停</small>"}
+                  </footer>
+                </article>
+              `).join("")}
+            </div>
+          ` : '<div class="no-data">该题材暂未配置产业核心候选池</div>'}
+        </section>
+
+        <section class="detail-section">
+          <div class="detail-section-head">
+            <h2>盘面涨停样本</h2>
             <span>样本 ${formatShortDate(state.data.meta.historyStart)}—${formatShortDate(state.data.meta.historyEnd)}</span>
           </div>
           ${theme.stocks.length ? `

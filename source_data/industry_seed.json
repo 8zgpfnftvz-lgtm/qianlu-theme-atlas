@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "title": "产业方向核心候选池",
+    "source": "用户提供的六大科技方向梳理",
+    "verification": "候选清单，不代表公司业务纯度、收入占比或订单已经核验",
+    "updatedAt": "2026-12-06"
+  },
+  "directions": [
+    {
+      "id": "ai-optics",
+      "name": "AI算力与光互连",
+      "groups": [
+        {
+          "name": "光芯片与光器件",
+          "segments": [
+            {"name": "激光器芯片（DFB/EML）", "themeIds": ["optical-link"], "stocks": ["源杰科技", "长光华芯", "仕佳光子", "光迅科技"]},
+            {"name": "硅光与光模块芯片", "themeIds": ["optical-link"], "stocks": ["光迅科技", "长芯博创", "亨通光电", "罗博特科"]},
+            {"name": "无源器件（隔离器/透镜）", "themeIds": ["optical-link"], "stocks": ["天孚通信", "太辰光", "腾景科技", "仕佳光子"]}
+          ]
+        },
+        {
+          "name": "光模块",
+          "segments": [
+            {"name": "800G/1.6T模块", "themeIds": ["optical-link"], "stocks": ["中际旭创", "新易盛", "光迅科技", "华工科技", "剑桥科技"]},
+            {"name": "封装耦合与测试设备", "themeIds": ["optical-link"], "stocks": ["罗博特科", "天孚通信", "联特科技", "致尚科技"]}
+          ]
+        },
+        {
+          "name": "交换与连接",
+          "segments": [
+            {"name": "交换机整机", "themeIds": ["ai-compute"], "stocks": ["紫光股份", "锐捷网络", "烽火通信"]},
+            {"name": "交换芯片与PHY", "themeIds": ["semiconductor"], "stocks": ["盛科通信", "裕太微"]},
+            {"name": "高速铜连接与连接器", "themeIds": ["ai-compute"], "stocks": ["沃尔核材", "意华股份", "鼎通科技", "立讯精密"]}
+          ]
+        },
+        {
+          "name": "液冷与电源",
+          "segments": [
+            {"name": "冷板与浸没式", "themeIds": ["ai-compute"], "stocks": ["英维克", "申菱环境", "高澜股份", "同飞股份"]},
+            {"name": "电源与备电", "themeIds": ["ai-compute"], "stocks": ["麦格米特", "欧陆通", "中恒电气", "科华数据"]}
+          ]
+        },
+        {
+          "name": "PCB与覆铜板",
+          "segments": [
+            {"name": "高速多层板", "themeIds": ["advanced-pcb"], "stocks": ["沪电股份", "胜宏科技", "深南电路", "生益电子"]},
+            {"name": "覆铜板与树脂", "themeIds": ["advanced-pcb"], "stocks": ["生益科技", "华正新材", "南亚新材", "东材科技"]},
+            {"name": "电子布与铜箔", "themeIds": ["advanced-pcb"], "stocks": ["宏和科技", "中材科技", "诺德股份", "嘉元科技"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "robotics",
+      "name": "人形机器人与具身智能",
+      "groups": [
+        {
+          "name": "上游材料",
+          "segments": [
+            {"name": "稀土永磁", "themeIds": ["robotics"], "stocks": ["金力永磁", "正海磁材", "宁波韵升"]},
+            {"name": "轴承与交叉滚子", "themeIds": ["robotics"], "stocks": ["五洲新春", "长盛轴承", "力星股份"]}
+          ]
+        },
+        {
+          "name": "传动部件",
+          "segments": [
+            {"name": "谐波减速器", "themeIds": ["robotics"], "stocks": ["绿的谐波", "双环传动", "中大力德", "国茂股份"]},
+            {"name": "行星滚柱丝杠", "themeIds": ["robotics"], "stocks": ["贝斯特", "五洲新春", "恒立液压", "鼎智科技"]}
+          ]
+        },
+        {
+          "name": "驱动与执行",
+          "segments": [
+            {"name": "无框力矩电机", "themeIds": ["robotics"], "stocks": ["鸣志电器", "伟创电气", "步科股份", "江苏雷利"]},
+            {"name": "空心杯电机", "themeIds": ["robotics"], "stocks": ["鸣志电器", "鼎智科技", "兆威机电"]},
+            {"name": "灵巧手与微型传动", "themeIds": ["robotics"], "stocks": ["兆威机电", "鸣志电器", "丰立智能", "江苏雷利"]}
+          ]
+        },
+        {
+          "name": "感知与力控",
+          "segments": [
+            {"name": "六维力与力矩传感", "themeIds": ["robotics"], "stocks": ["柯力传感", "东华测试", "汉威科技"]},
+            {"name": "视觉与3D感知", "themeIds": ["robotics"], "stocks": ["奥比中光", "凌云光", "天准科技"]}
+          ]
+        },
+        {
+          "name": "整机与场景",
+          "segments": [
+            {"name": "本体集成", "themeIds": ["robotics"], "stocks": ["三花智控", "拓普集团", "均胜电子", "埃斯顿"]},
+            {"name": "工业场景落地", "themeIds": ["robotics"], "stocks": ["埃斯顿", "埃夫特", "新时达", "拓斯达"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "name": "商业航天与卫星互联网",
+      "groups": [
+        {
+          "name": "火箭端",
+          "segments": [
+            {"name": "发动机与涡轮泵", "themeIds": ["commercial-space"], "stocks": ["航天动力", "斯瑞新材", "应流股份", "图南股份"]},
+            {"name": "箭体结构与贮箱", "themeIds": ["commercial-space"], "stocks": ["航天环宇", "铂力特", "西部材料", "宝钛股份"]},
+            {"name": "复合材料", "themeIds": ["commercial-space"], "stocks": ["光威复材", "中简科技", "楚江新材"]},
+            {"name": "测控与箭载电子", "themeIds": ["commercial-space"], "stocks": ["航天电子", "天奥电子", "雷科防务"]}
+          ]
+        },
+        {
+          "name": "卫星端",
+          "segments": [
+            {"name": "平台与总装", "themeIds": ["commercial-space"], "stocks": ["中国卫星", "上海沪工", "航天环宇"]},
+            {"name": "相控阵与T/R组件", "themeIds": ["commercial-space"], "stocks": ["铖昌科技", "国博电子", "雷电微力", "国睿科技"]},
+            {"name": "星载电源与宇航芯片", "themeIds": ["commercial-space"], "stocks": ["振华科技", "紫光国微", "复旦微电"]},
+            {"name": "星间激光通信", "themeIds": ["commercial-space"], "stocks": ["光库科技", "光迅科技", "中瓷电子"]}
+          ]
+        },
+        {
+          "name": "地面端",
+          "segments": [
+            {"name": "终端与天线", "themeIds": ["commercial-space"], "stocks": ["海格通信", "华力创通", "盛路通信", "信维通信"]},
+            {"name": "核心网与运营", "themeIds": ["commercial-space"], "stocks": ["震有科技", "信科移动", "中国卫通"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fusion",
+      "name": "可控核聚变与核能材料",
+      "groups": [
+        {
+          "name": "磁体系统",
+          "segments": [
+            {"name": "高温超导带材", "themeIds": ["fusion"], "stocks": ["西部超导", "永鼎股份", "精达股份"]},
+            {"name": "磁体绕制与线圈", "themeIds": ["fusion"], "stocks": ["西部超导", "永鼎股份"]}
+          ]
+        },
+        {
+          "name": "真空室与第一壁",
+          "segments": [
+            {"name": "特种不锈钢与钨铜", "themeIds": ["fusion"], "stocks": ["久立特材", "抚顺特钢", "安泰科技", "厦门钨业"]},
+            {"name": "真空获得与密封", "themeIds": ["fusion"], "stocks": ["国光电气", "正帆科技", "汉钟精机"]}
+          ]
+        },
+        {
+          "name": "电源与控制",
+          "segments": [
+            {"name": "特种脉冲电源", "themeIds": ["fusion"], "stocks": ["英杰电气", "旭光电子", "新雷能"]},
+            {"name": "磁体电源与配电", "themeIds": ["fusion"], "stocks": ["许继电气", "思源电气", "汇川技术"]}
+          ]
+        },
+        {
+          "name": "燃料与屏蔽材料",
+          "segments": [
+            {"name": "核级石墨与包壳", "themeIds": ["fusion"], "stocks": ["方大炭素", "应流股份", "中核科技"]},
+            {"name": "氚增殖与锂材料", "themeIds": ["fusion"], "stocks": ["天齐锂业", "赣锋锂业", "东方钽业"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-storage",
+      "name": "固态电池与新型储能",
+      "groups": [
+        {
+          "name": "材料端",
+          "segments": [
+            {"name": "硫化物电解质", "themeIds": ["solid-state-battery"], "stocks": ["天赐材料", "瑞泰新材", "恩捷股份"]},
+            {"name": "氧化物与聚合物电解质", "themeIds": ["solid-state-battery"], "stocks": ["三祥新材", "上海洗霸", "当升科技"]},
+            {"name": "锂金属负极与集流体", "themeIds": ["solid-state-battery"], "stocks": ["赣锋锂业", "璞泰来", "诺德股份", "德福科技"]},
+            {"name": "高镍与富锂正极", "themeIds": ["solid-state-battery"], "stocks": ["容百科技", "当升科技", "厦钨新能"]}
+          ]
+        },
+        {
+          "name": "设备端",
+          "segments": [
+            {"name": "干法电极与整线", "themeIds": ["solid-state-battery"], "stocks": ["先导智能", "利元亨", "赢合科技"]},
+            {"name": "等静压与激光焊接", "themeIds": ["solid-state-battery"], "stocks": ["海目星", "联赢激光", "大族激光"]}
+          ]
+        },
+        {
+          "name": "电芯与装车",
+          "segments": [
+            {"name": "电芯制造", "themeIds": ["solid-state-battery"], "stocks": ["宁德时代", "亿纬锂能", "国轩高科", "孚能科技"]},
+            {"name": "车企配套", "themeIds": ["solid-state-battery"], "stocks": ["比亚迪", "上汽集团", "长安汽车"]}
+          ]
+        },
+        {
+          "name": "系统与储能",
+          "segments": [
+            {"name": "储能集成", "themeIds": ["renewables"], "stocks": ["阳光电源", "科华数据", "上能电气"]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edge-ai",
+      "name": "AI端侧与智能终端",
+      "groups": [
+        {
+          "name": "芯片端",
+          "segments": [
+            {"name": "主控SoC", "themeIds": ["ai-edge"], "stocks": ["恒玄科技", "瑞芯微", "全志科技", "晶晨股份"]},
+            {"name": "蓝牙/WiFi MCU", "themeIds": ["ai-edge"], "stocks": ["乐鑫科技", "中科蓝讯", "炬芯科技", "泰凌微"]},
+            {"name": "存储与电源管理", "themeIds": ["ai-edge"], "stocks": ["兆易创新", "圣邦股份", "艾为电子"]}
+          ]
+        },
+        {
+          "name": "光学与显示",
+          "segments": [
+            {"name": "镜片与光波导", "themeIds": ["ai-edge"], "stocks": ["水晶光电", "蓝特光学", "歌尔股份", "联创电子"]},
+            {"name": "微显示（MicroLED/LCoS）", "themeIds": ["ai-edge"], "stocks": ["三安光电", "京东方A", "深天马A", "利亚德"]}
+          ]
+        },
+        {
+          "name": "声学与结构件",
+          "segments": [
+            {"name": "声学器件", "themeIds": ["ai-edge"], "stocks": ["国光电器", "佳禾智能", "歌尔股份", "共达电声"]},
+            {"name": "精密结构件", "themeIds": ["ai-edge"], "stocks": ["领益智造", "长盈精密", "科森科技", "东山精密"]}
+          ]
+        },
+        {
+          "name": "应用与生态",
+          "segments": [
+            {"name": "办公与生产力Agent", "themeIds": ["ai-edge", "media-ai"], "stocks": ["金山办公", "科大讯飞", "万兴科技", "彩讯股份"]},
+            {"name": "端侧视觉与交互", "themeIds": ["ai-edge"], "stocks": ["虹软科技", "当虹科技", "格灵深瞳"]}
+          ]
+        }
+      ]
+    }
+  ]
+}

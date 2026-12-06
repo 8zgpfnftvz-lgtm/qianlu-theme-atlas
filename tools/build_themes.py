@@ -26,6 +26,7 @@ SOURCE_DIR = PWA_ROOT / "source_data"
 HISTORY_FILE = SOURCE_DIR / "first_board_data.json.gz"
 LIANBAN_FILE = SOURCE_DIR / "lianban_snapshot.json"
 LATEST_POOL_FILE = SOURCE_DIR / "latest_pool.json"
+INDUSTRY_SEED_FILE = SOURCE_DIR / "industry_seed.json"
 POOL_DIR = WORKSPACE / "复盘工具" / "out" / "pool"
 OUT_FILE = PWA_ROOT / "data" / "themes.json"
 
@@ -357,6 +358,21 @@ THEME_CONFIG: list[dict[str, Any]] = [
         ],
         "watch": ["客户新品", "单机价值", "产能利用率"],
         "tags": ["消费电子", "AI硬件"],
+    },
+    {
+        "id": "ai-edge",
+        "name": "AI端侧与智能终端",
+        "category": "ai",
+        "aliases": ["消费电子"],
+        "summary": "AI手机、AI眼镜和新型智能终端带动主控SoC、蓝牙/WiFi、存储电源、光学显示、声学结构件与Agent应用更新。核心变量是新品周期、规格升级和单机价值。",
+        "chain": [
+            ("上游", "主控SoC", "蓝牙/WiFi", "存储与电源管理"),
+            ("中游", "光波导", "微显示", "声学与精密结构件"),
+            ("下游", "AI手机", "AI眼镜", "办公与生产力Agent"),
+        ],
+        "watch": ["终端新品与出货", "单机价值量", "芯片导入与生态收入"],
+        "tags": ["AI硬件", "端侧智能"],
+        "featured": True,
     },
     {
         "id": "real-estate",
@@ -762,6 +778,40 @@ def aggregate_events() -> tuple[list[dict[str, Any]], dict[str, list[dict[str, A
     return events, by_theme
 
 
+def load_industry_seed() -> tuple[dict[str, list[dict[str, Any]]], dict[str, Any]]:
+    """Load the user-provided industry chain candidates by theme."""
+    if not INDUSTRY_SEED_FILE.exists():
+        return {}, {}
+    raw = load_json(INDUSTRY_SEED_FILE)
+    by_theme: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    seen: set[tuple[str, str]] = set()
+    for direction in raw.get("directions") or []:
+        for group in direction.get("groups") or []:
+            for segment in group.get("segments") or []:
+                for theme_id in segment.get("themeIds") or []:
+                    for stock_name in segment.get("stocks") or []:
+                        name = clean_name(stock_name)
+                        key = (str(theme_id), name)
+                        if not name or key in seen:
+                            continue
+                        seen.add(key)
+                        by_theme[str(theme_id)].append({
+                            "name": name,
+                            "code": STOCK_CODES.get(name, ""),
+                            "direction": clean_name(direction.get("name")),
+                            "group": clean_name(group.get("name")),
+                            "segment": clean_name(segment.get("name")),
+                            "chainPath": " / ".join([
+                                clean_name(direction.get("name")),
+                                clean_name(group.get("name")),
+                                clean_name(segment.get("name")),
+                            ]),
+                            "evidence": "产业核心候选",
+                            "verification": "待公告与收入占比核验",
+                        })
+    return by_theme, raw.get("meta") or {}
+
+
 def weekly_series(stock_index: dict[str, dict[str, Any]], aliases: list[str], end: date) -> list[dict[str, Any]]:
     counts: Counter[str] = Counter()
     for item in stock_index.values():
@@ -818,6 +868,8 @@ def build_theme(
     latest_pool: dict[str, dict[str, Any]],
     latest_pool_date: str,
     event_map: dict[str, list[dict[str, Any]]],
+    industry_seed: dict[str, list[dict[str, Any]]],
+    stock_by_name: dict[str, dict[str, Any]],
     history_end: date,
 ) -> dict[str, Any]:
     aliases = [clean_name(alias) for alias in config.get("aliases") or []]
@@ -880,6 +932,18 @@ def build_theme(
     )
     # Ensure newest event-linked names stay visible even if local history is thin.
     stocks.sort(key=lambda row: (row["lastSeen"], row["latestBoard"], row["appearances"]), reverse=True)
+    core_stocks = []
+    for item in industry_seed.get(config["id"], []):
+        observed = stock_by_name.get(item["name"])
+        core_stocks.append({
+            **item,
+            "observed": bool(observed),
+            "appearances": int((observed or {}).get("appearances") or 0),
+            "lastSeen": (observed or {}).get("lastSeen") or "",
+            "latestBoard": int(
+                (latest_pool.get((observed or {}).get("code", "")) or {}).get("boards") or 0
+            ),
+        })
 
     return {
         "id": config["id"],
@@ -897,12 +961,14 @@ def build_theme(
         "metrics": {
             "sampleAppearances": total,
             "uniqueStocks": len(matched_codes),
+            "coreCandidates": len(core_stocks),
             "recent30Appearances": recent,
             "series": weekly_series(stock_index, aliases, history_end) if aliases else [],
             "latestPoolDate": latest_pool_date,
             "latestBoard": max([int(row["latestBoard"]) for row in stocks] or [0]),
         },
         "stocks": stocks[:24],
+        "coreStocks": core_stocks,
         "events": events,
         "eventCount": len(events),
         "freshness": events[0]["date"] if events else (stocks[0]["lastSeen"] if stocks else ""),
@@ -926,6 +992,8 @@ def build_bundle() -> dict[str, Any]:
     latest_pool_date, latest_pool = parse_latest_pool()
     lianban_date, _ = merge_lianban(stock_index)
     events, event_map = aggregate_events()
+    industry_seed, industry_meta = load_industry_seed()
+    stock_by_name = {item["name"]: item for item in stock_index.values()}
 
     history_days = sorted((history.get("days") or {}).keys())
     if not history_days:
@@ -933,7 +1001,16 @@ def build_bundle() -> dict[str, Any]:
     history_end = date.fromisoformat(history_days[-1])
 
     themes = [
-        build_theme(config, stock_index, latest_pool, latest_pool_date, event_map, history_end)
+        build_theme(
+            config,
+            stock_index,
+            latest_pool,
+            latest_pool_date,
+            event_map,
+            industry_seed,
+            stock_by_name,
+            history_end,
+        )
         for config in THEME_CONFIG
     ]
     normalize_heat(themes)
@@ -955,15 +1032,20 @@ def build_bundle() -> dict[str, Any]:
 
     stock_map: dict[str, dict[str, Any]] = {}
     for theme in themes:
-        for stock in theme["stocks"]:
+        for stock in [*theme["stocks"], *theme["coreStocks"]]:
+            stock_key = stock.get("code") or stock["name"]
             target = stock_map.setdefault(
-                stock["code"],
+                stock_key,
                 {
                     **stock,
                     "themeIds": [],
                     "themeNames": [],
+                    "evidenceTypes": [],
                 },
             )
+            evidence = stock.get("evidence") or "近期涨停样本"
+            if evidence not in target["evidenceTypes"]:
+                target["evidenceTypes"].append(evidence)
             if theme["id"] not in target["themeIds"]:
                 target["themeIds"].append(theme["id"])
                 target["themeNames"].append(theme["name"])
@@ -989,6 +1071,7 @@ def build_bundle() -> dict[str, Any]:
                 "最新连板：东方财富涨停池（本地快照）",
                 "事件线索：韭研公社公开页标题与链接",
                 "题材分类：本应用编辑层，不替代行业分类或公司公告",
+                f"产业核心池：{industry_meta.get('source', '用户提供的产业方向清单')}（候选，待公告核验）",
                 "自动更新：交易日盘后由 GitHub Actions 重建并部署",
             ],
             "disclaimer": "仅作公开信息整理与研究，不构成投资建议。主题归类与来源归因可能存在误差，涉及公司业务和订单均需回到公告核验。",
