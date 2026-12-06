@@ -1433,6 +1433,218 @@ svg {
   padding: 8px 0 14px;
 }
 
+.mind-tree {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 5px 0 20px;
+}
+
+.mind-focus {
+  position: relative;
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  min-width: 300px;
+  min-height: 74px;
+  padding: 14px 17px;
+  color: var(--nav-text);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 90% 0%, rgba(230, 100, 52, 0.2), transparent 40%),
+    linear-gradient(135deg, #111b20, #1b2b30);
+  box-shadow: var(--shadow-md);
+}
+
+.mind-focus::after {
+  position: absolute;
+  bottom: -25px;
+  left: 29px;
+  width: 1px;
+  height: 25px;
+  content: "";
+  background: var(--line-strong);
+}
+
+.mind-focus-orbit {
+  position: relative;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 50%;
+}
+
+.mind-focus-orbit i {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 14px rgba(230, 100, 52, 0.65);
+}
+
+.mind-focus-orbit i:last-child {
+  width: 3px;
+  height: 3px;
+  background: var(--jade);
+  transform: rotate(150deg) translateX(12px);
+}
+
+.mind-focus-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.mind-focus-copy strong {
+  display: block;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.mind-focus-copy small {
+  display: block;
+  margin-top: 2px;
+  color: #9fb0af;
+  font-size: 9.5px;
+}
+
+.mind-focus > button {
+  flex: 0 0 auto;
+  min-height: 30px;
+  padding: 4px 9px;
+  color: #d9e2df;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 9px;
+}
+
+.mind-trunk {
+  display: none;
+}
+
+.mind-leaf-list {
+  position: relative;
+  display: grid;
+  gap: 7px;
+  margin: 20px 0 0 29px;
+  padding: 2px 0 2px 25px;
+  border-left: 1px solid var(--line-strong);
+}
+
+.mind-leaf-list::before {
+  position: absolute;
+  top: 0;
+  left: -1px;
+  width: 1px;
+  height: 100%;
+  content: "";
+  background: linear-gradient(180deg, var(--line-strong), transparent 92%);
+}
+
+.mind-leaf {
+  position: relative;
+  display: grid;
+  grid-template-columns: 10px minmax(0, 1fr) 43px 16px;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+  min-height: 58px;
+  padding: 9px 12px;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+  transition: 160ms ease;
+}
+
+.mind-leaf::before {
+  position: absolute;
+  top: 50%;
+  left: -26px;
+  width: 25px;
+  height: 1px;
+  content: "";
+  background: var(--line-strong);
+}
+
+.mind-leaf:hover {
+  border-color: color-mix(in srgb, var(--node-accent) 38%, var(--line));
+  transform: translateX(2px);
+}
+
+.mind-leaf-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--node-accent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--node-accent) 10%, transparent);
+}
+
+.mind-leaf-copy {
+  min-width: 0;
+}
+
+.mind-leaf-copy strong {
+  display: block;
+  overflow: hidden;
+  font-size: 14px;
+  font-weight: 680;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mind-leaf-copy small {
+  display: block;
+  margin-top: 2px;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mind-leaf-value {
+  text-align: right;
+}
+
+.mind-leaf-value b {
+  display: block;
+  color: var(--node-accent);
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.mind-leaf-value small {
+  display: block;
+  color: var(--faint);
+  font-size: 8px;
+}
+
+.mind-leaf-arrow {
+  color: var(--faint);
+  font-size: 18px;
+  line-height: 1;
+  text-align: right;
+}
+
+.mind-leaf.is-theme {
+  min-height: 54px;
+}
+
+.mind-leaf.is-category .mind-leaf-copy strong {
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 16px;
+}
+
 .mind-root {
   position: relative;
   display: inline-flex;
@@ -4302,6 +4514,95 @@ svg {
 
   .theme-mindmap {
     padding: 4px 0 12px;
+  }
+
+  .mind-tree {
+    padding: 3px 0 15px;
+  }
+
+  .mind-focus {
+    width: 100%;
+    min-width: 0;
+    min-height: 72px;
+    padding: 12px 13px;
+    border-radius: 17px;
+  }
+
+  .mind-focus::after {
+    bottom: -21px;
+    left: 24px;
+    height: 21px;
+  }
+
+  .mind-focus-orbit {
+    width: 34px;
+    height: 34px;
+  }
+
+  .mind-focus-copy strong {
+    font-size: 19px;
+  }
+
+  .mind-focus-copy small {
+    font-size: 10.5px;
+  }
+
+  .mind-focus > button {
+    min-height: 38px;
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+
+  .mind-leaf-list {
+    gap: 8px;
+    margin: 16px 0 0 24px;
+    padding: 2px 0 2px 18px;
+  }
+
+  .mind-leaf {
+    grid-template-columns: 9px minmax(0, 1fr) 38px 14px;
+    gap: 8px;
+    min-height: 63px;
+    padding: 10px 11px;
+    border-radius: 13px;
+  }
+
+  .mind-leaf::before {
+    left: -19px;
+    width: 18px;
+  }
+
+  .mind-leaf-dot {
+    width: 9px;
+    height: 9px;
+  }
+
+  .mind-leaf-copy strong {
+    font-size: 15.5px;
+  }
+
+  .mind-leaf-copy small {
+    font-size: 10.5px;
+  }
+
+  .mind-leaf-value b {
+    font-size: 16px;
+  }
+
+  .mind-leaf-value small {
+    font-size: 9px;
+  }
+
+  .mind-leaf-arrow {
+    font-size: 19px;
+  }
+
+  .mind-leaf.is-theme {
+    min-height: 59px;
+  }
+
+  .mind-leaf.is-category .mind-leaf-copy strong {
+    font-size: 17px;
   }
 
   .mind-root {

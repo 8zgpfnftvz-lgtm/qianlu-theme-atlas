@@ -375,104 +375,74 @@
   }
 
   function mindmapTemplate(themes) {
-    const categoryOrder = state.data.categories.filter((category) => category.id !== "all");
-    const groups = categoryOrder
-      .map((category, index) => ({
-        category,
-        index,
-        themes: themes.filter((theme) => theme.category === category.id),
-      }))
-      .filter((group) => group.themes.length > 0);
+    const category = categoryById(state.category);
+    const rootMode = state.category === "all" && !state.query;
+    const rootTitle = rootMode ? "题材库" : state.query ? "搜索结果" : category?.name || "题材库";
+    const rootSub = rootMode
+      ? `${themes.length} 个题材 · ${state.data.categories.length - 1} 个方向`
+      : `${themes.length} 个匹配题材`;
     const accents = ["var(--accent)", "var(--jade)", "var(--gold)", "#617ed1", "#b2657d", "#4f8b76"];
+    const categories = state.data.categories
+      .filter((item) => item.id !== "all")
+      .map((item, index) => ({
+        id: item.id,
+        name: item.name,
+        count: item.count,
+        meta: themes
+          .filter((theme) => theme.category === item.id)
+          .slice(0, 2)
+          .map((theme) => theme.name)
+          .join(" · "),
+        index,
+      }))
+      .filter((item) => rootMode || item.id === state.category);
+    const leaves = rootMode
+      ? categories.map((item) => ({
+        key: `category-${item.id}`,
+        kind: "category",
+        attribute: `data-category="${escapeHtml(item.id)}"`,
+        name: item.name,
+        meta: item.meta || "查看题材",
+        value: item.count,
+        valueLabel: "题材",
+        accent: accents[item.index % accents.length],
+      }))
+      : themes.map((theme, index) => ({
+        key: `theme-${theme.id}`,
+        kind: "theme",
+        attribute: `data-theme="${escapeHtml(theme.id)}"`,
+        name: theme.name,
+        meta: categoryById(theme.category)?.name || "题材",
+        value: theme.metrics.heat,
+        valueLabel: "热度",
+        accent: accents[index % accents.length],
+      }));
     return `
-      <div class="mind-root">
-        <span class="mind-root-orbit" aria-hidden="true"><i></i><i></i></span>
-        <span class="mind-root-copy">
-          <strong>${state.query ? "搜索结果" : "题材库"}</strong>
-          <small>${themes.length} 个题材 · 点击节点展开</small>
-        </span>
-      </div>
-      <div class="mind-categories">
-        ${groups.map((group) => {
-          const accent = accents[group.index % accents.length];
-          return `
-            <details class="mind-category" style="--node-accent:${accent}" open>
-              <summary class="mind-category-summary">
-                <span class="mind-category-index">${String(group.index + 1).padStart(2, "0")}</span>
-                <span class="mind-category-name">
-                  <strong>${escapeHtml(group.category.name)}</strong>
-                  <small>${group.themes.length} 个题材</small>
-                </span>
-                <span class="mind-open-label">展开</span>
-              </summary>
-              <div class="mind-category-children">
-                ${group.themes.map((theme) => mindThemeTemplate(theme)).join("")}
-              </div>
-            </details>
-          `;
-        }).join("")}
-      </div>
-    `;
-  }
-
-  function mindThemeTemplate(theme) {
-    const category = categoryById(theme.category);
-    const chainText = theme.chain
-      .map((stage) => `${stage.stage}：${stage.items.join(" / ")}`)
-      .join("；");
-    const stockNames = theme.stocks.slice(0, 8).map((stock) => ({
-      name: stock.name,
-      boards: stock.latestBoard,
-    }));
-    const event = theme.events[0];
-    return `
-      <details class="mind-theme" data-mind-theme="${escapeHtml(theme.id)}">
-        <summary class="mind-theme-summary">
-          <span class="mind-node-dot" aria-hidden="true"></span>
-          <span class="mind-theme-copy">
-            <strong>${escapeHtml(theme.name)}</strong>
-            <small>${escapeHtml(category?.name || "题材")} · ${theme.metrics.uniqueStocks} 个标的样本</small>
+      <div class="mind-tree">
+        <div class="mind-focus">
+          <span class="mind-focus-orbit" aria-hidden="true"><i></i><i></i></span>
+          <span class="mind-focus-copy">
+            <strong>${escapeHtml(rootTitle)}</strong>
+            <small>${escapeHtml(rootSub)}</small>
           </span>
-          <span class="mind-theme-metric"><b>${theme.metrics.heat}</b><small>热度</small></span>
-          <span class="mind-chevron" aria-hidden="true">⌄</span>
-        </summary>
-        <div class="mind-theme-panel">
-          <p class="mind-theme-summary-text">${escapeHtml(theme.summary)}</p>
-          <div class="mind-branches">
-            <section class="mind-branch">
-              <span class="mind-branch-label">产业链</span>
-              <p>${escapeHtml(chainText)}</p>
-            </section>
-            <section class="mind-branch">
-              <span class="mind-branch-label">继续验证</span>
-              <div class="mind-watch-list">
-                ${theme.watch.map((item) => `<span>${escapeHtml(item)}</span>`).join("")}
-              </div>
-            </section>
-            <section class="mind-branch">
-              <span class="mind-branch-label">关联标的</span>
-              <div class="mind-stock-list">
-                ${stockNames.map((stock) => `
-                  <span>${escapeHtml(stock.name)}${stock.boards ? `<b>${stock.boards}板</b>` : ""}</span>
-                `).join("") || "<em>暂无股票样本</em>"}
-              </div>
-            </section>
-            <section class="mind-branch">
-              <span class="mind-branch-label">公开催化</span>
-              ${event ? `
-                <a href="${escapeHtml(safeUrl(event.url))}" target="_blank" rel="noopener noreferrer">
-                  <time>${escapeHtml(formatShortDate(event.date))}</time>
-                  ${escapeHtml(event.title)}
-                </a>
-              ` : "<p>近期暂无公开页标题线索</p>"}
-            </section>
-          </div>
-          <div class="mind-theme-footer">
-            <span>${theme.tags.map((tag) => `<i>${escapeHtml(tag)}</i>`).join("")}</span>
-            <button type="button" data-theme="${escapeHtml(theme.id)}">查看完整题材 →</button>
-          </div>
+          ${rootMode ? "" : `<button type="button" data-category="all">全部</button>`}
         </div>
-      </details>
+        <div class="mind-trunk" aria-hidden="true"></div>
+        <div class="mind-leaf-list">
+          ${leaves.map((leaf) => `
+            <button class="mind-leaf is-${leaf.kind}" type="button"
+              ${leaf.attribute} style="--node-accent:${leaf.accent}">
+              <span class="mind-leaf-dot" aria-hidden="true"></span>
+              <span class="mind-leaf-copy">
+                <strong>${escapeHtml(leaf.name)}</strong>
+                <small>${escapeHtml(leaf.meta)}</small>
+              </span>
+              <span class="mind-leaf-value"><b>${leaf.value}</b><small>${leaf.valueLabel}</small></span>
+              <span class="mind-leaf-arrow" aria-hidden="true">›</span>
+            </button>
+          `).join("")}
+        </div>
+      </div>
     `;
   }
 

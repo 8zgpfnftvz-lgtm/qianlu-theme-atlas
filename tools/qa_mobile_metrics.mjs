@@ -117,26 +117,28 @@ for (const width of [320, 360, 390, 430]) {
       overflow: document.documentElement.scrollWidth - innerWidth,
       filter: rect('.filter-chip'),
       layout: document.querySelector('[data-layout].is-active')?.dataset.layout,
-      mindRoot: rect('.mind-root'),
-      mindCategory: rect('.mind-category-summary'),
-      mindTheme: rect('.mind-theme-summary'),
-      mindThemeCopy: rect('.mind-theme-copy strong')
+      mindRoot: rect('.mind-focus'),
+      mindCategory: rect('.mind-leaf.is-category'),
+      mindCategoryCopy: rect('.mind-leaf.is-category .mind-leaf-copy strong')
     };
   })()`);
 
-  await evaluate(client, `document.querySelector('.mind-theme > summary').click()`);
+  await evaluate(client, `document.querySelector('.mind-leaf.is-category').click()`);
   await sleep(100);
   const mindmapOpen = await evaluate(client, `(() => {
-    const panel = document.querySelector('.mind-theme-panel');
-    const box = panel.getBoundingClientRect();
+    const leaf = document.querySelector('.mind-leaf.is-theme');
+    const box = leaf.getBoundingClientRect();
+    const root = document.querySelector('.mind-focus').getBoundingClientRect();
     return {
-      open: document.querySelector('.mind-theme').open,
-      panelWidth: Math.round(box.width),
-      branches: document.querySelectorAll('.mind-theme-panel .mind-branch').length,
+      categoryFocused: document.querySelector('.mind-focus-copy strong')?.textContent,
+      leafWidth: Math.round(box.width),
+      leafHeight: Math.round(box.height),
+      rootWidth: Math.round(root.width),
+      themeLeaves: document.querySelectorAll('.mind-leaf.is-theme').length,
       overflow: document.documentElement.scrollWidth - innerWidth
     };
   })()`);
-  await evaluate(client, `document.querySelector('.mind-theme-footer button').click()`);
+  await evaluate(client, `document.querySelector('.mind-leaf.is-theme').click()`);
   await sleep(120);
   const detail = await evaluate(client, `(() => {
     const rect = (selector) => {
