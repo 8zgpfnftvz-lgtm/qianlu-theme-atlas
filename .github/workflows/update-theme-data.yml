@@ -1,0 +1,105 @@
+name: Update theme data
+
+on:
+  schedule:
+    # Beijing 16:40 and 17:20, Monday-Friday.
+    - cron: "40 8 * * 1-5"
+    - cron: "20 9 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest market snapshot
+        id: refresh
+        shell: bash
+        run: |
+          python3 tools/update_data.py --allow-latest
+          if git diff --quiet -- source_data sw.js; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new market snapshot."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Rebuild theme bundle
+        if: steps.refresh.outputs.changed == 'true'
+        run: |
+          python3 tools/build_themes.py
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          data = json.loads(Path("data/themes.json").read_text(encoding="utf-8"))
+          assert data["meta"]["historyEnd"], "historyEnd is missing"
+          assert len(data["themes"]) >= 20, "theme count collapsed"
+          assert len(data["stocks"]) >= 200, "stock universe collapsed"
+          print(
+              f"validated: {len(data['themes'])} themes, "
+              f"{len(data['stocks'])} stocks, data date {data['meta']['historyEnd']}"
+          )
+          PY
+
+      - name: Commit refreshed data
+        id: commit
+        if: steps.refresh.outputs.changed == 'true'
+        shell: bash
+        run: |
+          if git diff --quiet -- source_data data/themes.json sw.js; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "qianlu-theme-bot"
+          git config user.email "qianlu-theme-bot@users.noreply.github.com"
+          git add source_data data/themes.json sw.js
+          git commit -m "chore: refresh theme market data"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Configure Pages
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Build static site
+        if: steps.commit.outputs.changed == 'true'
+        run: |
+          mkdir -p dist
+          rsync -a \
+            --exclude ".git" \
+            --exclude ".github" \
+            --exclude "tools" \
+            --exclude "source_data" \
+            --exclude ".gitignore" \
+            ./ dist/
+
+      - name: Upload Pages artifact
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/deploy-pages@v4

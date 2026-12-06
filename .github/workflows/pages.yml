@@ -11,7 +11,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
+  group: github-pages
   cancel-in-progress: false
 
 jobs:
@@ -36,6 +36,7 @@ jobs:
             --exclude ".git" \
             --exclude ".github" \
             --exclude "tools" \
+            --exclude "source_data" \
             --exclude ".gitignore" \
             ./ dist/
 

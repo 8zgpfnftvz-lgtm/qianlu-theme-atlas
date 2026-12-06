@@ -38,9 +38,9 @@
 
 输入：
 
-- `../连板统计PWA-flat/first_board_data.json`：东方财富涨停池 + 开盘啦涨停原因，覆盖 2026-01-05 至 2026-11-23。
-- `../连板统计PWA-flat/lianban_snapshot.json`：本地连板快照。
-- `../复盘工具/out/pool/zt_*.json`：最新本地涨停池。
+- `source_data/first_board_data.json.gz`：东方财富涨停池 + 开盘啦涨停原因的压缩历史。
+- `source_data/latest_pool.json`：最近一个交易日涨停池与连板数。
+- 本地开发时会兼容旧的 `../连板统计PWA-flat` 和复盘工具目录。
 - 韭研公社公开首页中可追溯的文章标题与链接。
 
 输出：
@@ -50,17 +50,31 @@
 重新生成：
 
 ```bash
-python3 题材库PWA/tools/build_themes.py
+cd 题材库PWA
+python3 tools/update_data.py --allow-latest
+python3 tools/build_themes.py
 ```
 
 注意：题材别名与关联标来自涨停原因的主题材字段，不用行业分类冒充题材。公开页只核对标题与链接，不把帖子观点当成公司确认事实。
 
-### 自动更新边界
+### 自动更新
 
-当前 `themes.json` 是静态快照。GitHub Pages 工作流只负责在代码推送后重新部署，
-**不会自行抓取新的行情或题材数据**。因此现在仍需在盘后重新生成数据并提交，
-或者另外配置一个独立的数据更新工作流。自动更新必须同时解决数据源稳定性、
-接口签名、频率限制和来源归因核验，不能把旧快照当成实时行情。
+`.github/workflows/update-theme-data.yml` 在 A 股交易日北京时间 16:40 和
+17:20 自动运行：
+
+1. 从东方财富读取最近交易日涨停池；
+2. 从开盘啦读取同日涨停原因；
+3. 日期未对齐或涨停原因为空时拒绝写入，保留上一份有效数据；
+4. 重建 `themes.json` 并校验题材数、标的数和数据日期；
+5. 自动提交 `source_data`、`data/themes.json` 和 Service Worker 缓存版本；
+6. 直接部署 GitHub Pages，不依赖人工上传。
+
+非交易日、节假日或上游暂无新数据时，任务不会覆盖现有快照。GitHub
+Actions 的执行失败会在仓库 Actions 页面明确显示。
+
+自动刷新的是首板样本、涨停原因、关联标的变化和近 30 日样本热度。
+韭研公社文章属于公开页编辑线索，目前保留已核验的静态事件记录；新增事件仍需
+经过主题归因和来源核验，不能用关键词自动硬塞进题材。
 
 ## 本地运行
 
@@ -92,6 +106,7 @@ https://<GitHub用户名>.github.io/<仓库名>/
 iPhone Safari：分享 → 添加到主屏幕。  
 Android Chrome：菜单 → 安装应用。
 
-## 后续接入
+## 后续可选
 
-如果要做“每天自动更新”，优先使用 MIT 许可的 `jiuyan-mcp` 拉取公开时间轴与热榜，再由独立的 GitHub Actions 生成 `themes.json`。不要在前端直接高频抓取韭研页面。
+如果需要把韭研时间轴也纳入每日更新，可以接入 MIT 许可的 `jiuyan-mcp`
+拉取公开时间轴与热榜，再单独做事件归因与人工核验。不要在前端直接高频抓取韭研页面。

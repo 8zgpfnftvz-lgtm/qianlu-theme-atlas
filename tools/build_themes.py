@@ -10,6 +10,7 @@ does not classify market cycles or produce trading recommendations.
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import math
 import re
@@ -21,10 +22,17 @@ from typing import Any
 
 PWA_ROOT = Path(__file__).resolve().parents[1]
 WORKSPACE = PWA_ROOT.parent
-HISTORY_FILE = WORKSPACE / "连板统计PWA-flat" / "first_board_data.json"
-LIANBAN_FILE = WORKSPACE / "连板统计PWA-flat" / "lianban_snapshot.json"
+SOURCE_DIR = PWA_ROOT / "source_data"
+HISTORY_FILE = SOURCE_DIR / "first_board_data.json.gz"
+LIANBAN_FILE = SOURCE_DIR / "lianban_snapshot.json"
+LATEST_POOL_FILE = SOURCE_DIR / "latest_pool.json"
 POOL_DIR = WORKSPACE / "复盘工具" / "out" / "pool"
 OUT_FILE = PWA_ROOT / "data" / "themes.json"
+
+if not HISTORY_FILE.exists():
+    HISTORY_FILE = WORKSPACE / "连板统计PWA-flat" / "first_board_data.json"
+if not LIANBAN_FILE.exists():
+    LIANBAN_FILE = WORKSPACE / "连板统计PWA-flat" / "lianban_snapshot.json"
 
 
 CATEGORIES = [
@@ -613,12 +621,31 @@ def code_from_symbol(symbol: str) -> str:
 
 
 def load_json(path: Path) -> Any:
+    if path.suffix == ".gz":
+        with gzip.open(path, "rt", encoding="utf-8") as handle:
+            return json.load(handle)
     with path.open(encoding="utf-8") as handle:
         return json.load(handle)
 
 
 def parse_latest_pool() -> tuple[str, dict[str, dict[str, Any]]]:
     """Read the newest local Eastmoney limit-up pool snapshot."""
+    if LATEST_POOL_FILE.exists():
+        raw = load_json(LATEST_POOL_FILE)
+        result: dict[str, dict[str, Any]] = {}
+        for row in raw.get("pool") or []:
+            code = str(row.get("code") or "").zfill(6)
+            if not code:
+                continue
+            result[code] = {
+                "name": clean_name(row.get("name")),
+                "boards": int(row.get("boards") or 0),
+                "sealTime": str(row.get("sealTime") or ""),
+                "opens": int(row.get("opens") or 0),
+                "industry": clean_name(row.get("industry")),
+            }
+        return str(raw.get("date") or ""), result
+
     candidates: list[tuple[str, Path, dict[str, Any]]] = []
     for path in POOL_DIR.glob("zt_*.json"):
         try:
@@ -700,6 +727,8 @@ def load_history() -> tuple[dict[str, Any], dict[str, dict[str, Any]], dict[str,
 def merge_lianban(
     stock_index: dict[str, dict[str, Any]],
 ) -> tuple[str, dict[str, int]]:
+    if not LIANBAN_FILE.exists():
+        return "", {}
     payload = load_json(LIANBAN_FILE)
     latest_date = ""
     board_best: dict[str, int] = {}
@@ -960,6 +989,7 @@ def build_bundle() -> dict[str, Any]:
                 "最新连板：东方财富涨停池（本地快照）",
                 "事件线索：韭研公社公开页标题与链接",
                 "题材分类：本应用编辑层，不替代行业分类或公司公告",
+                "自动更新：交易日盘后由 GitHub Actions 重建并部署",
             ],
             "disclaimer": "仅作公开信息整理与研究，不构成投资建议。主题归类与来源归因可能存在误差，涉及公司业务和订单均需回到公告核验。",
         },
