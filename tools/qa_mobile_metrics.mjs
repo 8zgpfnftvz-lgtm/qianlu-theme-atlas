@@ -169,8 +169,10 @@ for (const width of [320, 360, 390, 430]) {
       sheet: rect('.detail-sheet'),
       title: rect('.detail-hero h1'),
       bookmark: rect('.bookmark-btn'),
-      coreCard: rect('.core-stock-card'),
-      coreCards: document.querySelectorAll('.core-stock-card').length,
+      coreMap: rect('.core-map'),
+      coreNode: rect('.core-map-node'),
+      coreGroups: document.querySelectorAll('.core-map-group').length,
+      coreNodes: document.querySelectorAll('.core-map-node').length,
       stockRow: rect('.stock-row')
     };
   })()`);

@@ -3018,6 +3018,171 @@ svg {
   line-height: 1.65;
 }
 
+.core-map {
+  padding: 2px 0 4px;
+}
+
+.core-map-root {
+  position: relative;
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  min-height: 46px;
+  padding: 8px 12px;
+  color: var(--ink);
+  border: 1px solid color-mix(in srgb, var(--jade) 28%, var(--line));
+  border-radius: 12px;
+  background: var(--jade-soft);
+}
+
+.core-map-root::after {
+  position: absolute;
+  bottom: -17px;
+  left: 20px;
+  width: 1px;
+  height: 17px;
+  content: "";
+  background: color-mix(in srgb, var(--jade) 30%, var(--line));
+}
+
+.core-map-orbit {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 21px;
+  height: 21px;
+  border: 1px solid color-mix(in srgb, var(--jade) 38%, var(--line));
+  border-radius: 50%;
+}
+
+.core-map-orbit i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--jade);
+  box-shadow: 0 0 9px color-mix(in srgb, var(--jade) 60%, transparent);
+}
+
+.core-map-root strong {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.core-map-root small {
+  display: block;
+  margin-top: 1px;
+  color: var(--muted);
+  font-size: 8.5px;
+}
+
+.core-map-branches {
+  margin: 13px 0 0 20px;
+  padding: 1px 0 1px 15px;
+  border-left: 1px solid color-mix(in srgb, var(--jade) 28%, var(--line));
+}
+
+.core-map-group {
+  position: relative;
+  margin: 9px 0;
+}
+
+.core-map-group::before {
+  position: absolute;
+  top: 16px;
+  left: -16px;
+  width: 16px;
+  height: 1px;
+  content: "";
+  background: color-mix(in srgb, var(--jade) 25%, var(--line));
+}
+
+.core-map-group > header {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  min-height: 30px;
+}
+
+.core-map-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--jade);
+}
+
+.core-map-group > header strong {
+  color: var(--ink);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+
+.core-map-segments {
+  display: grid;
+  gap: 5px;
+  margin: 3px 0 0 5px;
+  padding-left: 12px;
+  border-left: 1px dashed var(--line);
+}
+
+.core-map-segment {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 8px;
+  align-items: start;
+  min-width: 0;
+  padding: 6px 0;
+  border-bottom: 1px dotted var(--line);
+}
+
+.core-map-segment:last-child {
+  border-bottom: 0;
+}
+
+.core-map-segment-name {
+  color: var(--muted);
+  font-size: 8.5px;
+  line-height: 1.5;
+}
+
+.core-map-nodes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.core-map-node {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+  min-height: 23px;
+  padding: 2px 7px;
+  color: var(--ink-soft);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  font-size: 8.5px;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.core-map-node.is-observed {
+  border-color: color-mix(in srgb, var(--accent) 28%, var(--line));
+  background: var(--accent-soft);
+}
+
+.core-map-node b {
+  display: grid;
+  place-items: center;
+  width: 13px;
+  height: 13px;
+  color: #fff;
+  border-radius: 4px;
+  background: var(--accent);
+  font-size: 7px;
+  font-weight: 700;
+}
+
 .core-stock-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -4354,8 +4519,8 @@ svg {
   }
 
   .stat-card {
-    min-height: 66px;
-    padding: 11px 12px;
+    min-height: 58px;
+    padding: 9px 11px;
   }
 
   .stat-card span {
@@ -4402,8 +4567,8 @@ svg {
   }
 
   .signal-card {
-    min-height: 214px;
-    padding: 17px;
+    min-height: 198px;
+    padding: 15px;
     border-radius: 16px;
   }
 
@@ -4412,14 +4577,14 @@ svg {
   }
 
   .signal-card h3 {
-    margin-top: 15px;
-    font-size: 19px;
+    margin-top: 12px;
+    font-size: 18px;
     line-height: 1.48;
   }
 
   .signal-card p {
-    margin: 8px 0 15px;
-    font-size: 12px;
+    margin: 7px 0 12px;
+    font-size: 11.5px;
     line-height: 1.65;
     -webkit-line-clamp: 2;
   }
@@ -4482,8 +4647,8 @@ svg {
   }
 
   .category-tile {
-    min-height: 132px;
-    padding: 14px;
+    min-height: 112px;
+    padding: 12px;
     border-radius: 15px;
   }
 
@@ -4492,12 +4657,12 @@ svg {
   }
 
   .category-tile strong {
-    font-size: 22px;
+    font-size: 20px;
   }
 
   .category-tile small {
-    margin-top: 8px;
-    font-size: 11px;
+    margin-top: 6px;
+    font-size: 10.5px;
     line-height: 1.5;
   }
 
@@ -4609,9 +4774,9 @@ svg {
   .mind-focus {
     width: 100%;
     min-width: 0;
-    min-height: 72px;
-    padding: 12px 13px;
-    border-radius: 17px;
+    min-height: 64px;
+    padding: 10px 12px;
+    border-radius: 15px;
   }
 
   .mind-focus::after {
@@ -4626,7 +4791,7 @@ svg {
   }
 
   .mind-focus-copy strong {
-    font-size: 19px;
+    font-size: 18px;
   }
 
   .mind-focus-copy small {
@@ -4648,9 +4813,9 @@ svg {
   .mind-leaf {
     grid-template-columns: 9px minmax(0, 1fr) 38px 14px;
     gap: 8px;
-    min-height: 63px;
-    padding: 10px 11px;
-    border-radius: 13px;
+    min-height: 54px;
+    padding: 8px 10px;
+    border-radius: 11px;
   }
 
   .mind-leaf::before {
@@ -4664,7 +4829,7 @@ svg {
   }
 
   .mind-leaf-copy strong {
-    font-size: 15.5px;
+    font-size: 14.5px;
   }
 
   .mind-leaf-copy small {
@@ -4672,7 +4837,7 @@ svg {
   }
 
   .mind-leaf-value b {
-    font-size: 16px;
+    font-size: 15px;
   }
 
   .mind-leaf-value small {
@@ -4684,11 +4849,11 @@ svg {
   }
 
   .mind-leaf.is-theme {
-    min-height: 59px;
+    min-height: 52px;
   }
 
   .mind-leaf.is-category .mind-leaf-copy strong {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   .mind-root {
@@ -4880,8 +5045,8 @@ svg {
   }
 
   .theme-card {
-    min-height: 252px;
-    padding: 18px;
+    min-height: 216px;
+    padding: 15px;
     border-radius: 16px;
   }
 
@@ -4894,14 +5059,14 @@ svg {
   }
 
   .theme-card h3 {
-    margin-top: 18px;
-    font-size: 23px;
+    margin-top: 14px;
+    font-size: 21px;
   }
 
   .theme-card p {
-    margin: 8px 0 14px;
-    font-size: 12.5px;
-    line-height: 1.68;
+    margin: 7px 0 11px;
+    font-size: 11.5px;
+    line-height: 1.6;
   }
 
   .theme-card .tag {
@@ -5210,6 +5375,48 @@ svg {
   .core-pool-note {
     padding: 11px 12px;
     font-size: 11.5px;
+  }
+
+  .core-map-root {
+    min-height: 44px;
+    padding: 8px 10px;
+  }
+
+  .core-map-root strong {
+    font-size: 11.5px;
+  }
+
+  .core-map-root small {
+    font-size: 9.5px;
+  }
+
+  .core-map-branches {
+    margin: 12px 0 0 15px;
+    padding-left: 12px;
+  }
+
+  .core-map-group > header {
+    min-height: 32px;
+  }
+
+  .core-map-group > header strong {
+    font-size: 11.5px;
+  }
+
+  .core-map-segment {
+    grid-template-columns: 1fr;
+    gap: 5px;
+    padding: 8px 0;
+  }
+
+  .core-map-segment-name {
+    font-size: 10px;
+  }
+
+  .core-map-node {
+    min-height: 27px;
+    padding: 3px 8px;
+    font-size: 10.5px;
   }
 
   .core-stock-list {

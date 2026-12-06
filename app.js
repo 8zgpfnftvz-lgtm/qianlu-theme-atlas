@@ -636,6 +636,55 @@
     }
   }
 
+  function coreMindmapTemplate(theme) {
+    const groups = new Map();
+    for (const stock of theme.coreStocks || []) {
+      const groupName = stock.group || stock.direction || "产业环节";
+      if (!groups.has(groupName)) groups.set(groupName, new Map());
+      const segments = groups.get(groupName);
+      const segmentName = stock.segment || "核心候选";
+      if (!segments.has(segmentName)) segments.set(segmentName, []);
+      segments.get(segmentName).push(stock);
+    }
+    return `
+      <div class="core-map">
+        <div class="core-map-root">
+          <span class="core-map-orbit" aria-hidden="true"><i></i></span>
+          <span>
+            <strong>${escapeHtml(theme.name)}</strong>
+            <small>产业核心候选 ${theme.coreStocks.length} 个</small>
+          </span>
+        </div>
+        <div class="core-map-branches">
+          ${[...groups.entries()].map(([groupName, segments]) => `
+            <section class="core-map-group">
+              <header>
+                <span class="core-map-dot" aria-hidden="true"></span>
+                <strong>${escapeHtml(groupName)}</strong>
+              </header>
+              <div class="core-map-segments">
+                ${[...segments.entries()].map(([segmentName, stocks]) => `
+                  <div class="core-map-segment">
+                    <span class="core-map-segment-name">${escapeHtml(segmentName)}</span>
+                    <div class="core-map-nodes">
+                      ${stocks.map((stock) => `
+                        <span class="core-map-node ${stock.observed ? "is-observed" : ""}"
+                          title="${stock.observed ? "产业核心候选，且出现在历史涨停样本中" : "产业核心候选，近期未出现在涨停样本中"}">
+                          ${escapeHtml(stock.name)}
+                          ${stock.observed ? "<b>涨</b>" : ""}
+                        </span>
+                      `).join("")}
+                    </div>
+                  </div>
+                `).join("")}
+              </div>
+            </section>
+          `).join("")}
+        </div>
+      </div>
+    `;
+  }
+
   function detailTemplate(theme) {
     const category = categoryById(theme.category);
     const saved = state.bookmarks.has(theme.id);
@@ -714,23 +763,9 @@
             <span>来自产业清单 · 待公告核验</span>
           </div>
           <p class="core-pool-note">这些公司不一定近期涨停，但属于对应产业链环节的核心候选。清单只证明产业方向归属，不证明收入占比、订单或题材纯度。</p>
-          ${theme.coreStocks?.length ? `
-            <div class="core-stock-list">
-              ${theme.coreStocks.map((stock) => `
-                <article class="core-stock-card">
-                  <div class="core-stock-title">
-                    <strong>${escapeHtml(stock.name)}</strong>
-                    <span>${stock.observed ? "核心 + 涨停样本" : "核心候选"}</span>
-                  </div>
-                  <p>${escapeHtml(stock.chainPath)}</p>
-                  <footer>
-                    <span>${escapeHtml(stock.verification)}</span>
-                    ${stock.appearances ? `<small>历史涨停 ${stock.appearances} 次${stock.latestBoard ? ` · 最近 ${stock.latestBoard} 板` : ""}</small>` : "<small>近期未见涨停</small>"}
-                  </footer>
-                </article>
-              `).join("")}
-            </div>
-          ` : '<div class="no-data">该题材暂未配置产业核心候选池</div>'}
+          ${theme.coreStocks?.length
+            ? coreMindmapTemplate(theme)
+            : '<div class="no-data">该题材暂未配置产业核心候选池</div>'}
         </section>
 
         <section class="detail-section">
