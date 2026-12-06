@@ -2231,9 +2231,41 @@ svg {
 }
 
 .theme-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.theme-direction-group {
+  min-width: 0;
+}
+
+.theme-direction-group > header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 8px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--line);
+}
+
+.theme-direction-group > header strong {
+  flex: 1;
+  color: var(--ink);
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.theme-direction-group > header span {
+  color: var(--faint);
+  font-size: 9px;
+}
+
+.theme-grid-inner {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 11px;
+  gap: 9px;
 }
 
 .theme-card {
@@ -3007,7 +3039,7 @@ svg {
 
 .detail-metric {
   min-width: 0;
-  padding: 15px 16px;
+  padding: 8px 12px;
   border-right: 1px solid var(--line);
 }
 
@@ -3018,14 +3050,14 @@ svg {
 .detail-metric span {
   display: block;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 8px;
 }
 
 .detail-metric strong {
   display: block;
   margin-top: 3px;
   color: var(--ink);
-  font-size: 19px;
+  font-size: 16px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
@@ -3035,7 +3067,7 @@ svg {
   margin-top: 2px;
   overflow: hidden;
   color: var(--faint);
-  font-size: 8px;
+  font-size: 7.5px;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
@@ -3332,6 +3364,12 @@ svg {
   background: var(--accent);
   font-size: 7px;
   font-weight: 700;
+}
+
+.core-map-node small {
+  color: var(--faint);
+  font: 7px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: -0.02em;
 }
 
 .core-stock-list {
@@ -3756,6 +3794,169 @@ svg {
   margin: 14px 0 0;
   color: var(--faint);
   font-size: 9.5px;
+  line-height: 1.6;
+}
+
+.stock-modal {
+  position: relative;
+  z-index: 1;
+  width: min(680px, 100%);
+  max-height: min(88vh, 920px);
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: var(--shadow-lg);
+  overscroll-behavior: contain;
+}
+
+.stock-modal .close-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  float: none;
+  margin: 0;
+}
+
+.stock-modal-head {
+  padding: 25px 24px 17px;
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(circle at 92% 0%, var(--accent-soft), transparent 32%),
+    var(--surface-soft);
+}
+
+.stock-modal-head h2 {
+  margin: 0;
+  font-family: "Songti SC", "STSong", serif;
+  font-size: 30px;
+  font-weight: 650;
+  letter-spacing: -0.04em;
+}
+
+.stock-modal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.stock-modal-meta code,
+.stock-modal-meta span,
+.stock-modal-meta b {
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 500;
+}
+
+.stock-modal-meta b {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.stock-modal-head > p:last-child:not(.eyebrow) {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.stock-modal-body {
+  display: grid;
+  gap: 20px;
+  padding: 18px 24px 25px;
+}
+
+.stock-section-head {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.stock-section-head h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.stock-section-head span {
+  color: var(--faint);
+  font-size: 8.5px;
+}
+
+.stock-chart {
+  min-height: 180px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface-soft);
+}
+
+.stock-line-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.chart-axis {
+  fill: var(--faint);
+  font-size: 9px;
+}
+
+.stock-chart-empty {
+  display: grid;
+  min-height: 180px;
+  place-items: center;
+  color: var(--faint);
+  font-size: 10px;
+}
+
+.partner-list {
+  display: grid;
+  gap: 6px;
+}
+
+.partner-item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface-soft);
+}
+
+.partner-item strong {
+  color: var(--ink);
+  font-size: 11px;
+}
+
+.partner-item p {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.partner-item > span {
+  flex: 0 0 auto;
+  padding: 2px 7px;
+  color: var(--jade);
+  border-radius: 99px;
+  background: var(--jade-soft);
+  font-size: 8px;
+}
+
+.partner-note {
+  margin: 9px 0 0;
+  color: var(--faint);
+  font-size: 8.5px;
   line-height: 1.6;
 }
 
@@ -5237,6 +5438,25 @@ svg {
   }
 
   .theme-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .theme-direction-group > header {
+    margin-bottom: 7px;
+    padding-bottom: 6px;
+  }
+
+  .theme-direction-group > header strong {
+    font-size: 15px;
+  }
+
+  .theme-direction-group > header span {
+    font-size: 9.5px;
+  }
+
+  .theme-grid-inner {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
   }
@@ -5530,20 +5750,33 @@ svg {
   }
 
   .detail-metric {
-    padding: 13px 11px;
+    padding: 7px 6px;
   }
 
   .detail-metric span {
-    font-size: 10.5px;
+    font-size: 8.5px;
   }
 
   .detail-metric strong {
     margin-top: 2px;
-    font-size: 19px;
+    font-size: 15px;
   }
 
   .detail-metric small {
-    font-size: 9.5px;
+    display: none;
+  }
+
+  .detail-metrics {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .detail-metric {
+    border-right: 1px solid var(--line);
+    border-bottom: 0;
+  }
+
+  .detail-metric:last-child {
+    border-right: 0;
   }
 
   .detail-body {
@@ -5645,6 +5878,10 @@ svg {
     font-size: 10.5px;
   }
 
+  .core-map-node small {
+    font-size: 8px;
+  }
+
   .core-stock-list {
     grid-template-columns: 1fr;
   }
@@ -5721,6 +5958,56 @@ svg {
 
   .about-modal h2 {
     font-size: 27px;
+  }
+
+  .stock-modal {
+    width: 100%;
+    max-height: calc(92dvh - env(safe-area-inset-bottom, 0px));
+    border-radius: 18px;
+  }
+
+  .stock-modal-head {
+    padding: 22px 17px 15px;
+  }
+
+  .stock-modal-head h2 {
+    font-size: 26px;
+  }
+
+  .stock-modal-head > p:last-child:not(.eyebrow) {
+    font-size: 10.5px;
+    line-height: 1.55;
+  }
+
+  .stock-modal-body {
+    gap: 18px;
+    padding: 16px 17px calc(22px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .stock-chart,
+  .stock-chart-empty {
+    min-height: 150px;
+  }
+
+  .chart-axis {
+    font-size: 10px;
+  }
+
+  .stock-section-head h3 {
+    font-size: 13px;
+  }
+
+  .partner-item strong {
+    font-size: 12px;
+  }
+
+  .partner-item p,
+  .partner-note {
+    font-size: 10px;
+  }
+
+  .partner-item > span {
+    font-size: 9px;
   }
 
   .native-install-btn {

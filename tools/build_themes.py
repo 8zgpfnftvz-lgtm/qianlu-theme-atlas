@@ -27,6 +27,8 @@ HISTORY_FILE = SOURCE_DIR / "first_board_data.json.gz"
 LIANBAN_FILE = SOURCE_DIR / "lianban_snapshot.json"
 LATEST_POOL_FILE = SOURCE_DIR / "latest_pool.json"
 INDUSTRY_SEED_FILE = SOURCE_DIR / "industry_seed.json"
+STOCK_CODES_FILE = SOURCE_DIR / "stock_codes.json"
+STOCK_PARTNERS_FILE = SOURCE_DIR / "stock_partners.json"
 POOL_DIR = WORKSPACE / "复盘工具" / "out" / "pool"
 OUT_FILE = PWA_ROOT / "data" / "themes.json"
 
@@ -675,6 +677,16 @@ STOCK_CODES = {
     "蓝英装备": "300293",
     "贵州茅台": "600519",
     "飞亚达": "000026",
+    "万达电影": "002739",
+    "京东方A": "000725",
+    "北京君正": "300223",
+    "华扬联众": "603825",
+    "华虹公司": "688347",
+    "南都电源": "300068",
+    "深天马A": "000050",
+    "雪人股份": "002639",
+    "青鸟消防": "002960",
+    "韦尔股份": "603501",
 }
 
 
@@ -844,6 +856,10 @@ def load_industry_seed() -> tuple[dict[str, list[dict[str, Any]]], dict[str, Any
     if not INDUSTRY_SEED_FILE.exists():
         return {}, {}
     raw = load_json(INDUSTRY_SEED_FILE)
+    code_payload = load_json(STOCK_CODES_FILE) if STOCK_CODES_FILE.exists() else {}
+    code_by_name = code_payload.get("codes") or {}
+    partner_payload = load_json(STOCK_PARTNERS_FILE) if STOCK_PARTNERS_FILE.exists() else {}
+    partner_by_name = partner_payload.get("stocks") or {}
     by_theme: dict[str, list[dict[str, Any]]] = defaultdict(list)
     seen: set[tuple[str, str]] = set()
     for direction in raw.get("directions") or []:
@@ -858,7 +874,7 @@ def load_industry_seed() -> tuple[dict[str, list[dict[str, Any]]], dict[str, Any
                         seen.add(key)
                         by_theme[str(theme_id)].append({
                             "name": name,
-                            "code": STOCK_CODES.get(name, ""),
+                            "code": code_by_name.get(name) or STOCK_CODES.get(name, ""),
                             "direction": clean_name(direction.get("name")),
                             "group": clean_name(group.get("name")),
                             "segment": clean_name(segment.get("name")),
@@ -869,6 +885,7 @@ def load_industry_seed() -> tuple[dict[str, list[dict[str, Any]]], dict[str, Any
                             ]),
                             "evidence": "产业核心候选",
                             "verification": "待公告与收入占比核验",
+                            "partners": partner_by_name.get(name, []),
                         })
     return by_theme, raw.get("meta") or {}
 
@@ -998,6 +1015,7 @@ def build_theme(
         observed = stock_by_name.get(item["name"])
         core_stocks.append({
             **item,
+            "code": item.get("code") or (observed or {}).get("code", ""),
             "observed": bool(observed),
             "appearances": int((observed or {}).get("appearances") or 0),
             "lastSeen": (observed or {}).get("lastSeen") or "",

@@ -175,13 +175,25 @@ for (const width of [320, 360, 390, 430]) {
       coreNode: rect('.core-map-node'),
       coreGroups: document.querySelectorAll('.core-map-group').length,
       coreNodes: document.querySelectorAll('.core-map-node').length,
+      coreCodes: document.querySelectorAll('.core-map-node small').length,
       briefLines: document.querySelectorAll('.detail-brief p').length,
       sections: [...document.querySelectorAll('.detail-section h2')].map((item) => item.textContent),
       stockRow: rect('.stock-row')
     };
   })()`);
+  await evaluate(client, `document.querySelector('.core-map-node').click()`);
+  await sleep(1800);
+  const stockDetail = await evaluate(client, `(() => ({
+    open: !document.querySelector('#stockModal').hidden,
+    title: document.querySelector('#stockModalTitle')?.textContent || '',
+    chart: Boolean(document.querySelector('.stock-line-chart')),
+    chartEmpty: Boolean(document.querySelector('.stock-chart-empty')),
+    partners: document.querySelectorAll('.partner-item').length,
+    overflow: document.documentElement.scrollWidth - innerWidth
+  }))()`);
+  await evaluate(client, `document.querySelector('#stockModal [data-close="stock"]').click()`);
   await evaluate(client, `document.querySelector('[data-close="detail"]').click()`);
-  results.push({ width, home, topbarAfterScroll, library, filtered, detail });
+  results.push({ width, home, topbarAfterScroll, library, filtered, detail, stockDetail });
 }
 
 console.log(JSON.stringify(results, null, 2));

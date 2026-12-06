@@ -43,8 +43,23 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Refresh stock code map
+        id: stockcodes
+        shell: bash
+        run: |
+          if python3 tools/fetch_stock_codes.py; then
+            if git diff --quiet -- source_data/stock_codes.json; then
+              echo "changed=false" >> "$GITHUB_OUTPUT"
+            else
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Stock code refresh failed; keeping the existing map."
+          fi
+
       - name: Rebuild theme bundle
-        if: steps.refresh.outputs.changed == 'true'
+        if: steps.refresh.outputs.changed == 'true' || steps.stockcodes.outputs.changed == 'true'
         run: |
           python3 tools/build_themes.py
           python3 - <<'PY'

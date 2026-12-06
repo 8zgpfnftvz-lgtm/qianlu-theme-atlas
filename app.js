@@ -21,6 +21,7 @@
     sort: "heat",
     bookmarks: loadBookmarks(),
     installPrompt: null,
+    stockChartCache: new Map(),
   };
 
   const $ = (selector, root = document) => root.querySelector(selector);
@@ -72,6 +73,8 @@
       "installIntro",
       "installSteps",
       "nativeInstallBtn",
+      "stockModal",
+      "stockDetailContent",
       "aboutIntro",
       "sourceList",
       "projectAudit",
@@ -98,6 +101,13 @@
     } catch {
       return "#";
     }
+  }
+
+  function stockSymbol(code) {
+    const value = String(code || "");
+    if (/^(4|8|92)/.test(value)) return `bj${value}`;
+    if (/^(6|9)/.test(value)) return `sh${value}`;
+    return `sz${value}`;
   }
 
   function loadBookmarks() {
@@ -398,9 +408,30 @@
     const sortControl = $(".sort-control");
     if (sortControl) sortControl.hidden = false;
     els.themeGrid.hidden = themes.length === 0;
-    els.themeGrid.innerHTML = themes.map((theme) => themeCardTemplate(theme)).join("");
+    els.themeGrid.innerHTML = groupedThemeCardsTemplate(themes);
     const inlineCount = $("#inlineSearchCount");
     if (inlineCount) inlineCount.textContent = `${themes.length} 条`;
+  }
+
+  function groupedThemeCardsTemplate(themes) {
+    const groups = state.data.categories
+      .filter((category) => category.id !== "all")
+      .map((category) => ({
+        category,
+        themes: themes.filter((theme) => theme.category === category.id),
+      }))
+      .filter((group) => group.themes.length > 0);
+    return groups.map((group) => `
+      <section class="theme-direction-group">
+        <header>
+          <strong>${escapeHtml(group.category.name)}</strong>
+          <span>${group.themes.length} 个题材</span>
+        </header>
+        <div class="theme-grid-inner">
+          ${group.themes.map((theme) => themeCardTemplate(theme)).join("")}
+        </div>
+      </section>
+    `).join("");
   }
 
   function mindmapTemplate(themes) {
@@ -635,11 +666,15 @@
                     <span class="core-map-segment-name">${escapeHtml(segmentName)}</span>
                     <div class="core-map-nodes">
                       ${stocks.map((stock) => `
-                        <span class="core-map-node ${stock.observed ? "is-observed" : ""}"
+                        <button class="core-map-node ${stock.observed ? "is-observed" : ""}"
+                          type="button"
+                          data-stock-name="${escapeHtml(stock.name)}"
+                          data-stock-code="${escapeHtml(stock.code || "")}"
                           title="${stock.observed ? "产业核心候选，且出现在历史涨停样本中" : "产业核心候选，近期未出现在涨停样本中"}">
                           ${escapeHtml(stock.name)}
+                          ${stock.code ? `<small>${escapeHtml(stock.code)}</small>` : ""}
                           ${stock.observed ? "<b>涨</b>" : ""}
-                        </span>
+                        </button>
                       `).join("")}
                     </div>
                   </div>
@@ -869,6 +904,166 @@
     }
   }
 
+  function stockContext(name, code) {
+    for (const theme of state.data?.themes || []) {
+      const stock = (theme.coreStocks || []).find((item) =>
+        (code && item.code === code) || item.name === name
+      );
+      if (stock) return { stock, theme };
+    }
+    return { stock: { name, code, partners: [] }, theme: null };
+  }
+
+  async function loadStockChart(symbol) {
+    if (state.stockChartCache.has(symbol)) return state.stockChartCache.get(symbol);
+    let rows = [];
+    try {
+      const response = await fetch(
+        `https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=${encodeURIComponent(symbol)},day,,,60,qfq`
+      );
+      if (response.ok) {
+        const payload = await response.json();
+        const item = payload?.data?.[symbol] || {};
+        rows = item.qfqday || item.day || [];
+      }
+    } catch {
+      rows = [];
+    }
+    if (!rows.length) {
+      const code = symbol.slice(2);
+      const market = symbol.startsWith("sh") ? "1" : "0";
+      try {
+        const response = await fetch(
+          `https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=${market}.${code}&klt=101&fqt=1&beg=20260101&end=20500101&lmt=60&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56`
+        );
+        if (response.ok) {
+          const payload = await response.json();
+          rows = (payload?.data?.klines || []).slice(-60).map((line) => {
+            const fields = line.split(",");
+            return [fields[0], fields[1], fields[2], fields[3], fields[4], fields[5]];
+          });
+        }
+      } catch {
+        rows = [];
+      }
+    }
+    const chart = rows.map((row) => ({
+      date: row[0],
+      open: Number(row[1]),
+      close: Number(row[2]),
+      high: Number(row[3]),
+      low: Number(row[4]),
+      volume: Number(row[5]),
+    })).filter((row) => Number.isFinite(row.close) && row.close > 0);
+    state.stockChartCache.set(symbol, chart);
+    return chart;
+  }
+
+  function chartSvg(rows) {
+    if (!rows.length) {
+      return '<div class="stock-chart-empty">日线数据暂不可用</div>';
+    }
+    const width = 640;
+    const height = 230;
+    const pad = { left: 42, right: 16, top: 18, bottom: 30 };
+    const values = rows.map((row) => row.close);
+    let min = Math.min(...values);
+    let max = Math.max(...values);
+    const margin = (max - min) * 0.08 || max * 0.02 || 1;
+    min -= margin;
+    max += margin;
+    const x = (index) => pad.left + index / Math.max(rows.length - 1, 1) * (width - pad.left - pad.right);
+    const y = (value) => pad.top + (max - value) / (max - min) * (height - pad.top - pad.bottom);
+    const line = rows.map((row, index) => `${index ? "L" : "M"}${x(index).toFixed(1)},${y(row.close).toFixed(1)}`).join(" ");
+    const area = `${line} L${x(rows.length - 1).toFixed(1)},${height - pad.bottom} L${x(0).toFixed(1)},${height - pad.bottom} Z`;
+    const rising = rows[rows.length - 1].close >= rows[0].close;
+    const color = rising ? "var(--up)" : "var(--down)";
+    const labelIndexes = [...new Set([0, Math.floor((rows.length - 1) / 2), rows.length - 1])];
+    return `
+      <svg class="stock-line-chart" viewBox="0 0 ${width} ${height}" role="img"
+        aria-label="近60个交易日收盘价走势">
+        <defs>
+          <linearGradient id="stockArea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="${color}" stop-opacity="0.2"/>
+            <stop offset="1" stop-color="${color}" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <path d="${area}" fill="url(#stockArea)"></path>
+        <path d="${line}" fill="none" stroke="${color}" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round"></path>
+        <circle cx="${x(rows.length - 1)}" cy="${y(rows[rows.length - 1].close)}"
+          r="4" fill="${color}"></circle>
+        <line x1="${pad.left}" y1="${height - pad.bottom}" x2="${width - pad.right}"
+          y2="${height - pad.bottom}" stroke="var(--line)"></line>
+        <text x="4" y="${pad.top + 5}" class="chart-axis">${max.toFixed(2)}</text>
+        <text x="4" y="${height - pad.bottom}" class="chart-axis">${min.toFixed(2)}</text>
+        ${labelIndexes.map((index) => `
+          <text x="${x(index)}" y="${height - 9}" class="chart-axis"
+            text-anchor="${index === 0 ? "start" : index === rows.length - 1 ? "end" : "middle"}">
+            ${escapeHtml(rows[index].date.slice(5))}
+          </text>
+        `).join("")}
+      </svg>
+    `;
+  }
+
+  async function openStock(name, code) {
+    const { stock, theme } = stockContext(name, code);
+    const partners = stock.partners || [];
+    els.stockDetailContent.innerHTML = `
+      <header class="stock-modal-head">
+        <p class="eyebrow">CORE STOCK</p>
+        <h2 id="stockModalTitle">${escapeHtml(stock.name)}</h2>
+        <div class="stock-modal-meta">
+          ${stock.code ? `<code>${escapeHtml(stock.code)}</code>` : ""}
+          ${theme ? `<span>${escapeHtml(theme.name)}</span>` : ""}
+          ${stock.observed ? "<b>近期有涨停样本</b>" : ""}
+        </div>
+        ${stock.chainPath ? `<p>${escapeHtml(stock.chainPath)}</p>` : ""}
+      </header>
+      <div class="stock-modal-body">
+        <section>
+          <div class="stock-section-head">
+            <h3>近60日走势</h3>
+            <span>前复权日线</span>
+          </div>
+          <div id="stockChart" class="stock-chart">正在加载日线…</div>
+        </section>
+        <section>
+          <div class="stock-section-head">
+            <h3>合作 / 供应链关联</h3>
+            <span>公开合作与市场关联分开标注</span>
+          </div>
+          <div class="partner-list">
+            ${partners.length ? partners.map((partner) => `
+              <article class="partner-item">
+                <div>
+                  <strong>${escapeHtml(partner.name)}</strong>
+                  <p>${escapeHtml(partner.relation)}</p>
+                </div>
+                <span>${escapeHtml(partner.status)}</span>
+              </article>
+            `).join("") : '<div class="no-data">暂无已整理的合作或供应链关联</div>'}
+          </div>
+          <p class="partner-note">未标注“公开合作/公开客户”的关系仅为市场供应链线索，需回到公司公告和客户披露核验。</p>
+        </section>
+      </div>
+    `;
+    els.stockModal.hidden = false;
+    document.body.classList.add("is-locked");
+    const symbol = stockSymbol(stock.code);
+    const chartRows = await loadStockChart(symbol);
+    const chartEl = $("#stockChart");
+    if (chartEl) chartEl.innerHTML = chartSvg(chartRows);
+  }
+
+  function closeStock() {
+    els.stockModal.hidden = true;
+    if (els.detailSheet.hidden && els.aboutModal.hidden && els.installModal.hidden) {
+      document.body.classList.remove("is-locked");
+    }
+  }
+
   let toastTimer = 0;
   function toast(message) {
     clearTimeout(toastTimer);
@@ -909,6 +1104,12 @@
         return;
       }
 
+      const stockButton = event.target.closest("[data-stock-name]");
+      if (stockButton) {
+        openStock(stockButton.dataset.stockName, stockButton.dataset.stockCode || "");
+        return;
+      }
+
       const themeButton = event.target.closest("[data-theme]");
       if (themeButton?.dataset.theme) {
         openTheme(themeButton.dataset.theme);
@@ -940,6 +1141,10 @@
       }
       if (close?.dataset.close === "install") {
         closeInstall();
+        return;
+      }
+      if (close?.dataset.close === "stock") {
+        closeStock();
       }
     });
 
@@ -1002,7 +1207,8 @@
         els.globalSearch.focus();
       }
       if (event.key === "Escape") {
-        if (!els.detailSheet.hidden) closeDetail();
+        if (!els.stockModal.hidden) closeStock();
+        else if (!els.detailSheet.hidden) closeDetail();
         else if (!els.aboutModal.hidden) closeAbout();
         else if (!els.installModal.hidden) closeInstall();
       }
