@@ -79,7 +79,7 @@ for (const width of [320, 360, 390, 430]) {
       return {
         x: Math.round(box.x), y: Math.round(box.y),
         w: Math.round(box.width), h: Math.round(box.height),
-        font: style.fontSize, line: style.lineHeight
+        font: style.fontSize, line: style.lineHeight, position: style.position
       };
     };
     return {
@@ -98,6 +98,18 @@ for (const width of [320, 360, 390, 430]) {
       navButton: rect('.mobile-nav button'),
       bodyFont: getComputedStyle(document.body).fontSize
     };
+  })()`);
+  const topbarAfterScroll = await evaluate(client, `(async () => {
+    scrollTo(0, 500);
+    await new Promise((resolve) => setTimeout(resolve, 60));
+    const box = document.querySelector('.topbar').getBoundingClientRect();
+    const result = {
+      scrollY: Math.round(scrollY),
+      topbarY: Math.round(box.y),
+      bodyTouchAction: getComputedStyle(document.body).touchAction
+    };
+    scrollTo(0, 0);
+    return result;
   })()`);
 
   await evaluate(client, `document.querySelector('.mobile-nav [data-view="library"]').click()`);
@@ -163,7 +175,7 @@ for (const width of [320, 360, 390, 430]) {
     };
   })()`);
   await evaluate(client, `document.querySelector('[data-close="detail"]').click()`);
-  results.push({ width, home, library, mindmapOpen, detail });
+  results.push({ width, home, topbarAfterScroll, library, mindmapOpen, detail });
 }
 
 console.log(JSON.stringify(results, null, 2));
