@@ -442,6 +442,7 @@
       .map((item, index) => ({
         id: item.id,
         name: item.name,
+        short: item.short || item.name,
         count: item.count,
         meta: themes
           .filter((theme) => theme.category === item.id)
@@ -455,9 +456,9 @@
       ? categories.map((item) => ({
         key: `category-${item.id}`,
         kind: "category",
-        attribute: `data-category="${escapeHtml(item.id)}"`,
-        name: item.name,
-        meta: item.meta || "查看题材",
+        attribute: `data-category="${escapeHtml(item.id)}" title="${escapeHtml(item.name)}"`,
+        name: item.short,
+        meta: `${item.count} 个题材`,
         value: item.count,
         valueLabel: "题材",
         accent: accents[item.index % accents.length],
@@ -483,7 +484,7 @@
           ${rootMode ? "" : `<button type="button" data-category="all">全部</button>`}
         </div>
         <div class="mind-trunk" aria-hidden="true"></div>
-        <div class="mind-leaf-list">
+        <div class="mind-leaf-list ${rootMode ? "is-categories" : "is-themes"}">
           ${leaves.map((leaf) => `
             <button class="mind-leaf is-${leaf.kind}" type="button"
               ${leaf.attribute} style="--node-accent:${leaf.accent}">
@@ -511,7 +512,6 @@
           <span class="freshness">${theme.freshness ? formatShortDate(theme.freshness) : "样本"}</span>
         </span>
         <h3>${escapeHtml(theme.name)}</h3>
-        <p>${escapeHtml(theme.summary)}</p>
         <span class="card-tags">
           ${tags.slice(0, 3).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("")}
         </span>
@@ -724,7 +724,7 @@
       <div class="detail-body">
         <section class="detail-section">
           <div class="detail-section-head">
-            <h2>一句话框架</h2>
+            <h2>产业结构</h2>
             <span>产业路径 + 核心验证</span>
           </div>
           <div class="detail-brief">

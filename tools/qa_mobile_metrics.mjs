@@ -140,7 +140,8 @@ for (const width of [320, 360, 390, 430]) {
   await evaluate(client, `document.querySelector('.mind-leaf.is-category').click()`);
   await sleep(100);
   const mindmapOpen = await evaluate(client, `(() => {
-    const leaf = document.querySelector('.mind-leaf.is-theme');
+    const leaves = [...document.querySelectorAll('.mind-leaf.is-theme')];
+    const leaf = leaves.find((item) => item.textContent.includes('半导体')) || leaves[0];
     const box = leaf.getBoundingClientRect();
     const root = document.querySelector('.mind-focus').getBoundingClientRect();
     return {
@@ -152,7 +153,11 @@ for (const width of [320, 360, 390, 430]) {
       overflow: document.documentElement.scrollWidth - innerWidth
     };
   })()`);
-  await evaluate(client, `document.querySelector('.mind-leaf.is-theme').click()`);
+  await evaluate(client, `(() => {
+    const leaves = [...document.querySelectorAll('.mind-leaf.is-theme')];
+    const leaf = leaves.find((item) => item.textContent.includes('半导体')) || leaves[0];
+    leaf.click();
+  })()`);
   await sleep(120);
   const detail = await evaluate(client, `(() => {
     const rect = (selector) => {

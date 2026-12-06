@@ -41,7 +41,7 @@ DIRECTIONS = [
         "id": "ai-optics",
         "name": "AI算力与光互连",
         "short": "AI算力",
-        "themeIds": ["ai-compute", "optical-link", "advanced-pcb", "semiconductor"],
+        "themeIds": ["ai-infra", "compute-service", "optical-link", "advanced-pcb", "semiconductor", "semiconductor-material", "lithography", "memory-advanced-packaging"],
     },
     {
         "id": "robotics",
@@ -71,7 +71,7 @@ DIRECTIONS = [
         "id": "edge-ai",
         "name": "AI端侧与智能终端",
         "short": "AI端侧",
-        "themeIds": ["ai-edge", "optical", "media-ai"],
+        "themeIds": ["ai-edge", "media-ai"],
     },
     {
         "id": "other",
@@ -102,18 +102,33 @@ THEME_TO_DIRECTION = {
 # limit-up reason.
 THEME_CONFIG: list[dict[str, Any]] = [
     {
-        "id": "ai-compute",
-        "name": "AI算力",
+        "id": "ai-infra",
+        "name": "AI算力基建",
         "category": "ai",
-        "aliases": ["算力", "算力租赁", "数据中心", "液冷服务器"],
-        "summary": "围绕训练与推理基础设施扩张，覆盖IDC、服务器、液冷、网络连接和算力运营。题材内部差别很大，需要用合同、上架率、订单和收入兑现区分。",
+        "aliases": ["数据中心", "液冷服务器", "AI服务器", "服务器"],
+        "summary": "偏向算力基础设施硬件，包括AI服务器、交换机、高速连接、液冷、电源和数据中心设备。核心看资本开支、机柜功率、订单交付和客户结构。",
         "chain": [
-            ("上游", "AI芯片", "高速光模块", "服务器电源"),
-            ("中游", "AI服务器", "液冷系统", "IDC与算力租赁"),
-            ("下游", "云厂商", "模型训练", "推理应用"),
+            ("上游", "AI芯片", "服务器电源", "高速连接"),
+            ("中游", "AI服务器", "交换机", "液冷系统"),
+            ("下游", "数据中心", "云厂商", "智算中心"),
         ],
-        "watch": ["云厂商资本开支", "算力合同和上架率", "高端芯片供给"],
-        "tags": ["AI基建", "产业趋势"],
+        "watch": ["云厂商资本开支", "服务器与液冷订单", "机柜功率和交付"],
+        "tags": ["AI基建", "硬件"],
+        "featured": True,
+    },
+    {
+        "id": "compute-service",
+        "name": "算力租赁与运营",
+        "category": "ai",
+        "aliases": ["算力", "算力租赁"],
+        "summary": "偏向算力本身和运营服务，包括算力租赁、算力合同、云服务和智算平台。核心看签约金额、上架率、利用率、回款和实际收入兑现。",
+        "chain": [
+            ("上游", "GPU与服务器", "IDC机房", "电力网络"),
+            ("中游", "算力租赁", "云服务", "智算平台"),
+            ("下游", "模型公司", "行业客户", "推理应用"),
+        ],
+        "watch": ["算力合同金额", "上架率与利用率", "回款和收入确认"],
+        "tags": ["算力运营", "服务"],
         "featured": True,
     },
     {
@@ -164,7 +179,7 @@ THEME_CONFIG: list[dict[str, Any]] = [
         "id": "semiconductor",
         "name": "半导体设备与芯片",
         "category": "chip",
-        "aliases": ["半导体", "元器件"],
+        "aliases": ["半导体", "元器件", "半导体设备", "晶圆制造", "芯片设计"],
         "summary": "覆盖晶圆制造、设备、零部件和芯片设计。信息密度高，但“沾边”公司多，优先核对收入占比、客户验证和订单周期。",
         "chain": [
             ("上游", "硅片", "设备零部件", "电子特气"),
@@ -193,7 +208,7 @@ THEME_CONFIG: list[dict[str, Any]] = [
         "id": "lithography",
         "name": "光刻机与光学元件",
         "category": "chip",
-        "aliases": ["光学光电"],
+        "aliases": ["光刻机"],
         "summary": "光刻设备国产化涉及光源、镜头、精密运动、真空和光学元件。事件常由中标、验证或项目进展触发，需核对主体与上市公司关系。",
         "chain": [
             ("上游", "光学材料", "精密运动", "真空部件"),
@@ -393,24 +408,10 @@ THEME_CONFIG: list[dict[str, Any]] = [
         "featured": True,
     },
     {
-        "id": "optical",
-        "name": "光学与消费电子",
-        "category": "consumer",
-        "aliases": ["光学光电", "消费电子"],
-        "summary": "手机、汽车和AI硬件的摄像头、镜头和精密光学需求。关注客户新品周期、规格升级和出货结构。",
-        "chain": [
-            ("上游", "光学镜片", "传感器", "结构件"),
-            ("中游", "镜头模组", "摄像头", "整机组装"),
-            ("下游", "手机", "汽车", "AI眼镜"),
-        ],
-        "watch": ["客户新品", "单机价值", "产能利用率"],
-        "tags": ["消费电子", "AI硬件"],
-    },
-    {
         "id": "ai-edge",
         "name": "AI端侧与智能终端",
         "category": "ai",
-        "aliases": ["消费电子"],
+        "aliases": ["消费电子", "光学光电"],
         "summary": "AI手机、AI眼镜和新型智能终端带动主控SoC、蓝牙/WiFi、存储电源、光学显示、声学结构件与Agent应用更新。核心变量是新品周期、规格升级和单机价值。",
         "chain": [
             ("上游", "主控SoC", "蓝牙/WiFi", "存储与电源管理"),
@@ -555,7 +556,7 @@ EVENTS = [
         "date": "2026-12-02",
         "title": "昇腾950出海引爆算力链！18家A股谁真接单，谁只是蹭热点？",
         "author": "傅员外",
-        "themes": ["ai-compute"],
+        "themes": ["ai-infra"],
         "url": "https://www.jiuyangongshe.com/a/3yaqq9wfl43",
         "summary": "公开页围绕昇腾算力链和订单真实性展开，标题本身就是“区分真接单与蹭热点”的提醒。",
         "stocks": ["拓维信息"],

@@ -28,16 +28,17 @@
         {
           "name": "交换与连接",
           "segments": [
-            {"name": "交换机整机", "themeIds": ["ai-compute"], "stocks": ["紫光股份", "锐捷网络", "烽火通信"]},
+            {"name": "交换机整机", "themeIds": ["ai-infra"], "stocks": ["紫光股份", "锐捷网络", "烽火通信"]},
             {"name": "交换芯片与PHY", "themeIds": ["semiconductor"], "stocks": ["盛科通信", "裕太微"]},
-            {"name": "高速铜连接与连接器", "themeIds": ["ai-compute"], "stocks": ["沃尔核材", "意华股份", "鼎通科技", "立讯精密"]}
+            {"name": "光交换与OCS", "themeIds": ["optical-link"], "stocks": ["光迅科技", "华工科技", "紫光股份", "锐捷网络"]},
+            {"name": "高速铜连接与连接器", "themeIds": ["ai-infra"], "stocks": ["沃尔核材", "意华股份", "鼎通科技", "立讯精密"]}
           ]
         },
         {
           "name": "液冷与电源",
           "segments": [
-            {"name": "冷板与浸没式", "themeIds": ["ai-compute"], "stocks": ["英维克", "申菱环境", "高澜股份", "同飞股份"]},
-            {"name": "电源与备电", "themeIds": ["ai-compute"], "stocks": ["麦格米特", "欧陆通", "中恒电气", "科华数据"]}
+            {"name": "冷板与浸没式", "themeIds": ["ai-infra"], "stocks": ["英维克", "申菱环境", "高澜股份", "同飞股份"]},
+            {"name": "电源与备电", "themeIds": ["ai-infra"], "stocks": ["麦格米特", "欧陆通", "中恒电气", "科华数据"]}
           ]
         },
         {
@@ -46,6 +47,51 @@
             {"name": "高速多层板", "themeIds": ["advanced-pcb"], "stocks": ["沪电股份", "胜宏科技", "深南电路", "生益电子"]},
             {"name": "覆铜板与树脂", "themeIds": ["advanced-pcb"], "stocks": ["生益科技", "华正新材", "南亚新材", "东材科技"]},
             {"name": "电子布与铜箔", "themeIds": ["advanced-pcb"], "stocks": ["宏和科技", "中材科技", "诺德股份", "嘉元科技"]}
+          ]
+        },
+        {
+          "name": "AI服务器与整机",
+          "segments": [
+            {"name": "AI服务器整机", "themeIds": ["ai-infra"], "stocks": ["浪潮信息", "中科曙光", "工业富联", "紫光股份", "神州数码", "烽火通信", "拓维信息", "四川长虹"]},
+            {"name": "服务器电源与备电", "themeIds": ["ai-infra"], "stocks": ["麦格米特", "欧陆通", "中恒电气", "科华数据"]}
+          ]
+        },
+        {
+          "name": "IDC与数据中心",
+          "segments": [
+            {"name": "第三方IDC与机柜", "themeIds": ["ai-infra"], "stocks": ["润泽科技", "光环新网", "奥飞数据", "数据港", "城地香江"]},
+            {"name": "数据中心温控与配电", "themeIds": ["ai-infra"], "stocks": ["英维克", "申菱环境", "科华数据"]}
+          ]
+        },
+        {
+          "name": "算力租赁与云服务",
+          "segments": [
+            {"name": "算力租赁与智算平台", "themeIds": ["compute-service"], "stocks": ["鸿博股份", "首都在线", "并行科技", "优刻得", "青云科技", "中贝通信", "云赛智联"]},
+            {"name": "国产算力生态与运营", "themeIds": ["compute-service"], "stocks": ["拓维信息", "海光信息", "中科曙光", "神州数码", "软通动力", "四川长虹", "常山北明"]}
+          ]
+        },
+        {
+          "name": "半导体设备与芯片",
+          "segments": [
+            {"name": "晶圆制造", "themeIds": ["semiconductor"], "stocks": ["中芯国际", "华虹公司", "晶合集成", "芯联集成"]},
+            {"name": "刻蚀与薄膜设备", "themeIds": ["semiconductor"], "stocks": ["北方华创", "中微公司", "拓荆科技"]},
+            {"name": "涂胶显影与清洗", "themeIds": ["semiconductor"], "stocks": ["芯源微", "盛美上海", "至纯科技"]},
+            {"name": "量检测与测试设备", "themeIds": ["semiconductor"], "stocks": ["华海清科", "中科飞测", "精测电子", "长川科技"]},
+            {"name": "硅片与关键材料", "themeIds": ["semiconductor", "semiconductor-material"], "stocks": ["沪硅产业", "立昂微", "神工股份", "安集科技", "江丰电子", "南大光电", "彤程新材", "雅克科技", "鼎龙股份"]},
+            {"name": "电子特气", "themeIds": ["semiconductor", "semiconductor-material"], "stocks": ["华特气体", "金宏气体"]},
+            {"name": "光刻与光学元件", "themeIds": ["semiconductor", "lithography"], "stocks": ["茂莱光学", "波长光电", "福光股份", "蓝英装备", "高华科技", "炬光科技"]},
+            {"name": "封装与测试", "themeIds": ["semiconductor"], "stocks": ["长电科技", "通富微电", "华天科技", "甬矽电子", "晶方科技"]},
+            {"name": "算力与处理器芯片", "themeIds": ["semiconductor"], "stocks": ["海光信息", "寒武纪", "龙芯中科", "景嘉微"]},
+            {"name": "存储与MCU", "themeIds": ["semiconductor"], "stocks": ["兆易创新", "北京君正", "东芯股份", "普冉股份"]},
+            {"name": "模拟与功率芯片", "themeIds": ["semiconductor"], "stocks": ["圣邦股份", "韦尔股份", "纳芯微", "士兰微", "斯达半导", "新洁能"]},
+            {"name": "安全与特种芯片", "themeIds": ["semiconductor"], "stocks": ["紫光国微", "复旦微电", "振华科技", "国科微"]}
+          ]
+        },
+        {
+          "name": "存储与先进封装",
+          "segments": [
+            {"name": "HBM与存储芯片", "themeIds": ["memory-advanced-packaging"], "stocks": ["兆易创新", "北京君正", "澜起科技", "江波龙", "佰维存储"]},
+            {"name": "先进封装与测试", "themeIds": ["memory-advanced-packaging"], "stocks": ["长电科技", "通富微电", "华天科技", "甬矽电子", "深科技"]}
           ]
         }
       ]
@@ -59,6 +105,13 @@
           "segments": [
             {"name": "稀土永磁", "themeIds": ["robotics"], "stocks": ["金力永磁", "正海磁材", "宁波韵升"]},
             {"name": "轴承与交叉滚子", "themeIds": ["robotics"], "stocks": ["五洲新春", "长盛轴承", "力星股份"]}
+          ]
+        },
+        {
+          "name": "轻量化与热管理",
+          "segments": [
+            {"name": "PEEK与轻量化材料", "themeIds": ["robotics"], "stocks": ["中研股份", "新瀚新材", "沃特股份"]},
+            {"name": "机器人热管理", "themeIds": ["robotics"], "stocks": ["飞荣达", "三花智控", "银轮股份"]}
           ]
         },
         {
@@ -81,6 +134,13 @@
           "segments": [
             {"name": "六维力与力矩传感", "themeIds": ["robotics"], "stocks": ["柯力传感", "东华测试", "汉威科技"]},
             {"name": "视觉与3D感知", "themeIds": ["robotics"], "stocks": ["奥比中光", "凌云光", "天准科技"]}
+          ]
+        },
+        {
+          "name": "运动控制与芯片",
+          "segments": [
+            {"name": "控制器与运动控制", "themeIds": ["robotics"], "stocks": ["汇川技术", "雷赛智能", "固高科技", "埃斯顿"]},
+            {"name": "机器人主控芯片", "themeIds": ["robotics"], "stocks": ["瑞芯微", "全志科技", "晶晨股份"]}
           ]
         },
         {
@@ -120,6 +180,13 @@
             {"name": "终端与天线", "themeIds": ["commercial-space"], "stocks": ["海格通信", "华力创通", "盛路通信", "信维通信"]},
             {"name": "核心网与运营", "themeIds": ["commercial-space"], "stocks": ["震有科技", "信科移动", "中国卫通"]}
           ]
+        },
+        {
+          "name": "遥感与卫星应用",
+          "segments": [
+            {"name": "遥感与空间数据", "themeIds": ["commercial-space"], "stocks": ["中科星图", "航天宏图", "超图软件", "四维图新"]},
+            {"name": "卫星通信终端", "themeIds": ["commercial-space"], "stocks": ["海格通信", "华力创通", "信维通信"]}
+          ]
         }
       ]
     },
@@ -139,6 +206,13 @@
           "segments": [
             {"name": "特种不锈钢与钨铜", "themeIds": ["fusion"], "stocks": ["久立特材", "抚顺特钢", "安泰科技", "厦门钨业"]},
             {"name": "真空获得与密封", "themeIds": ["fusion"], "stocks": ["国光电气", "正帆科技", "汉钟精机"]}
+          ]
+        },
+        {
+          "name": "低温与偏滤器",
+          "segments": [
+            {"name": "低温制冷与气体系统", "themeIds": ["fusion"], "stocks": ["中泰股份", "雪人股份", "富瑞特装"]},
+            {"name": "偏滤器与特种焊接", "themeIds": ["fusion"], "stocks": ["安泰科技", "厦门钨业", "大族激光", "联赢激光"]}
           ]
         },
         {
@@ -187,7 +261,10 @@
         {
           "name": "系统与储能",
           "segments": [
-            {"name": "储能集成", "themeIds": ["renewables"], "stocks": ["阳光电源", "科华数据", "上能电气"]}
+            {"name": "储能集成与PCS", "themeIds": ["renewables"], "stocks": ["阳光电源", "科华数据", "上能电气", "盛弘股份", "南都电源"]},
+            {"name": "BMS与PACK", "themeIds": ["solid-state-battery"], "stocks": ["均胜电子", "德赛电池", "欣旺达", "亿纬锂能"]},
+            {"name": "热管理与消防", "themeIds": ["renewables"], "stocks": ["英维克", "申菱环境", "青鸟消防"]},
+            {"name": "电池安全检测", "themeIds": ["solid-state-battery"], "stocks": ["星云股份", "杭可科技"]}
           ]
         }
       ]
@@ -205,6 +282,13 @@
           ]
         },
         {
+          "name": "传感与触控芯片",
+          "segments": [
+            {"name": "CIS与图像传感", "themeIds": ["ai-edge"], "stocks": ["韦尔股份", "格科微", "思特威"]},
+            {"name": "触控与指纹识别", "themeIds": ["ai-edge"], "stocks": ["汇顶科技", "兆易创新"]}
+          ]
+        },
+        {
           "name": "光学与显示",
           "segments": [
             {"name": "镜片与光波导", "themeIds": ["ai-edge"], "stocks": ["水晶光电", "蓝特光学", "歌尔股份", "联创电子"]},
@@ -219,9 +303,17 @@
           ]
         },
         {
+          "name": "电池、散热与渠道",
+          "segments": [
+            {"name": "终端电池与散热", "themeIds": ["ai-edge"], "stocks": ["德赛电池", "欣旺达", "飞荣达"]},
+            {"name": "AI眼镜品牌与渠道", "themeIds": ["ai-edge"], "stocks": ["博士眼镜", "明月镜片"]}
+          ]
+        },
+        {
           "name": "应用与生态",
           "segments": [
-            {"name": "办公与生产力Agent", "themeIds": ["ai-edge", "media-ai"], "stocks": ["金山办公", "科大讯飞", "万兴科技", "彩讯股份"]},
+            {"name": "办公与生产力Agent", "themeIds": ["media-ai"], "stocks": ["金山办公", "科大讯飞", "万兴科技", "彩讯股份", "汉得信息", "致远互联", "用友网络", "泛微网络"]},
+            {"name": "AI视频与内容", "themeIds": ["media-ai"], "stocks": ["万兴科技", "昆仑万维", "中文在线", "当虹科技"]},
             {"name": "端侧视觉与交互", "themeIds": ["ai-edge"], "stocks": ["虹软科技", "当虹科技", "格灵深瞳"]}
           ]
         }
