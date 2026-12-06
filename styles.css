@@ -878,6 +878,140 @@ svg {
   margin-top: 38px;
 }
 
+.radar-board {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.radar-panel {
+  min-width: 0;
+  padding: 12px 13px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.radar-panel > header {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--line);
+}
+
+.radar-panel > header strong {
+  flex: 1;
+  color: var(--ink);
+  font-size: 12px;
+}
+
+.radar-panel > header small {
+  color: var(--faint);
+  font-size: 8px;
+}
+
+.radar-panel-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.radar-panel-dot.mystic {
+  background: var(--gold);
+  box-shadow: 0 0 0 4px var(--gold-soft);
+}
+
+.radar-list {
+  display: grid;
+}
+
+.radar-item {
+  min-width: 0;
+  padding: 10px 0;
+  border-bottom: 1px dotted var(--line);
+}
+
+.radar-item:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.radar-item > header {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.radar-item > header strong {
+  overflow: hidden;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.radar-item > header span {
+  flex: 0 0 auto;
+  padding: 1px 6px;
+  color: var(--accent);
+  border-radius: 99px;
+  background: var(--accent-soft);
+  font-size: 8px;
+}
+
+.radar-panel.mystic .radar-item > header span {
+  color: var(--gold);
+  background: var(--gold-soft);
+}
+
+.radar-item > p {
+  margin: 4px 0 6px;
+  color: var(--muted);
+  font-size: 8.5px;
+}
+
+.radar-stocks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.radar-stocks span {
+  padding: 2px 6px;
+  color: var(--ink-soft);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--surface-soft);
+  font-size: 8.5px;
+}
+
+.radar-stocks.muted {
+  color: var(--faint);
+  font-size: 8.5px;
+}
+
+.radar-item footer {
+  margin-top: 6px;
+  overflow: hidden;
+  color: var(--faint);
+  font-size: 8px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.radar-empty {
+  padding: 16px 4px 7px;
+  color: var(--faint);
+  font-size: 9px;
+  text-align: center;
+}
+
 .section-head {
   display: flex;
   gap: 18px;
@@ -4557,6 +4691,51 @@ svg {
   .home-section,
   .chain-section {
     margin-top: 32px;
+  }
+
+  .radar-board {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .radar-panel {
+    padding: 11px 12px;
+  }
+
+  .radar-panel > header strong {
+    font-size: 13px;
+  }
+
+  .radar-panel > header small {
+    font-size: 9px;
+  }
+
+  .radar-item {
+    padding: 9px 0;
+  }
+
+  .radar-item > header strong {
+    font-size: 13px;
+  }
+
+  .radar-item > header span,
+  .radar-item > p,
+  .radar-stocks span,
+  .radar-stocks.muted {
+    font-size: 10px;
+  }
+
+  .radar-stocks span {
+    min-height: 25px;
+    padding: 3px 7px;
+  }
+
+  .radar-item footer {
+    font-size: 9px;
+  }
+
+  .radar-empty {
+    font-size: 10.5px;
   }
 
   .section-head {

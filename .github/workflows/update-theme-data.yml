@@ -61,19 +61,21 @@ jobs:
           )
           PY
 
+      - name: Build emerging theme radar
+        run: python3 tools/build_radar.py
+
       - name: Commit refreshed data
         id: commit
-        if: steps.refresh.outputs.changed == 'true'
         shell: bash
         run: |
-          if git diff --quiet -- source_data data/themes.json sw.js; then
+          if git diff --quiet -- source_data data/themes.json data/radar.json sw.js; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "qianlu-theme-bot"
           git config user.email "qianlu-theme-bot@users.noreply.github.com"
-          git add source_data data/themes.json sw.js
-          git commit -m "chore: refresh theme market data"
+          git add source_data data/themes.json data/radar.json sw.js
+          git commit -m "chore: refresh theme radar data"
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
 

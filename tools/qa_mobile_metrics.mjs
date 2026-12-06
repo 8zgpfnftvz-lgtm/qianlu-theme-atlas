@@ -94,6 +94,8 @@ for (const width of [320, 360, 390, 430]) {
       signalCard: rect('.signal-card'),
       pulseRow: rect('.pulse-row'),
       categoryTile: rect('.category-tile'),
+      newThemeCards: document.querySelectorAll('#newThemeRadar .radar-item').length,
+      mysticCards: document.querySelectorAll('#mysticRadar .radar-item').length,
       mobileNav: rect('.mobile-nav'),
       navButton: rect('.mobile-nav button'),
       bodyFont: getComputedStyle(document.body).fontSize

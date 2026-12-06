@@ -1,5 +1,5 @@
 /* 潜庐题材库 · offline shell */
-const CACHE_VERSION = "qianlu-theme-merged-v20261206-13";
+const CACHE_VERSION = "qianlu-theme-radar-v20261206-14";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -7,6 +7,7 @@ const APP_SHELL = [
   "./app.js",
   "./manifest.webmanifest",
   "./data/themes.json",
+  "./data/radar.json",
   "./icon-32.png",
   "./icon-180.png",
   "./icon-192.png",

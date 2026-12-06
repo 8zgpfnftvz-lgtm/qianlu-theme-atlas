@@ -2,6 +2,7 @@
   "use strict";
 
   const DATA_URL = "data/themes.json";
+  const RADAR_URL = "data/radar.json";
   const BOOKMARK_KEY = "qianlu-theme-bookmarks-v1";
   const VALID_VIEWS = new Set(["home", "library", "events", "bookmarks"]);
   const VIEW_TITLES = {
@@ -13,6 +14,7 @@
 
   const state = {
     data: null,
+    radar: null,
     view: "library",
     category: "all",
     query: "",
@@ -44,6 +46,10 @@
       "heroSummary",
       "heroTags",
       "homeStats",
+      "radarMeta",
+      "newThemeCount",
+      "newThemeRadar",
+      "mysticRadar",
       "freshSignals",
       "pulseList",
       "categoryMosaic",
@@ -262,6 +268,8 @@
       </div>
     `).join("");
 
+    renderRadar();
+
     els.freshSignals.innerHTML = events.slice(0, 6).map((event) => {
       const theme = themeById(event.themes[0]);
       return `
@@ -321,6 +329,49 @@
         </button>
       `;
     }).join("");
+  }
+
+  function renderRadar() {
+    if (!els.newThemeRadar || !els.mysticRadar) return;
+    const radar = state.radar || {
+      meta: {},
+      newThemes: [],
+      mysticThemes: [],
+    };
+    const newThemes = radar.newThemes || [];
+    const mysticThemes = radar.mysticThemes || [];
+    els.newThemeCount.textContent = String(newThemes.length);
+    els.radarMeta.textContent = radar.meta?.marketDate
+      ? `市场 ${formatShortDate(radar.meta.marketDate)} · 新题材 ${newThemes.length} · 玄学 ${mysticThemes.length}`
+      : "暂无扫描结果";
+    els.newThemeRadar.innerHTML = radarItemsTemplate(newThemes, "暂无新题材候选");
+    els.mysticRadar.innerHTML = radarItemsTemplate(mysticThemes, "暂无玄学映射信号");
+  }
+
+  function radarItemsTemplate(items, emptyText) {
+    if (!items.length) {
+      return `<div class="radar-empty">${escapeHtml(emptyText)}</div>`;
+    }
+    return items.map((item) => `
+      <article class="radar-item">
+        <header>
+          <strong>${escapeHtml(item.term)}</strong>
+          <span>${escapeHtml(item.state)}</span>
+        </header>
+        <p>
+          ${item.stockCount} 只样本
+          ${item.articleCount ? ` · ${item.articleCount} 条相关标题` : ""}
+        </p>
+        ${item.stocks?.length ? `
+          <div class="radar-stocks">
+            ${item.stocks.slice(0, 8).map((name) => `<span>${escapeHtml(name)}</span>`).join("")}
+          </div>
+        ` : '<div class="radar-stocks muted">标的待归类</div>'}
+        ${item.sourceTitles?.length
+          ? `<footer>${escapeHtml(item.sourceTitles[0])}</footer>`
+          : ""}
+      </article>
+    `).join("");
   }
 
   function renderLibrarySearch() {
@@ -1003,9 +1054,15 @@
     els.installBtn.hidden = isStandalone();
 
     try {
-      const response = await fetch(DATA_URL);
+      const [response, radarResponse] = await Promise.all([
+        fetch(DATA_URL),
+        fetch(RADAR_URL).catch(() => null),
+      ]);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       state.data = await response.json();
+      state.radar = radarResponse?.ok
+        ? await radarResponse.json()
+        : { meta: {}, newThemes: [], mysticThemes: [] };
       renderAbout();
       render();
       handleHash();
