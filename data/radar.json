@@ -1,35 +1,91 @@
 {
   "meta": {
-    "generatedAt": "2026-12-06T14:37:11+08:00",
-    "marketDate": "2026-12-04",
+    "generatedAt": "2026-12-08T06:06:36+08:00",
+    "marketDate": "2026-12-07",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
     "sourceWarning": ""
   },
   "newThemes": [
     {
-      "term": "量子科技",
-      "stockCount": 4,
-      "articleCount": 1,
-      "stocks": [
-        "华立股份",
-        "浙江东方",
-        "长虹美菱",
-        "信雅达"
-      ],
-      "confidence": 68,
-      "state": "共识增强",
-      "sourceTitles": [
-        "量子科技刷屏：A 股量子概念股全景梳理与投资逻辑"
-      ]
-    },
-    {
-      "term": "华为概念",
+      "term": "建材",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "捷荣技术",
-        "四川长虹"
+        "三棵树",
+        "北新建材"
+      ],
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
+    },
+    {
+      "term": "滚珠丝杠",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "新疆火炬",
+        "新坐标"
+      ],
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
+    },
+    {
+      "term": "烟草制品",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "恒丰纸业",
+        "民丰特纸"
+      ],
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
+    },
+    {
+      "term": "美容护理",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "丸美生物",
+        "若羽臣"
+      ],
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
+    },
+    {
+      "term": "零售",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "中央商场",
+        "家家悦"
+      ],
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
+    },
+    {
+      "term": "食品饮料",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "西安饮食",
+        "巴比食品"
+      ],
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
+    },
+    {
+      "term": "黄酒",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "会稽山",
+        "古越龙山"
       ],
       "confidence": 34,
       "state": "新线索",
@@ -40,25 +96,25 @@
     {
       "term": "华字辈",
       "stockCount": 10,
-      "articleCount": 3,
+      "articleCount": 4,
       "stocks": [
-        "华立股份",
-        "长华集团",
+        "深圳华强",
+        "华翔股份",
+        "华宝股份",
         "华胜天成",
         "华孚时尚",
-        "华升股份",
-        "高华科技",
-        "新华传媒",
-        "华映科技",
-        "1 华胜天成",
-        "7 北方华创"
+        "华立股份",
+        "华发股份",
+        "3 华胜天成",
+        "5 华映科技",
+        "9 华立股份"
       ],
       "confidence": 72,
       "state": "情绪映射",
       "sourceTitles": [
-        "万华化学深度系列报告二：底部乙烷原料改造，世界级石化平台全面崛起",
-        "高华科技 参股公司近期中标上海光机所 光刻机",
-        "特斯拉FSD入华只是前菜，L3落地才是主菜——藏在底盘里的千亿机会‌。"
+        "震安科技：深圳东创为华为液冷​​第一大供应商​​",
+        "中国长城：华为算力链的“整机身份”，和一张靠信创内循环撑着的表",
+        "一文读懂华为昇腾销售代理体系"
       ]
     }
   ]
