@@ -1,19 +1,102 @@
 {
   "meta": {
-    "generatedAt": "2026-12-08T07:00:20+08:00",
-    "marketDate": "2026-12-07",
+    "generatedAt": "2026-12-09T04:49:39+08:00",
+    "marketDate": "2026-12-08",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
     "sourceWarning": ""
   },
   "newThemes": [
     {
-      "term": "建材",
+      "term": "华为概念",
+      "stockCount": 6,
+      "articleCount": 0,
+      "stocks": [
+        "二六三",
+        "泰嘉股份",
+        "银宝山新",
+        "意华股份",
+        "江淮汽车",
+        "梦网科技"
+      ],
+      "confidence": 86,
+      "state": "共识增强",
+      "sourceTitles": []
+    },
+    {
+      "term": "房地产",
+      "stockCount": 4,
+      "articleCount": 0,
+      "stocks": [
+        "荣丰控股",
+        "黑牡丹",
+        "光明地产",
+        "合肥城建"
+      ],
+      "confidence": 60,
+      "state": "共识增强",
+      "sourceTitles": []
+    },
+    {
+      "term": "水产品",
+      "stockCount": 4,
+      "articleCount": 0,
+      "stocks": [
+        "东方海洋",
+        "好当家",
+        "獐子岛",
+        "百洋股份"
+      ],
+      "confidence": 60,
+      "state": "共识增强",
+      "sourceTitles": []
+    },
+    {
+      "term": "汽车芯片",
+      "stockCount": 4,
+      "articleCount": 0,
+      "stocks": [
+        "博通集成",
+        "瑞芯微",
+        "士兰微",
+        "华微电子"
+      ],
+      "confidence": 60,
+      "state": "共识增强",
+      "sourceTitles": []
+    },
+    {
+      "term": "黄金",
+      "stockCount": 3,
+      "articleCount": 0,
+      "stocks": [
+        "深中华A",
+        "四川黄金",
+        "招金黄金"
+      ],
+      "confidence": 47,
+      "state": "正在形成",
+      "sourceTitles": []
+    },
+    {
+      "term": "华为昇腾",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "三棵树",
-        "北新建材"
+        "川润股份",
+        "鸿合科技"
+      ],
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
+    },
+    {
+      "term": "大飞机",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "航发科技",
+        "博云新材"
       ],
       "confidence": 34,
       "state": "新线索",
@@ -24,68 +107,8 @@
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "新疆火炬",
-        "新坐标"
-      ],
-      "confidence": 34,
-      "state": "新线索",
-      "sourceTitles": []
-    },
-    {
-      "term": "烟草制品",
-      "stockCount": 2,
-      "articleCount": 0,
-      "stocks": [
-        "恒丰纸业",
-        "民丰特纸"
-      ],
-      "confidence": 34,
-      "state": "新线索",
-      "sourceTitles": []
-    },
-    {
-      "term": "美容护理",
-      "stockCount": 2,
-      "articleCount": 0,
-      "stocks": [
-        "丸美生物",
-        "若羽臣"
-      ],
-      "confidence": 34,
-      "state": "新线索",
-      "sourceTitles": []
-    },
-    {
-      "term": "零售",
-      "stockCount": 2,
-      "articleCount": 0,
-      "stocks": [
-        "中央商场",
-        "家家悦"
-      ],
-      "confidence": 34,
-      "state": "新线索",
-      "sourceTitles": []
-    },
-    {
-      "term": "食品饮料",
-      "stockCount": 2,
-      "articleCount": 0,
-      "stocks": [
-        "西安饮食",
-        "巴比食品"
-      ],
-      "confidence": 34,
-      "state": "新线索",
-      "sourceTitles": []
-    },
-    {
-      "term": "黄酒",
-      "stockCount": 2,
-      "articleCount": 0,
-      "stocks": [
-        "会稽山",
-        "古越龙山"
+        "北特科技",
+        "粤宏远Ａ"
       ],
       "confidence": 34,
       "state": "新线索",
@@ -95,25 +118,55 @@
   "mysticThemes": [
     {
       "term": "华字辈",
-      "stockCount": 9,
-      "articleCount": 4,
+      "stockCount": 8,
+      "articleCount": 2,
       "stocks": [
-        "深圳华强",
-        "华翔股份",
-        "华宝股份",
-        "华孚时尚",
+        "意华股份",
+        "深中华A",
+        "华微电子",
         "华胜天成",
-        "华立股份",
-        "华发股份",
-        "2 东华软件",
-        "7 华胜天成"
+        "华辰装备",
+        "华勤技术",
+        "东华软件",
+        "4 华胜天成"
       ],
       "confidence": 72,
       "state": "情绪映射",
       "sourceTitles": [
-        "中国长城：华为算力链的“整机身份”，和一张靠信创内循环撑着的表",
-        "震安科技：深圳东创为华为液冷​​第一大供应商​​",
-        "转型的华孚时尚潜在估值"
+        "华为链：国产当自强，博弈背景下重视全栈自主可控华为链",
+        "12.8个股信息差（坚定华为）"
+      ]
+    },
+    {
+      "term": "龙字辈",
+      "stockCount": 6,
+      "articleCount": 1,
+      "stocks": [
+        "圣龙股份",
+        "龙溪股份",
+        "卧龙新能",
+        "安培龙",
+        "江波龙",
+        "龙迅股份"
+      ],
+      "confidence": 72,
+      "state": "情绪映射",
+      "sourceTitles": [
+        "公司调研｜光洋股份：T链轴承龙一，从核心零部件到整机制造"
+      ]
+    },
+    {
+      "term": "南字辈",
+      "stockCount": 2,
+      "articleCount": 1,
+      "stocks": [
+        "南宁百货",
+        "深南电路"
+      ],
+      "confidence": 42,
+      "state": "情绪映射",
+      "sourceTitles": [
+        "【官方合集】公社招聘new、文章排序、清朗行动、工分指南、站规、活动等"
       ]
     }
   ]
