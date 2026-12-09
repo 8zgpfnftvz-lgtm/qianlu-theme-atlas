@@ -1,114 +1,52 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T05:27:02+08:00",
-    "marketDate": "2026-12-08",
+    "generatedAt": "2026-12-10T07:41:45+08:00",
+    "marketDate": "2026-12-09",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
     "sourceWarning": ""
   },
   "newThemes": [
     {
-      "term": "华为概念",
-      "stockCount": 6,
-      "articleCount": 0,
+      "term": "量子科技",
+      "stockCount": 8,
+      "articleCount": 1,
       "stocks": [
-        "二六三",
-        "泰嘉股份",
-        "银宝山新",
-        "意华股份",
-        "江淮汽车",
-        "梦网科技"
+        "大唐电信",
+        "星光股份",
+        "神州信息",
+        "大豪科技",
+        "东信和平",
+        "吉大正元",
+        "浙江东方",
+        "设计总院"
       ],
-      "confidence": 86,
+      "confidence": 88,
       "state": "共识增强",
-      "sourceTitles": []
+      "sourceTitles": [
+        "量子科技不再只讲故事：纠错破局、计算通信双提速，谁先兑现？"
+      ]
     },
     {
-      "term": "房地产",
-      "stockCount": 4,
-      "articleCount": 0,
-      "stocks": [
-        "荣丰控股",
-        "黑牡丹",
-        "光明地产",
-        "合肥城建"
-      ],
-      "confidence": 60,
-      "state": "共识增强",
-      "sourceTitles": []
-    },
-    {
-      "term": "水产品",
-      "stockCount": 4,
-      "articleCount": 0,
-      "stocks": [
-        "东方海洋",
-        "好当家",
-        "獐子岛",
-        "百洋股份"
-      ],
-      "confidence": 60,
-      "state": "共识增强",
-      "sourceTitles": []
-    },
-    {
-      "term": "汽车芯片",
-      "stockCount": 4,
-      "articleCount": 0,
-      "stocks": [
-        "博通集成",
-        "瑞芯微",
-        "士兰微",
-        "华微电子"
-      ],
-      "confidence": 60,
-      "state": "共识增强",
-      "sourceTitles": []
-    },
-    {
-      "term": "黄金",
+      "term": "海峡两岸",
       "stockCount": 3,
       "articleCount": 0,
       "stocks": [
-        "深中华A",
-        "四川黄金",
-        "招金黄金"
+        "平潭发展",
+        "厦门港务",
+        "合富中国"
       ],
       "confidence": 47,
       "state": "正在形成",
       "sourceTitles": []
     },
     {
-      "term": "华为昇腾",
+      "term": "旅游",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "川润股份",
-        "鸿合科技"
-      ],
-      "confidence": 34,
-      "state": "新线索",
-      "sourceTitles": []
-    },
-    {
-      "term": "大飞机",
-      "stockCount": 2,
-      "articleCount": 0,
-      "stocks": [
-        "航发科技",
-        "博云新材"
-      ],
-      "confidence": 34,
-      "state": "新线索",
-      "sourceTitles": []
-    },
-    {
-      "term": "滚珠丝杠",
-      "stockCount": 2,
-      "articleCount": 0,
-      "stocks": [
-        "北特科技",
-        "粤宏远Ａ"
+        "峨眉山Ａ",
+        "西藏旅游"
       ],
       "confidence": 34,
       "state": "新线索",
@@ -117,56 +55,19 @@
   ],
   "mysticThemes": [
     {
-      "term": "华字辈",
-      "stockCount": 8,
+      "term": "北字辈",
+      "stockCount": 3,
       "articleCount": 2,
       "stocks": [
-        "意华股份",
-        "深中华A",
-        "华微电子",
-        "华胜天成",
-        "华辰装备",
-        "华勤技术",
-        "东华软件",
-        "4 华胜天成"
+        "北特科技",
+        "常山北明",
+        "3 常山北明"
       ],
-      "confidence": 72,
+      "confidence": 63,
       "state": "情绪映射",
       "sourceTitles": [
-        "12.8个股信息差（坚定华为）",
-        "华为链：国产当自强，博弈背景下重视全栈自主可控华为链"
-      ]
-    },
-    {
-      "term": "龙字辈",
-      "stockCount": 6,
-      "articleCount": 1,
-      "stocks": [
-        "圣龙股份",
-        "龙溪股份",
-        "卧龙新能",
-        "安培龙",
-        "江波龙",
-        "龙迅股份"
-      ],
-      "confidence": 72,
-      "state": "情绪映射",
-      "sourceTitles": [
-        "公司调研｜光洋股份：T链轴承龙一，从核心零部件到整机制造"
-      ]
-    },
-    {
-      "term": "南字辈",
-      "stockCount": 2,
-      "articleCount": 1,
-      "stocks": [
-        "南宁百货",
-        "深南电路"
-      ],
-      "confidence": 42,
-      "state": "情绪映射",
-      "sourceTitles": [
-        "【官方合集】公社招聘new、文章排序、清朗行动、工分指南、站规、活动等"
+        "科源制药：北京航脑科技亮相中国航展，展示脑机接口与四足机器人相结合的应用探索！",
+        "三星145亿美元买下北美散热龙头，给A股液冷链重新定了价‌"
       ]
     }
   ]
