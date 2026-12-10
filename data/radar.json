@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T07:41:45+08:00",
+    "generatedAt": "2026-12-10T08:12:23+08:00",
     "marketDate": "2026-12-09",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
@@ -10,7 +10,7 @@
     {
       "term": "量子科技",
       "stockCount": 8,
-      "articleCount": 1,
+      "articleCount": 0,
       "stocks": [
         "大唐电信",
         "星光股份",
@@ -23,9 +23,7 @@
       ],
       "confidence": 88,
       "state": "共识增强",
-      "sourceTitles": [
-        "量子科技不再只讲故事：纠错破局、计算通信双提速，谁先兑现？"
-      ]
+      "sourceTitles": []
     },
     {
       "term": "海峡两岸",
@@ -57,17 +55,16 @@
     {
       "term": "北字辈",
       "stockCount": 3,
-      "articleCount": 2,
+      "articleCount": 1,
       "stocks": [
-        "北特科技",
         "常山北明",
-        "3 常山北明"
+        "北特科技",
+        "6 常山北明"
       ],
-      "confidence": 63,
+      "confidence": 55,
       "state": "情绪映射",
       "sourceTitles": [
-        "科源制药：北京航脑科技亮相中国航展，展示脑机接口与四足机器人相结合的应用探索！",
-        "三星145亿美元买下北美散热龙头，给A股液冷链重新定了价‌"
+        "科源制药：北京航脑科技亮相中国航展，展示脑机接口与四足机器人相结合的应用探索！"
       ]
     }
   ]
