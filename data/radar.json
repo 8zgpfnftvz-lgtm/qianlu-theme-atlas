@@ -1,50 +1,98 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T08:12:23+08:00",
-    "marketDate": "2026-12-09",
+    "generatedAt": "2026-12-12T09:52:45+08:00",
+    "marketDate": "2026-12-11",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
     "sourceWarning": ""
   },
   "newThemes": [
     {
-      "term": "量子科技",
-      "stockCount": 8,
-      "articleCount": 0,
+      "term": "DeepSeek",
+      "stockCount": 4,
+      "articleCount": 1,
       "stocks": [
-        "大唐电信",
-        "星光股份",
-        "神州信息",
-        "大豪科技",
-        "东信和平",
-        "吉大正元",
-        "浙江东方",
-        "设计总院"
+        "九安医疗",
+        "航锦科技",
+        "云鼎科技",
+        "杭钢股份"
       ],
-      "confidence": 88,
+      "confidence": 68,
       "state": "共识增强",
-      "sourceTitles": []
+      "sourceTitles": [
+        "DeepSeek拟IPO概念股最全梳理"
+      ]
     },
     {
-      "term": "海峡两岸",
+      "term": "热力",
       "stockCount": 3,
       "articleCount": 0,
       "stocks": [
-        "平潭发展",
-        "厦门港务",
-        "合富中国"
+        "廊坊发展",
+        "大连热电",
+        "杭州热电"
       ],
       "confidence": 47,
       "state": "正在形成",
       "sourceTitles": []
     },
     {
-      "term": "旅游",
+      "term": "绿色电力",
+      "stockCount": 3,
+      "articleCount": 0,
+      "stocks": [
+        "顺控发展",
+        "亚玛顿",
+        "华电辽能"
+      ],
+      "confidence": 47,
+      "state": "正在形成",
+      "sourceTitles": []
+    },
+    {
+      "term": "食品饮料",
+      "stockCount": 3,
+      "articleCount": 0,
+      "stocks": [
+        "青岛食品",
+        "日辰股份",
+        "安记食品"
+      ],
+      "confidence": 47,
+      "state": "正在形成",
+      "sourceTitles": []
+    },
+    {
+      "term": "养老概念",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "峨眉山Ａ",
-        "西藏旅游"
+        "悦心健康",
+        "南京新百"
+      ],
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
+    },
+    {
+      "term": "农业",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "金健米业",
+        "永顺泰"
+      ],
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
+    },
+    {
+      "term": "零售",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "中百集团",
+        "国芳集团"
       ],
       "confidence": 34,
       "state": "新线索",
@@ -53,18 +101,36 @@
   ],
   "mysticThemes": [
     {
-      "term": "北字辈",
+      "term": "华字辈",
+      "stockCount": 6,
+      "articleCount": 1,
+      "stocks": [
+        "华电辽能",
+        "华翔股份",
+        "华新精科",
+        "华策影视",
+        "立华股份",
+        "华天酒店"
+      ],
+      "confidence": 72,
+      "state": "情绪映射",
+      "sourceTitles": [
+        "【中信电子】MATCH法案拟搭便车表决，对华半导体及AI管制趋严，加速国产替代"
+      ]
+    },
+    {
+      "term": "南字辈",
       "stockCount": 3,
       "articleCount": 1,
       "stocks": [
-        "常山北明",
-        "北特科技",
-        "6 常山北明"
+        "南京新百",
+        "南宁百货",
+        "南方乳业"
       ],
       "confidence": 55,
       "state": "情绪映射",
       "sourceTitles": [
-        "科源制药：北京航脑科技亮相中国航展，展示脑机接口与四足机器人相结合的应用探索！"
+        "【官方合集】公社招聘new、文章排序、清朗行动、工分指南、站规、活动等"
       ]
     }
   ]
