@@ -1,45 +1,59 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T03:30:29+08:00",
-    "marketDate": "2026-12-16",
+    "generatedAt": "2026-12-17T23:21:06+08:00",
+    "marketDate": "2026-12-17",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
     "sourceWarning": ""
   },
   "newThemes": [
     {
-      "term": "灵巧手",
+      "term": "端侧AI",
       "stockCount": 2,
-      "articleCount": 1,
+      "articleCount": 2,
       "stocks": [
-        "鸣志电器",
-        "雷赛智能"
+        "惠威科技",
+        "美格智能"
       ],
-      "confidence": 42,
+      "confidence": 50,
       "state": "正在形成",
       "sourceTitles": [
-        "维宏股份：O链唯一实锤，国内头部做灵巧手的厂商，只有两家不是客户"
+        "端侧AI市场线梳理",
+        "OpenAI下场造硬件、端侧AI渗透率迈过临界点、存储芯片要降价了，消费电子迎价值重估"
       ]
     },
     {
-      "term": "水利",
+      "term": "量子科技",
+      "stockCount": 3,
+      "articleCount": 0,
+      "stocks": [
+        "海能达",
+        "天奥电子",
+        "电科网安"
+      ],
+      "confidence": 47,
+      "state": "正在形成",
+      "sourceTitles": []
+    },
+    {
+      "term": "滚珠丝杠",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "华控赛格",
-        "公元股份"
+        "北特科技",
+        "粤宏远Ａ"
       ],
       "confidence": 34,
       "state": "新线索",
       "sourceTitles": []
     },
     {
-      "term": "物理AI",
+      "term": "网络安全",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "千里科技",
-        "天奇股份"
+        "中安科",
+        "东方通信"
       ],
       "confidence": 34,
       "state": "新线索",
@@ -48,32 +62,33 @@
   ],
   "mysticThemes": [
     {
-      "term": "东方系",
-      "stockCount": 3,
+      "term": "华字辈",
+      "stockCount": 4,
       "articleCount": 1,
       "stocks": [
-        "大东方",
-        "东方电热",
-        "东方精工"
+        "华菱线缆",
+        "新华百货",
+        "华之杰",
+        "晶华新材"
       ],
-      "confidence": 55,
+      "confidence": 68,
       "state": "情绪映射",
       "sourceTitles": [
-        "【CC电新】东方电热：业绩拐点确立，卡位机器人液冷散热"
+        "毅昌科技卡位关节散热：季华驱界10万台关节模组产线投产，轻量化+液冷配套逻辑进入兑现窗口"
       ]
     },
     {
-      "term": "华字辈",
+      "term": "北字辈",
       "stockCount": 2,
       "articleCount": 1,
       "stocks": [
-        "华控赛格",
-        "世纪华通"
+        "北特科技",
+        "常山北明"
       ],
       "confidence": 42,
       "state": "情绪映射",
       "sourceTitles": [
-        "世纪华通（002602）直接参股孙俊涵所在3D世界模型公司上海影溯智能科技股份，A股独一份"
+        "（北特科技）【申万汽车】#机器人观点更新：产业进展+筹码结构+催化密集，继续看好主线行情！"
       ]
     }
   ]
