@@ -1,59 +1,79 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T23:52:48+08:00",
-    "marketDate": "2026-12-17",
+    "generatedAt": "2026-12-18T23:18:01+08:00",
+    "marketDate": "2026-12-18",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
     "sourceWarning": ""
   },
   "newThemes": [
     {
-      "term": "端侧AI",
-      "stockCount": 2,
-      "articleCount": 2,
+      "term": "海南",
+      "stockCount": 8,
+      "articleCount": 3,
       "stocks": [
-        "惠威科技",
-        "美格智能"
+        "海汽集团",
+        "凯撒旅业",
+        "海南发展",
+        "海峡股份",
+        "海南海药",
+        "海马汽车",
+        "欣龙控股",
+        "双成药业"
       ],
-      "confidence": 50,
-      "state": "正在形成",
+      "confidence": 88,
+      "state": "共识增强",
       "sourceTitles": [
-        "端侧AI市场线梳理",
-        "OpenAI下场造硬件、端侧AI渗透率迈过临界点、存储芯片要降价了，消费电子迎价值重估"
+        "12.18 海南爆发50家涨停，7篇韭研AI点评摘录【韭研AI点评汇总】",
+        "12月18日股市早报：海南自贸/半导体/机器人/电力/端侧AI/旅游酒店/可控核聚变等",
+        "海南封关一年 零关税、免签兑现了【韭研Ai深度一图】"
       ]
     },
     {
-      "term": "量子科技",
-      "stockCount": 3,
-      "articleCount": 0,
+      "term": "旅游",
+      "stockCount": 2,
+      "articleCount": 1,
       "stocks": [
-        "海能达",
-        "天奥电子",
-        "电科网安"
+        "峨眉山Ａ",
+        "西安饮食"
       ],
-      "confidence": 47,
+      "confidence": 42,
       "state": "正在形成",
-      "sourceTitles": []
+      "sourceTitles": [
+        "12月18日股市早报：海南自贸/半导体/机器人/电力/端侧AI/旅游酒店/可控核聚变等"
+      ]
     },
     {
-      "term": "滚珠丝杠",
+      "term": "水产品",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "北特科技",
-        "粤宏远Ａ"
+        "天马科技",
+        "百洋股份"
       ],
       "confidence": 34,
       "state": "新线索",
       "sourceTitles": []
     },
     {
-      "term": "网络安全",
+      "term": "绿色电力",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "中安科",
-        "东方通信"
+        "梅雁吉祥",
+        "华电辽能"
+      ],
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
+    },
+    {
+      "term": "量子科技",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "东信和平",
+        "电子城"
       ],
       "confidence": 34,
       "state": "新线索",
@@ -63,32 +83,38 @@
   "mysticThemes": [
     {
       "term": "华字辈",
-      "stockCount": 4,
+      "stockCount": 8,
       "articleCount": 1,
       "stocks": [
+        "华东数控",
+        "华电辽能",
+        "华辰装备",
+        "华勤技术",
+        "北方华创",
         "华菱线缆",
-        "新华百货",
-        "华之杰",
-        "晶华新材"
+        "澳华内镜",
+        "亿华通"
       ],
-      "confidence": 68,
+      "confidence": 72,
       "state": "情绪映射",
       "sourceTitles": [
-        "毅昌科技卡位关节散热：季华驱界10万台关节模组产线投产，轻量化+液冷配套逻辑进入兑现窗口"
+        "华W量产7纳米芯片，计划出货逾200W颗AI芯片"
       ]
     },
     {
-      "term": "北字辈",
+      "term": "南字辈",
       "stockCount": 2,
-      "articleCount": 1,
+      "articleCount": 4,
       "stocks": [
-        "北特科技",
-        "常山北明"
+        "海南发展",
+        "海南海药"
       ],
-      "confidence": 42,
+      "confidence": 66,
       "state": "情绪映射",
       "sourceTitles": [
-        "（北特科技）【申万汽车】#机器人观点更新：产业进展+筹码结构+催化密集，继续看好主线行情！"
+        "【官方合集】公社招聘new、文章排序、清朗行动、工分指南、站规、活动等",
+        "12.18 海南爆发50家涨停，7篇韭研AI点评摘录【韭研AI点评汇总】",
+        "12月18日股市早报：海南自贸/半导体/机器人/电力/端侧AI/旅游酒店/可控核聚变等"
       ]
     }
   ]
