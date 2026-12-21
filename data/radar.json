@@ -1,79 +1,116 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T23:50:48+08:00",
-    "marketDate": "2026-12-18",
+    "generatedAt": "2026-12-22T02:10:40+08:00",
+    "marketDate": "2026-12-21",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
     "sourceWarning": ""
   },
   "newThemes": [
     {
-      "term": "海南",
+      "term": "量子科技",
       "stockCount": 8,
-      "articleCount": 3,
+      "articleCount": 0,
       "stocks": [
-        "海汽集团",
-        "凯撒旅业",
-        "海南发展",
-        "海峡股份",
-        "海南海药",
-        "海马汽车",
-        "欣龙控股",
-        "双成药业"
+        "吉大正元",
+        "格尔软件",
+        "信雅达",
+        "星光股份",
+        "声迅股份",
+        "神州信息",
+        "天融信",
+        "恒宝股份"
       ],
       "confidence": 88,
       "state": "共识增强",
+      "sourceTitles": []
+    },
+    {
+      "term": "AI安全",
+      "stockCount": 3,
+      "articleCount": 1,
+      "stocks": [
+        "三六零",
+        "中新赛克",
+        "启明星辰"
+      ],
+      "confidence": 55,
+      "state": "正在形成",
       "sourceTitles": [
-        "12月18日股市早报：海南自贸/半导体/机器人/电力/端侧AI/旅游酒店/可控核聚变等",
-        "12.18 海南爆发50家涨停，7篇韭研AI点评摘录【韭研AI点评汇总】",
-        "海南封关一年 零关税、免签兑现了【韭研Ai深度一图】"
+        "AI安全与抗量子密码板块全景"
       ]
     },
     {
-      "term": "旅游",
+      "term": "数据安全",
       "stockCount": 2,
       "articleCount": 1,
       "stocks": [
-        "峨眉山Ａ",
-        "西安饮食"
+        "中国软件",
+        "金证股份"
       ],
       "confidence": 42,
       "state": "正在形成",
       "sourceTitles": [
-        "12月18日股市早报：海南自贸/半导体/机器人/电力/端侧AI/旅游酒店/可控核聚变等"
+        "数据安全的底座：容灾备份"
       ]
     },
     {
-      "term": "水产品",
+      "term": "电子皮肤",
+      "stockCount": 1,
+      "articleCount": 2,
+      "stocks": [
+        "鹿山新材"
+      ],
+      "confidence": 37,
+      "state": "正在形成",
+      "sourceTitles": [
+        "【织物电子皮肤催化】特斯拉招聘智能纺织品供应商，布局纺织物皮肤",
+        "❗️【天风电新】模塑科技更新：深度卡位T链注塑件，电子皮肤打开第二增长空间-1221"
+      ]
+    },
+    {
+      "term": "DeepSeek",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "天马科技",
-        "百洋股份"
+        "浙大网新",
+        "九安医疗"
       ],
       "confidence": 34,
       "state": "新线索",
       "sourceTitles": []
     },
     {
-      "term": "绿色电力",
+      "term": "军工",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "梅雁吉祥",
-        "华电辽能"
+        "七一二",
+        "航发科技"
       ],
       "confidence": 34,
       "state": "新线索",
       "sourceTitles": []
     },
     {
-      "term": "量子科技",
+      "term": "合成生物",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "东信和平",
-        "电子城"
+        "宁科生物",
+        "红太阳"
+      ],
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
+    },
+    {
+      "term": "数据采集",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "力鼎光电",
+        "福莱新材"
       ],
       "confidence": 34,
       "state": "新线索",
@@ -82,39 +119,18 @@
   ],
   "mysticThemes": [
     {
-      "term": "华字辈",
-      "stockCount": 8,
+      "term": "龙字辈",
+      "stockCount": 3,
       "articleCount": 1,
       "stocks": [
-        "华东数控",
-        "华电辽能",
-        "华辰装备",
-        "华勤技术",
-        "北方华创",
-        "华菱线缆",
-        "澳华内镜",
-        "亿华通"
+        "龙版传媒",
+        "龙溪股份",
+        "安培龙"
       ],
-      "confidence": 72,
+      "confidence": 55,
       "state": "情绪映射",
       "sourceTitles": [
-        "华W量产7纳米芯片，计划出货逾200W颗AI芯片"
-      ]
-    },
-    {
-      "term": "南字辈",
-      "stockCount": 2,
-      "articleCount": 4,
-      "stocks": [
-        "海南发展",
-        "海南海药"
-      ],
-      "confidence": 66,
-      "state": "情绪映射",
-      "sourceTitles": [
-        "【官方合集】公社招聘new、文章排序、清朗行动、工分指南、站规、活动等",
-        "12月18日股市早报：海南自贸/半导体/机器人/电力/端侧AI/旅游酒店/可控核聚变等",
-        "12.18 海南爆发50家涨停，7篇韭研AI点评摘录【韭研AI点评汇总】"
+        "宇信科技：金融IT加密安全龙头，明确定位为后量子密码迁移规划师和建设者"
       ]
     }
   ]
