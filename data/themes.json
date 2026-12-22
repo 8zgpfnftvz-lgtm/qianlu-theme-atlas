@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "潜庐题材库",
-    "generatedAt": "2026-12-22T02:10:38+08:00",
+    "generatedAt": "2026-12-23T00:08:06+08:00",
     "historyStart": "2026-01-05",
-    "historyEnd": "2026-12-21",
-    "historyDays": 223,
+    "historyEnd": "2026-12-22",
+    "historyDays": 224,
     "lianbanSnapshotDate": "",
-    "latestPoolDate": "2026-12-21",
+    "latestPoolDate": "2026-12-22",
     "publicEventDate": "2026-12-06",
     "sourceSummary": [
       "首板历史：东方财富涨停池 + 开盘啦涨停原因（本地快照）",
@@ -114,10 +114,10 @@
       ],
       "featured": true,
       "metrics": {
-        "sampleAppearances": 357,
+        "sampleAppearances": 358,
         "uniqueStocks": 55,
         "coreCandidates": 0,
-        "recent30Appearances": 10,
+        "recent30Appearances": 11,
         "series": [
           {
             "week": "2026-10-05",
@@ -165,14 +165,27 @@
           },
           {
             "week": "2026-12-21",
-            "count": 2
+            "count": 3
           }
         ],
-        "latestPoolDate": "2026-12-21",
+        "latestPoolDate": "2026-12-22",
         "latestBoard": 1,
-        "heat": 47
+        "heat": 48
       },
       "stocks": [
+        {
+          "code": "603178",
+          "name": "圣龙股份",
+          "primaryTheme": "机器人概念",
+          "appearances": 11,
+          "lastSeen": "2026-12-22",
+          "latestReason": "机器人关节驱动+飞行汽车+泵类",
+          "latestBoard": 1,
+          "latestSealTime": "09:32:26",
+          "latestOpens": 0,
+          "industry": "汽车零部",
+          "evidence": "近期涨停样本"
+        },
         {
           "code": "600611",
           "name": "大众交通",
@@ -180,10 +193,10 @@
           "appearances": 10,
           "lastSeen": "2026-12-21",
           "latestReason": "无人驾驶+上海出租车+间接投资长江存储",
-          "latestBoard": 1,
-          "latestSealTime": "09:30:02",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "铁路公路",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -193,10 +206,10 @@
           "appearances": 3,
           "lastSeen": "2026-12-21",
           "latestReason": "无人驾驶+上海国资改革",
-          "latestBoard": 1,
-          "latestSealTime": "09:32:04",
-          "latestOpens": 3,
-          "industry": "铁路公路",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -219,19 +232,6 @@
           "appearances": 5,
           "lastSeen": "2026-12-09",
           "latestReason": "机器人概念",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "603178",
-          "name": "圣龙股份",
-          "primaryTheme": "机器人概念",
-          "appearances": 10,
-          "lastSeen": "2026-12-08",
-          "latestReason": "机器人关节驱动+飞行汽车+泵类",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -975,8 +975,8 @@
         "coreCandidates": 0,
         "recent30Appearances": 0,
         "series": [],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 1,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 0,
         "heat": 22
       },
       "stocks": [
@@ -987,10 +987,10 @@
           "appearances": 12,
           "lastSeen": "2026-12-21",
           "latestReason": "软件服务",
-          "latestBoard": 1,
-          "latestSealTime": "09:34:58",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "软件开发",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1000,10 +1000,10 @@
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "量子科技",
-          "latestBoard": 1,
-          "latestSealTime": "10:13:03",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "IT服务Ⅱ",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1039,10 +1039,10 @@
           "appearances": 0,
           "lastSeen": "2026-12-06",
           "latestReason": "加密货币暴跌！后量子密码PQC概念股持续引起关注",
-          "latestBoard": 1,
-          "latestSealTime": "09:31:31",
-          "latestOpens": 2,
-          "industry": "计算机设",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "公开页线索"
         }
       ],
@@ -1133,10 +1133,10 @@
       ],
       "featured": true,
       "metrics": {
-        "sampleAppearances": 3350,
-        "uniqueStocks": 668,
+        "sampleAppearances": 3358,
+        "uniqueStocks": 670,
         "coreCandidates": 43,
-        "recent30Appearances": 150,
+        "recent30Appearances": 157,
         "series": [
           {
             "week": "2026-10-05",
@@ -1184,90 +1184,103 @@
           },
           {
             "week": "2026-12-21",
-            "count": 19
+            "count": 26
           }
         ],
-        "latestPoolDate": "2026-12-21",
+        "latestPoolDate": "2026-12-22",
         "latestBoard": 2,
         "heat": 100
       },
       "stocks": [
         {
-          "code": "002903",
-          "name": "宇环数控",
-          "primaryTheme": "机器人概念",
-          "appearances": 20,
-          "lastSeen": "2026-12-21",
-          "latestReason": "机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "10:11:57",
-          "latestOpens": 1,
-          "industry": "通用设备",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "605488",
-          "name": "福莱新材",
-          "primaryTheme": "人形机器人",
-          "appearances": 16,
-          "lastSeen": "2026-12-21",
-          "latestReason": "柔性传感器+人形机器人+功能性涂布",
-          "latestBoard": 1,
-          "latestSealTime": "10:36:17",
-          "latestOpens": 3,
-          "industry": "塑料",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "001326",
-          "name": "联域股份",
-          "primaryTheme": "光学光电",
-          "appearances": 14,
-          "lastSeen": "2026-12-21",
-          "latestReason": "光学光电+植物照明+机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "09:36:09",
-          "latestOpens": 0,
-          "industry": "照明设备",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002212",
-          "name": "天融信",
-          "primaryTheme": "机器人概念",
-          "appearances": 12,
-          "lastSeen": "2026-12-21",
-          "latestReason": "量子科技",
-          "latestBoard": 1,
-          "latestSealTime": "10:16:54",
-          "latestOpens": 0,
-          "industry": "软件开发",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "603956",
-          "name": "威派格",
-          "primaryTheme": "AI应用",
-          "appearances": 12,
-          "lastSeen": "2026-12-21",
-          "latestReason": "PCB概念+智慧水务+AI应用",
-          "latestBoard": 1,
-          "latestSealTime": "11:19:04",
-          "latestOpens": 0,
-          "industry": "专用设备",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "603955",
-          "name": "灵动股份",
+          "code": "603178",
+          "name": "圣龙股份",
           "primaryTheme": "机器人概念",
           "appearances": 11,
-          "lastSeen": "2026-12-21",
-          "latestReason": "羽毛球机器人+宠物经济+定增完成",
+          "lastSeen": "2026-12-22",
+          "latestReason": "机器人关节驱动+飞行汽车+泵类",
           "latestBoard": 1,
-          "latestSealTime": "09:39:09",
+          "latestSealTime": "09:32:26",
           "latestOpens": 0,
-          "industry": "基础建设",
+          "industry": "汽车零部",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002366",
+          "name": "融发核电",
+          "primaryTheme": "可控核聚变",
+          "appearances": 7,
+          "lastSeen": "2026-12-22",
+          "latestReason": "可控核聚变+核电装备+国企改革",
+          "latestBoard": 1,
+          "latestSealTime": "10:27:03",
+          "latestOpens": 1,
+          "industry": "其他电源",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603677",
+          "name": "奇精机械",
+          "primaryTheme": "机器人概念",
+          "appearances": 6,
+          "lastSeen": "2026-12-22",
+          "latestReason": "机器人概念",
+          "latestBoard": 1,
+          "latestSealTime": "09:33:24",
+          "latestOpens": 1,
+          "industry": "家电零部",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "000795",
+          "name": "英洛华",
+          "primaryTheme": "人形机器人",
+          "appearances": 4,
+          "lastSeen": "2026-12-22",
+          "latestReason": "风电",
+          "latestBoard": 1,
+          "latestSealTime": "10:17:36",
+          "latestOpens": 3,
+          "industry": "金属新材",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002406",
+          "name": "远东传动",
+          "primaryTheme": "机器人概念",
+          "appearances": 4,
+          "lastSeen": "2026-12-22",
+          "latestReason": "汽车零部件+参股黄河信产+机器人",
+          "latestBoard": 1,
+          "latestSealTime": "13:30:57",
+          "latestOpens": 0,
+          "industry": "汽车零部",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603352",
+          "name": "至信股份",
+          "primaryTheme": "机器人概念",
+          "appearances": 2,
+          "lastSeen": "2026-12-22",
+          "latestReason": "汽车冲焊件+机器人+新能源",
+          "latestBoard": 1,
+          "latestSealTime": "09:53:07",
+          "latestOpens": 0,
+          "industry": "汽车零部",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002101",
+          "name": "广东鸿图",
+          "primaryTheme": "机器人概念",
+          "appearances": 1,
+          "lastSeen": "2026-12-22",
+          "latestReason": "机器人概念",
+          "latestBoard": 1,
+          "latestSealTime": "09:41:18",
+          "latestOpens": 0,
+          "industry": "汽车零部",
           "evidence": "近期涨停样本"
         },
         {
@@ -1277,10 +1290,88 @@
           "appearances": 11,
           "lastSeen": "2026-12-21",
           "latestReason": "光学镜头+机器视觉+低空经济",
-          "latestBoard": 1,
-          "latestSealTime": "09:30:18",
-          "latestOpens": 0,
+          "latestBoard": 2,
+          "latestSealTime": "09:25:02",
+          "latestOpens": 7,
           "industry": "计算机设",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002903",
+          "name": "宇环数控",
+          "primaryTheme": "机器人概念",
+          "appearances": 20,
+          "lastSeen": "2026-12-21",
+          "latestReason": "机器人概念",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "605488",
+          "name": "福莱新材",
+          "primaryTheme": "人形机器人",
+          "appearances": 16,
+          "lastSeen": "2026-12-21",
+          "latestReason": "柔性传感器+人形机器人+功能性涂布",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "001326",
+          "name": "联域股份",
+          "primaryTheme": "光学光电",
+          "appearances": 14,
+          "lastSeen": "2026-12-21",
+          "latestReason": "光学光电+植物照明+机器人概念",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002212",
+          "name": "天融信",
+          "primaryTheme": "机器人概念",
+          "appearances": 12,
+          "lastSeen": "2026-12-21",
+          "latestReason": "量子科技",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603956",
+          "name": "威派格",
+          "primaryTheme": "AI应用",
+          "appearances": 12,
+          "lastSeen": "2026-12-21",
+          "latestReason": "PCB概念+智慧水务+AI应用",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603955",
+          "name": "灵动股份",
+          "primaryTheme": "机器人概念",
+          "appearances": 11,
+          "lastSeen": "2026-12-21",
+          "latestReason": "羽毛球机器人+宠物经济+定增完成",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1290,10 +1381,10 @@
           "appearances": 10,
           "lastSeen": "2026-12-21",
           "latestReason": "机器人概念+新能源电机轴+汽车传动",
-          "latestBoard": 1,
-          "latestSealTime": "11:03:34",
-          "latestOpens": 1,
-          "industry": "汽车零部",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1303,10 +1394,10 @@
           "appearances": 9,
           "lastSeen": "2026-12-21",
           "latestReason": "电子皮肤",
-          "latestBoard": 1,
-          "latestSealTime": "09:32:12",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "化学制品",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1316,10 +1407,10 @@
           "appearances": 9,
           "lastSeen": "2026-12-21",
           "latestReason": "机器人概念+精密结构件+云母制品",
-          "latestBoard": 1,
-          "latestSealTime": "09:59:13",
-          "latestOpens": 1,
-          "industry": "汽车零部",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1329,23 +1420,23 @@
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "机器人概念+工业缝纫机+海外市场",
-          "latestBoard": 1,
-          "latestSealTime": "10:55:21",
-          "latestOpens": 1,
-          "industry": "专用设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
           "code": "603895",
           "name": "天永智能",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "固态电池",
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "人形机器人+固态电池+锂电池装备",
-          "latestBoard": 1,
-          "latestSealTime": "10:09:48",
-          "latestOpens": 1,
-          "industry": "专用设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1355,10 +1446,10 @@
           "appearances": 6,
           "lastSeen": "2026-12-21",
           "latestReason": "机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "14:48:35",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "专用设备",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1368,10 +1459,10 @@
           "appearances": 4,
           "lastSeen": "2026-12-21",
           "latestReason": "汽车零部件+人形机器人+一体压铸",
-          "latestBoard": 1,
-          "latestSealTime": "13:55:30",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "汽车零部",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1381,10 +1472,10 @@
           "appearances": 4,
           "lastSeen": "2026-12-21",
           "latestReason": "麒麟OS+信创+国企改革",
-          "latestBoard": 1,
-          "latestSealTime": "09:44:45",
-          "latestOpens": 1,
-          "industry": "IT服务Ⅱ",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1394,10 +1485,10 @@
           "appearances": 4,
           "lastSeen": "2026-12-21",
           "latestReason": "AI医疗概念+AI智能体+机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "10:05:40",
-          "latestOpens": 3,
-          "industry": "自动化设",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1407,10 +1498,10 @@
           "appearances": 3,
           "lastSeen": "2026-12-21",
           "latestReason": "软件服务+一季报预增+AI安全",
-          "latestBoard": 1,
-          "latestSealTime": "09:51:21",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "软件开发",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1420,10 +1511,10 @@
           "appearances": 1,
           "lastSeen": "2026-12-21",
           "latestReason": "机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "11:18:42",
-          "latestOpens": 1,
-          "industry": "消费电子",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1433,10 +1524,10 @@
           "appearances": 1,
           "lastSeen": "2026-12-21",
           "latestReason": "机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "13:02:15",
-          "latestOpens": 3,
-          "industry": "通用设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -1447,7 +1538,7 @@
           "lastSeen": "2026-12-18",
           "latestReason": "半导体设备+芯慧联增资+工业杀菌剂提价",
           "latestBoard": 2,
-          "latestSealTime": "10:16:50",
+          "latestSealTime": "00:00:00",
           "latestOpens": 0,
           "industry": "农化制品",
           "evidence": "近期涨停样本"
@@ -2005,19 +2096,6 @@
           "appearances": 10,
           "lastSeen": "2026-12-08",
           "latestReason": "机器人概念+关节模组+汽车锻件",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "603178",
-          "name": "圣龙股份",
-          "primaryTheme": "机器人概念",
-          "appearances": 10,
-          "lastSeen": "2026-12-08",
-          "latestReason": "机器人关节驱动+飞行汽车+泵类",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -3156,19 +3234,6 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "300473",
-          "name": "德尔股份",
-          "primaryTheme": "固态电池",
-          "appearances": 1,
-          "lastSeen": "2026-11-11",
-          "latestReason": "机器人概念+固态电池+汽车零部件",
-          "latestBoard": 1,
-          "latestSealTime": "10:00:54",
-          "latestOpens": 1,
-          "industry": "汽车零部",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "601869",
           "name": "长飞光纤",
           "primaryTheme": "光纤概念",
@@ -3396,6 +3461,19 @@
           "appearances": 2,
           "lastSeen": "2026-11-11",
           "latestReason": "机器人概念+光学广电+消费电子",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "300473",
+          "name": "德尔股份",
+          "primaryTheme": "固态电池",
+          "appearances": 1,
+          "lastSeen": "2026-11-11",
+          "latestReason": "机器人概念+固态电池+汽车零部件",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -3938,7 +4016,7 @@
         {
           "code": "688109",
           "name": "品茗科技",
-          "primaryTheme": "机器人概念",
+          "primaryTheme": "AI智能体",
           "appearances": 2,
           "lastSeen": "2026-11-05",
           "latestReason": "机器人概念+AI智能体",
@@ -4107,7 +4185,7 @@
         {
           "code": "301487",
           "name": "盟固利",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "固态电池",
           "appearances": 1,
           "lastSeen": "2026-11-03",
           "latestReason": "人形机器人+三季报增长+固态电池",
@@ -4445,7 +4523,7 @@
         {
           "code": "300177",
           "name": "中海达",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "机器人概念",
           "appearances": 1,
           "lastSeen": "2026-10-29",
           "latestReason": "机器人概念+人形机器人+高精度导航",
@@ -4692,7 +4770,7 @@
         {
           "code": "002611",
           "name": "东方精工",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "可控核聚变",
           "appearances": 2,
           "lastSeen": "2026-10-28",
           "latestReason": "人形机器人+具身智能+可控核聚变",
@@ -5002,19 +5080,6 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "300307",
-          "name": "慈星股份",
-          "primaryTheme": "机器人概念",
-          "appearances": 1,
-          "lastSeen": "2026-10-23",
-          "latestReason": "机器人概念+电子皮肤+针织机械",
-          "latestBoard": 1,
-          "latestSealTime": "09:34:48",
-          "latestOpens": 1,
-          "industry": "专用设备",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "002354",
           "name": "天娱数科",
           "primaryTheme": "AI营销",
@@ -5093,19 +5158,6 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "603677",
-          "name": "奇精机械",
-          "primaryTheme": "机器人概念",
-          "appearances": 5,
-          "lastSeen": "2026-10-23",
-          "latestReason": "机器人概念+国企改革+家电零部件",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "001298",
           "name": "好上好",
           "primaryTheme": "存储芯片",
@@ -5177,6 +5229,19 @@
           "appearances": 2,
           "lastSeen": "2026-10-23",
           "latestReason": "AI应用+河南政务+数字孪生",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "300307",
+          "name": "慈星股份",
+          "primaryTheme": "机器人概念",
+          "appearances": 1,
+          "lastSeen": "2026-10-23",
+          "latestReason": "机器人概念+电子皮肤+针织机械",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -6122,7 +6187,7 @@
         {
           "code": "600577",
           "name": "精达股份",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "数据中心",
           "appearances": 2,
           "lastSeen": "2026-09-18",
           "latestReason": "电磁线+人形机器人+数据中心",
@@ -6549,38 +6614,12 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "002366",
-          "name": "融发核电",
-          "primaryTheme": "可控核聚变",
-          "appearances": 6,
-          "lastSeen": "2026-08-26",
-          "latestReason": "可控核聚变+核电装备+国企改革",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "002176",
           "name": "江特电机",
           "primaryTheme": "人形机器人",
           "appearances": 6,
           "lastSeen": "2026-08-25",
           "latestReason": "人形机器人+锂矿+伺服电机",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "000795",
-          "name": "英洛华",
-          "primaryTheme": "人形机器人",
-          "appearances": 3,
-          "lastSeen": "2026-08-25",
-          "latestReason": "风电",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -7292,7 +7331,7 @@
         {
           "code": "600588",
           "name": "用友网络",
-          "primaryTheme": "AI应用",
+          "primaryTheme": "AI智能体",
           "appearances": 4,
           "lastSeen": "2026-07-31",
           "latestReason": "AI智能体+AI应用+SaaS",
@@ -7539,7 +7578,7 @@
         {
           "code": "300141",
           "name": "和顺电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "商业航天",
           "appearances": 3,
           "lastSeen": "2026-07-23",
           "latestReason": "机器人概念",
@@ -7630,7 +7669,7 @@
         {
           "code": "002857",
           "name": "三晖电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "储能",
           "appearances": 4,
           "lastSeen": "2026-07-20",
           "latestReason": "电网设备+机器人概念+储能",
@@ -8293,7 +8332,7 @@
         {
           "code": "300287",
           "name": "飞利信",
-          "primaryTheme": "算力租赁",
+          "primaryTheme": "CPO概念",
           "appearances": 1,
           "lastSeen": "2026-07-01",
           "latestReason": "机器人概念+CPO概念+算力租赁",
@@ -8618,7 +8657,7 @@
         {
           "code": "300964",
           "name": "本川智能",
-          "primaryTheme": "机器人概念",
+          "primaryTheme": "PCB概念",
           "appearances": 3,
           "lastSeen": "2026-06-16",
           "latestReason": "元器件",
@@ -8735,7 +8774,7 @@
         {
           "code": "600067",
           "name": "冠城新材",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "人形机器人",
           "appearances": 1,
           "lastSeen": "2026-06-11",
           "latestReason": "电网设备+人形机器人+地产剥离",
@@ -8774,7 +8813,7 @@
         {
           "code": "300221",
           "name": "银禧科技",
-          "primaryTheme": "机器人概念",
+          "primaryTheme": "PCB概念",
           "appearances": 1,
           "lastSeen": "2026-06-09",
           "latestReason": "PCB概念+PPO树脂+机器人概念",
@@ -8830,19 +8869,6 @@
           "appearances": 1,
           "lastSeen": "2026-06-08",
           "latestReason": "机器人概念+机器视觉+AI应用",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002406",
-          "name": "远东传动",
-          "primaryTheme": "机器人概念",
-          "appearances": 3,
-          "lastSeen": "2026-06-05",
-          "latestReason": "汽车零部件+参股黄河信产+机器人",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -8917,7 +8943,7 @@
         {
           "code": "688107",
           "name": "安路科技",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "数据中心",
           "appearances": 1,
           "lastSeen": "2026-06-01",
           "latestReason": "数据中心+人形机器人+FPGA芯片",
@@ -8943,7 +8969,7 @@
         {
           "code": "300975",
           "name": "商络电子",
-          "primaryTheme": "存储芯片",
+          "primaryTheme": "机器人概念",
           "appearances": 3,
           "lastSeen": "2026-05-28",
           "latestReason": "存储芯片+机器人概念+业绩预增",
@@ -9346,7 +9372,7 @@
         {
           "code": "603088",
           "name": "宁波精达",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "机器人概念",
           "appearances": 3,
           "lastSeen": "2026-04-10",
           "latestReason": "液冷服务器+机器人概念+国企改革",
@@ -9463,7 +9489,7 @@
         {
           "code": "301128",
           "name": "强瑞技术",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "芯片",
           "appearances": 1,
           "lastSeen": "2026-03-18",
           "latestReason": "液冷服务器+机器人概念+芯片",
@@ -9502,7 +9528,7 @@
         {
           "code": "300232",
           "name": "洲明科技",
-          "primaryTheme": "机器人概念",
+          "primaryTheme": "AI智能体",
           "appearances": 1,
           "lastSeen": "2026-03-05",
           "latestReason": "MicroLED+AI智能体+机器人概念",
@@ -9749,7 +9775,7 @@
         {
           "code": "688080",
           "name": "映翰通",
-          "primaryTheme": "机器人概念",
+          "primaryTheme": "AI智能体",
           "appearances": 1,
           "lastSeen": "2026-01-14",
           "latestReason": "工业互联+AI智能体+机器人概念",
@@ -9827,7 +9853,7 @@
         {
           "code": "688125",
           "name": "安达智能",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "AI服务器",
           "appearances": 1,
           "lastSeen": "2026-01-07",
           "latestReason": "人形机器人+AI服务器+半导体",
@@ -10637,10 +10663,10 @@
       ],
       "featured": true,
       "metrics": {
-        "sampleAppearances": 2202,
+        "sampleAppearances": 2203,
         "uniqueStocks": 274,
         "coreCandidates": 26,
-        "recent30Appearances": 41,
+        "recent30Appearances": 42,
         "series": [
           {
             "week": "2026-10-05",
@@ -10688,90 +10714,25 @@
           },
           {
             "week": "2026-12-21",
-            "count": 8
+            "count": 9
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 1,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 2,
         "heat": 69
       },
       "stocks": [
         {
-          "code": "002491",
-          "name": "通鼎互联",
+          "code": "002918",
+          "name": "蒙娜丽莎",
           "primaryTheme": "数据中心",
-          "appearances": 28,
-          "lastSeen": "2026-12-21",
-          "latestReason": "光纤概念+数据中心+储能",
+          "appearances": 7,
+          "lastSeen": "2026-12-22",
+          "latestReason": "装饰建材+先进陶瓷",
           "latestBoard": 1,
-          "latestSealTime": "09:59:03",
+          "latestSealTime": "10:14:48",
           "latestOpens": 1,
-          "industry": "通信设备",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "605289",
-          "name": "罗曼股份",
-          "primaryTheme": "液冷服务器",
-          "appearances": 15,
-          "lastSeen": "2026-12-21",
-          "latestReason": "专业工程",
-          "latestBoard": 1,
-          "latestSealTime": "10:04:59",
-          "latestOpens": 1,
-          "industry": "装修装饰",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "603956",
-          "name": "威派格",
-          "primaryTheme": "AI应用",
-          "appearances": 12,
-          "lastSeen": "2026-12-21",
-          "latestReason": "PCB概念+智慧水务+AI应用",
-          "latestBoard": 1,
-          "latestSealTime": "11:19:04",
-          "latestOpens": 0,
-          "industry": "专用设备",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "605398",
-          "name": "新炬网络",
-          "primaryTheme": "AI应用",
-          "appearances": 12,
-          "lastSeen": "2026-12-21",
-          "latestReason": "AI运维+数据中心运维+短剧营销",
-          "latestBoard": 1,
-          "latestSealTime": "09:45:56",
-          "latestOpens": 4,
-          "industry": "IT服务Ⅱ",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "000066",
-          "name": "中国长城",
-          "primaryTheme": "AI服务器",
-          "appearances": 10,
-          "lastSeen": "2026-12-21",
-          "latestReason": "CPU",
-          "latestBoard": 1,
-          "latestSealTime": "13:03:27",
-          "latestOpens": 2,
-          "industry": "计算机设",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "600611",
-          "name": "大众交通",
-          "primaryTheme": "无人驾驶",
-          "appearances": 10,
-          "lastSeen": "2026-12-21",
-          "latestReason": "无人驾驶+上海出租车+间接投资长江存储",
-          "latestBoard": 1,
-          "latestSealTime": "09:30:02",
-          "latestOpens": 0,
-          "industry": "铁路公路",
+          "industry": "家居用品",
           "evidence": "近期涨停样本"
         },
         {
@@ -10781,10 +10742,88 @@
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "房地产开发+更名+数据中心",
-          "latestBoard": 1,
-          "latestSealTime": "13:00:06",
+          "latestBoard": 2,
+          "latestSealTime": "09:30:00",
           "latestOpens": 0,
           "industry": "房地产服",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002491",
+          "name": "通鼎互联",
+          "primaryTheme": "数据中心",
+          "appearances": 28,
+          "lastSeen": "2026-12-21",
+          "latestReason": "光纤概念+数据中心+储能",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "605289",
+          "name": "罗曼股份",
+          "primaryTheme": "液冷服务器",
+          "appearances": 15,
+          "lastSeen": "2026-12-21",
+          "latestReason": "专业工程",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603956",
+          "name": "威派格",
+          "primaryTheme": "AI应用",
+          "appearances": 12,
+          "lastSeen": "2026-12-21",
+          "latestReason": "PCB概念+智慧水务+AI应用",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "605398",
+          "name": "新炬网络",
+          "primaryTheme": "AI应用",
+          "appearances": 12,
+          "lastSeen": "2026-12-21",
+          "latestReason": "AI运维+数据中心运维+短剧营销",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "000066",
+          "name": "中国长城",
+          "primaryTheme": "AI服务器",
+          "appearances": 10,
+          "lastSeen": "2026-12-21",
+          "latestReason": "CPU",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "600611",
+          "name": "大众交通",
+          "primaryTheme": "无人驾驶",
+          "appearances": 10,
+          "lastSeen": "2026-12-21",
+          "latestReason": "无人驾驶+上海出租车+间接投资长江存储",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -10794,10 +10833,10 @@
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "文化传媒+数据中心+国企改革",
-          "latestBoard": 1,
-          "latestSealTime": "09:40:54",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "电视广播",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -11206,7 +11245,7 @@
         {
           "code": "601616",
           "name": "广电电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "数据中心",
           "appearances": 7,
           "lastSeen": "2026-11-19",
           "latestReason": "电网设备+数据中心+出口",
@@ -11622,7 +11661,7 @@
         {
           "code": "002922",
           "name": "伊戈尔",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "数据中心",
           "appearances": 8,
           "lastSeen": "2026-11-05",
           "latestReason": "电网设备+数据中心+海外工厂",
@@ -11635,7 +11674,7 @@
         {
           "code": "603115",
           "name": "海星股份",
-          "primaryTheme": "储能",
+          "primaryTheme": "AI服务器",
           "appearances": 30,
           "lastSeen": "2026-11-04",
           "latestReason": "工业金属",
@@ -11986,7 +12025,7 @@
         {
           "code": "002534",
           "name": "西子洁能",
-          "primaryTheme": "储能",
+          "primaryTheme": "可控核聚变",
           "appearances": 4,
           "lastSeen": "2026-10-28",
           "latestReason": "算力储能+燃机锅炉+在手订单",
@@ -12233,7 +12272,7 @@
         {
           "code": "601567",
           "name": "三星电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "数据中心",
           "appearances": 3,
           "lastSeen": "2026-09-24",
           "latestReason": "智能电网+荷兰9.49订单+康复连锁",
@@ -12337,7 +12376,7 @@
         {
           "code": "600577",
           "name": "精达股份",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "数据中心",
           "appearances": 2,
           "lastSeen": "2026-09-18",
           "latestReason": "电磁线+人形机器人+数据中心",
@@ -12484,19 +12523,6 @@
           "appearances": 12,
           "lastSeen": "2026-09-14",
           "latestReason": "液冷服务器+氢能源+铝制板翅式换热器",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002918",
-          "name": "蒙娜丽莎",
-          "primaryTheme": "数据中心",
-          "appearances": 6,
-          "lastSeen": "2026-09-14",
-          "latestReason": "装饰建材+先进陶瓷",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -12688,7 +12714,7 @@
         {
           "code": "301489",
           "name": "思泉新材",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "消费电子",
           "appearances": 1,
           "lastSeen": "2026-09-03",
           "latestReason": "液冷服务器+算力散热+消费电子",
@@ -12766,7 +12792,7 @@
         {
           "code": "920223",
           "name": "荣亿精密",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "PCB概念",
           "appearances": 1,
           "lastSeen": "2026-08-31",
           "latestReason": "PCB概念+液冷服务器+汽车零部件",
@@ -13013,7 +13039,7 @@
         {
           "code": "002706",
           "name": "良信股份",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "数据中心",
           "appearances": 5,
           "lastSeen": "2026-08-13",
           "latestReason": "储能",
@@ -13273,7 +13299,7 @@
         {
           "code": "002158",
           "name": "汉钟精机",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "芯片",
           "appearances": 6,
           "lastSeen": "2026-07-27",
           "latestReason": "磁悬浮压缩机+半导体真空泵+光伏真空泵",
@@ -13481,7 +13507,7 @@
         {
           "code": "301202",
           "name": "朗威股份",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "算力",
           "appearances": 1,
           "lastSeen": "2026-07-08",
           "latestReason": "液冷服务器+数据中心+算力",
@@ -13676,7 +13702,7 @@
         {
           "code": "920662",
           "name": "方盛股份",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "风电",
           "appearances": 1,
           "lastSeen": "2026-06-23",
           "latestReason": "液冷服务器+合作维谛技术+风电",
@@ -13858,7 +13884,7 @@
         {
           "code": "688107",
           "name": "安路科技",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "数据中心",
           "appearances": 1,
           "lastSeen": "2026-06-01",
           "latestReason": "数据中心+人形机器人+FPGA芯片",
@@ -13988,7 +14014,7 @@
         {
           "code": "000338",
           "name": "潍柴动力",
-          "primaryTheme": "锂电池概念",
+          "primaryTheme": "数据中心",
           "appearances": 1,
           "lastSeen": "2026-05-06",
           "latestReason": "锂电池概念+订单需求饱满+数据中心",
@@ -14053,7 +14079,7 @@
         {
           "code": "603088",
           "name": "宁波精达",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "机器人概念",
           "appearances": 3,
           "lastSeen": "2026-04-10",
           "latestReason": "液冷服务器+机器人概念+国企改革",
@@ -14092,7 +14118,7 @@
         {
           "code": "301128",
           "name": "强瑞技术",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "芯片",
           "appearances": 1,
           "lastSeen": "2026-03-18",
           "latestReason": "液冷服务器+机器人概念+芯片",
@@ -14196,7 +14222,7 @@
         {
           "code": "300689",
           "name": "澄天伟业",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "芯片",
           "appearances": 1,
           "lastSeen": "2026-01-27",
           "latestReason": "液冷服务器+芯片+智能卡",
@@ -14248,7 +14274,7 @@
         {
           "code": "688125",
           "name": "安达智能",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "AI服务器",
           "appearances": 1,
           "lastSeen": "2026-01-07",
           "latestReason": "人形机器人+AI服务器+半导体",
@@ -14823,7 +14849,7 @@
             "count": 0
           }
         ],
-        "latestPoolDate": "2026-12-21",
+        "latestPoolDate": "2026-12-22",
         "latestBoard": 0,
         "heat": 55
       },
@@ -14870,7 +14896,7 @@
         {
           "code": "002617",
           "name": "露笑科技",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "算力",
           "appearances": 6,
           "lastSeen": "2026-12-18",
           "latestReason": "碳化硅衬底+12英寸突破+半导体材料",
@@ -15039,7 +15065,7 @@
         {
           "code": "601616",
           "name": "广电电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "数据中心",
           "appearances": 7,
           "lastSeen": "2026-11-19",
           "latestReason": "电网设备+数据中心+出口",
@@ -15221,7 +15247,7 @@
         {
           "code": "002922",
           "name": "伊戈尔",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "数据中心",
           "appearances": 8,
           "lastSeen": "2026-11-05",
           "latestReason": "电网设备+数据中心+海外工厂",
@@ -15572,7 +15598,7 @@
         {
           "code": "601567",
           "name": "三星电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "数据中心",
           "appearances": 3,
           "lastSeen": "2026-09-24",
           "latestReason": "智能电网+荷兰9.49订单+康复连锁",
@@ -15975,7 +16001,7 @@
         {
           "code": "002706",
           "name": "良信股份",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "数据中心",
           "appearances": 5,
           "lastSeen": "2026-08-13",
           "latestReason": "储能",
@@ -16222,7 +16248,7 @@
         {
           "code": "300141",
           "name": "和顺电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "商业航天",
           "appearances": 3,
           "lastSeen": "2026-07-23",
           "latestReason": "机器人概念",
@@ -16326,7 +16352,7 @@
         {
           "code": "002857",
           "name": "三晖电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "储能",
           "appearances": 4,
           "lastSeen": "2026-07-20",
           "latestReason": "电网设备+机器人概念+储能",
@@ -16573,7 +16599,7 @@
         {
           "code": "600067",
           "name": "冠城新材",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "人形机器人",
           "appearances": 1,
           "lastSeen": "2026-06-11",
           "latestReason": "电网设备+人形机器人+地产剥离",
@@ -16690,7 +16716,7 @@
         {
           "code": "688663",
           "name": "新风光",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-05-18",
           "latestReason": "电网设备+磁悬浮合作+储能",
@@ -16742,7 +16768,7 @@
         {
           "code": "688226",
           "name": "威腾电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-04-03",
           "latestReason": "电网设备+光模块+储能",
@@ -16833,7 +16859,7 @@
         {
           "code": "300317",
           "name": "珈伟新能",
-          "primaryTheme": "电力",
+          "primaryTheme": "风电",
           "appearances": 3,
           "lastSeen": "2026-03-19",
           "latestReason": "电站收购+光伏照明+国企改革",
@@ -16898,7 +16924,7 @@
         {
           "code": "300880",
           "name": "迦南智能",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-03-04",
           "latestReason": "电网设备+储能+充电桩",
@@ -17103,7 +17129,7 @@
             "count": 0
           }
         ],
-        "latestPoolDate": "2026-12-21",
+        "latestPoolDate": "2026-12-22",
         "latestBoard": 2,
         "heat": 41
       },
@@ -17116,7 +17142,7 @@
           "lastSeen": "2026-12-18",
           "latestReason": "半导体设备+芯慧联增资+工业杀菌剂提价",
           "latestBoard": 2,
-          "latestSealTime": "10:16:50",
+          "latestSealTime": "00:00:00",
           "latestOpens": 0,
           "industry": "农化制品",
           "evidence": "近期涨停样本"
@@ -17397,7 +17423,7 @@
         {
           "code": "603650",
           "name": "彤程新材",
-          "primaryTheme": "光刻机",
+          "primaryTheme": "芯片",
           "appearances": 6,
           "lastSeen": "2026-09-09",
           "latestReason": "光刻机+芯片+国产替代",
@@ -17488,7 +17514,7 @@
         {
           "code": "300576",
           "name": "容大感光",
-          "primaryTheme": "光刻机",
+          "primaryTheme": "PCB概念",
           "appearances": 1,
           "lastSeen": "2026-05-25",
           "latestReason": "光刻机+PCB概念+AI算力",
@@ -17527,7 +17553,7 @@
         {
           "code": "301256",
           "name": "华融化学",
-          "primaryTheme": "光刻机",
+          "primaryTheme": "芯片",
           "appearances": 1,
           "lastSeen": "2026-01-07",
           "latestReason": "光刻机+芯片+氢氧化钾",
@@ -17540,7 +17566,7 @@
         {
           "code": "300331",
           "name": "苏大维格",
-          "primaryTheme": "光刻机",
+          "primaryTheme": "光学光电",
           "appearances": 1,
           "lastSeen": "2026-01-06",
           "latestReason": "光学光电+光刻机+微纳光学",
@@ -17764,7 +17790,7 @@
             "count": 0
           }
         ],
-        "latestPoolDate": "2026-12-21",
+        "latestPoolDate": "2026-12-22",
         "latestBoard": 0,
         "heat": 28
       },
@@ -18575,10 +18601,10 @@
       ],
       "featured": true,
       "metrics": {
-        "sampleAppearances": 1804,
-        "uniqueStocks": 264,
+        "sampleAppearances": 1811,
+        "uniqueStocks": 265,
         "coreCandidates": 10,
-        "recent30Appearances": 37,
+        "recent30Appearances": 38,
         "series": [
           {
             "week": "2026-10-05",
@@ -18626,14 +18652,27 @@
           },
           {
             "week": "2026-12-21",
-            "count": 1
+            "count": 2
           }
         ],
-        "latestPoolDate": "2026-12-21",
+        "latestPoolDate": "2026-12-22",
         "latestBoard": 2,
         "heat": 66
       },
       "stocks": [
+        {
+          "code": "002918",
+          "name": "蒙娜丽莎",
+          "primaryTheme": "数据中心",
+          "appearances": 7,
+          "lastSeen": "2026-12-22",
+          "latestReason": "装饰建材+先进陶瓷",
+          "latestBoard": 1,
+          "latestSealTime": "10:14:48",
+          "latestOpens": 1,
+          "industry": "家居用品",
+          "evidence": "近期涨停样本"
+        },
         {
           "code": "000066",
           "name": "中国长城",
@@ -18641,10 +18680,10 @@
           "appearances": 10,
           "lastSeen": "2026-12-21",
           "latestReason": "CPU",
-          "latestBoard": 1,
-          "latestSealTime": "13:03:27",
-          "latestOpens": 2,
-          "industry": "计算机设",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -18655,7 +18694,7 @@
           "lastSeen": "2026-12-18",
           "latestReason": "半导体设备+芯慧联增资+工业杀菌剂提价",
           "latestBoard": 2,
-          "latestSealTime": "10:16:50",
+          "latestSealTime": "00:00:00",
           "latestOpens": 0,
           "industry": "农化制品",
           "evidence": "近期涨停样本"
@@ -18936,7 +18975,7 @@
         {
           "code": "600171",
           "name": "上海贝岭",
-          "primaryTheme": "存储芯片",
+          "primaryTheme": "光通信",
           "appearances": 3,
           "lastSeen": "2026-12-04",
           "latestReason": "智能电网",
@@ -19053,7 +19092,7 @@
         {
           "code": "300812",
           "name": "易天股份",
-          "primaryTheme": "先进封装",
+          "primaryTheme": "CPO概念",
           "appearances": 3,
           "lastSeen": "2026-11-20",
           "latestReason": "CPO概念+先进封装+扭亏",
@@ -19287,7 +19326,7 @@
         {
           "code": "688757",
           "name": "胜科纳米",
-          "primaryTheme": "先进封装",
+          "primaryTheme": "CPO概念",
           "appearances": 2,
           "lastSeen": "2026-11-18",
           "latestReason": "半导体检测+CPO概念+先进封装",
@@ -20509,7 +20548,7 @@
         {
           "code": "603650",
           "name": "彤程新材",
-          "primaryTheme": "光刻机",
+          "primaryTheme": "芯片",
           "appearances": 6,
           "lastSeen": "2026-09-09",
           "latestReason": "光刻机+芯片+国产替代",
@@ -20951,7 +20990,7 @@
         {
           "code": "002158",
           "name": "汉钟精机",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "芯片",
           "appearances": 6,
           "lastSeen": "2026-07-27",
           "latestReason": "磁悬浮压缩机+半导体真空泵+光伏真空泵",
@@ -20977,7 +21016,7 @@
         {
           "code": "300480",
           "name": "光力科技",
-          "primaryTheme": "先进封装",
+          "primaryTheme": "CPO概念",
           "appearances": 2,
           "lastSeen": "2026-07-24",
           "latestReason": "半导体封测+第三代半导体+订单满产",
@@ -20990,7 +21029,7 @@
         {
           "code": "688618",
           "name": "三旺通信",
-          "primaryTheme": "光纤概念",
+          "primaryTheme": "储能",
           "appearances": 3,
           "lastSeen": "2026-07-23",
           "latestReason": "工业互联+光纤概念+储能",
@@ -21133,7 +21172,7 @@
         {
           "code": "301369",
           "name": "联动科技",
-          "primaryTheme": "存储芯片",
+          "primaryTheme": "半导体",
           "appearances": 1,
           "lastSeen": "2026-07-21",
           "latestReason": "半导体+存储芯片+中报预增",
@@ -21250,7 +21289,7 @@
         {
           "code": "920193",
           "name": "吉和昌",
-          "primaryTheme": "芯片",
+          "primaryTheme": "PCB概念",
           "appearances": 1,
           "lastSeen": "2026-07-03",
           "latestReason": "PCB概念+芯片+电解液",
@@ -21315,7 +21354,7 @@
         {
           "code": "300671",
           "name": "富满微",
-          "primaryTheme": "存储芯片",
+          "primaryTheme": "半导体",
           "appearances": 1,
           "lastSeen": "2026-06-30",
           "latestReason": "半导体+存储芯片+中报预增",
@@ -21679,7 +21718,7 @@
         {
           "code": "300975",
           "name": "商络电子",
-          "primaryTheme": "存储芯片",
+          "primaryTheme": "机器人概念",
           "appearances": 3,
           "lastSeen": "2026-05-28",
           "latestReason": "存储芯片+机器人概念+业绩预增",
@@ -21887,7 +21926,7 @@
         {
           "code": "000056",
           "name": "皇庭国际",
-          "primaryTheme": "新零售",
+          "primaryTheme": "固态电池",
           "appearances": 5,
           "lastSeen": "2026-04-21",
           "latestReason": "新零售+功率半导体+固态电池",
@@ -21926,7 +21965,7 @@
         {
           "code": "301128",
           "name": "强瑞技术",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "芯片",
           "appearances": 1,
           "lastSeen": "2026-03-18",
           "latestReason": "液冷服务器+机器人概念+芯片",
@@ -21978,7 +22017,7 @@
         {
           "code": "300689",
           "name": "澄天伟业",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "芯片",
           "appearances": 1,
           "lastSeen": "2026-01-27",
           "latestReason": "液冷服务器+芯片+智能卡",
@@ -22030,7 +22069,7 @@
         {
           "code": "301256",
           "name": "华融化学",
-          "primaryTheme": "光刻机",
+          "primaryTheme": "芯片",
           "appearances": 1,
           "lastSeen": "2026-01-07",
           "latestReason": "光刻机+芯片+氢氧化钾",
@@ -22056,7 +22095,7 @@
         {
           "code": "688416",
           "name": "恒烁股份",
-          "primaryTheme": "存储芯片",
+          "primaryTheme": "半导体",
           "appearances": 1,
           "lastSeen": "2026-01-05",
           "latestReason": "半导体+存储芯片+AI芯片",
@@ -22221,7 +22260,7 @@
       ],
       "events": [],
       "eventCount": 0,
-      "freshness": "2026-12-21"
+      "freshness": "2026-12-22"
     },
     {
       "id": "compute-service",
@@ -22323,8 +22362,8 @@
             "count": 6
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 1,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 0,
         "heat": 60
       },
       "stocks": [
@@ -22335,10 +22374,10 @@
           "appearances": 15,
           "lastSeen": "2026-12-21",
           "latestReason": "装修装饰+定增+抖音概念",
-          "latestBoard": 1,
-          "latestSealTime": "09:30:17",
-          "latestOpens": 1,
-          "industry": "装修装饰",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -22348,10 +22387,10 @@
           "appearances": 15,
           "lastSeen": "2026-12-21",
           "latestReason": "专业工程",
-          "latestBoard": 1,
-          "latestSealTime": "10:04:59",
-          "latestOpens": 1,
-          "industry": "装修装饰",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -22361,10 +22400,10 @@
           "appearances": 10,
           "lastSeen": "2026-12-21",
           "latestReason": "无人驾驶+上海出租车+间接投资长江存储",
-          "latestBoard": 1,
-          "latestSealTime": "09:30:02",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "铁路公路",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -22374,10 +22413,10 @@
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "AI应用+算力+深圳国资",
-          "latestBoard": 1,
-          "latestSealTime": "09:39:03",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "计算机设",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -22387,10 +22426,10 @@
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "算力租赁+广电5G+国企改革",
-          "latestBoard": 1,
-          "latestSealTime": "11:21:44",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "电视广播",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -22400,16 +22439,16 @@
           "appearances": 3,
           "lastSeen": "2026-12-21",
           "latestReason": "阿里合作+算力租赁+软件服务",
-          "latestBoard": 1,
-          "latestSealTime": "09:44:57",
-          "latestOpens": 1,
-          "industry": "IT服务Ⅱ",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
           "code": "002617",
           "name": "露笑科技",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "算力",
           "appearances": 6,
           "lastSeen": "2026-12-18",
           "latestReason": "碳化硅衬底+12英寸突破+半导体材料",
@@ -22955,7 +22994,7 @@
         {
           "code": "300324",
           "name": "旋极信息",
-          "primaryTheme": "商业航天",
+          "primaryTheme": "算力",
           "appearances": 3,
           "lastSeen": "2026-11-18",
           "latestReason": "AI芯片+行业数据智能+可信大模型",
@@ -23878,7 +23917,7 @@
         {
           "code": "002706",
           "name": "良信股份",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "数据中心",
           "appearances": 5,
           "lastSeen": "2026-08-13",
           "latestReason": "储能",
@@ -24242,7 +24281,7 @@
         {
           "code": "301202",
           "name": "朗威股份",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "算力",
           "appearances": 1,
           "lastSeen": "2026-07-08",
           "latestReason": "液冷服务器+数据中心+算力",
@@ -24294,7 +24333,7 @@
         {
           "code": "300287",
           "name": "飞利信",
-          "primaryTheme": "算力租赁",
+          "primaryTheme": "CPO概念",
           "appearances": 1,
           "lastSeen": "2026-07-01",
           "latestReason": "机器人概念+CPO概念+算力租赁",
@@ -24541,7 +24580,7 @@
         {
           "code": "000010",
           "name": "美丽生态",
-          "primaryTheme": "基础建设",
+          "primaryTheme": "算力",
           "appearances": 4,
           "lastSeen": "2026-04-13",
           "latestReason": "基础建设+园林绿化+算力",
@@ -24915,10 +24954,10 @@
       ],
       "featured": true,
       "metrics": {
-        "sampleAppearances": 1114,
+        "sampleAppearances": 1116,
         "uniqueStocks": 172,
         "coreCandidates": 25,
-        "recent30Appearances": 25,
+        "recent30Appearances": 27,
         "series": [
           {
             "week": "2026-10-05",
@@ -24966,14 +25005,40 @@
           },
           {
             "week": "2026-12-21",
-            "count": 4
+            "count": 6
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 4,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 1,
         "heat": 58
       },
       "stocks": [
+        {
+          "code": "603196",
+          "name": "璞源材料",
+          "primaryTheme": "新零售",
+          "appearances": 5,
+          "lastSeen": "2026-12-22",
+          "latestReason": "锂电池",
+          "latestBoard": 1,
+          "latestSealTime": "14:14:22",
+          "latestOpens": 0,
+          "industry": "电池",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002662",
+          "name": "峰璟股份",
+          "primaryTheme": "锂电池概念",
+          "appearances": 2,
+          "lastSeen": "2026-12-22",
+          "latestReason": "汽车零部件+锂电池概念+中德合资",
+          "latestBoard": 1,
+          "latestSealTime": "09:42:27",
+          "latestOpens": 1,
+          "industry": "汽车零部",
+          "evidence": "近期涨停样本"
+        },
         {
           "code": "603926",
           "name": "铁流股份",
@@ -24981,10 +25046,10 @@
           "appearances": 10,
           "lastSeen": "2026-12-21",
           "latestReason": "机器人概念+新能源电机轴+汽车传动",
-          "latestBoard": 1,
-          "latestSealTime": "11:03:34",
-          "latestOpens": 1,
-          "industry": "汽车零部",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -24994,10 +25059,10 @@
           "appearances": 9,
           "lastSeen": "2026-12-21",
           "latestReason": "电子皮肤",
-          "latestBoard": 1,
-          "latestSealTime": "09:32:12",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "化学制品",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -25007,23 +25072,23 @@
           "appearances": 8,
           "lastSeen": "2026-12-21",
           "latestReason": "量子科技",
-          "latestBoard": 1,
-          "latestSealTime": "09:53:03",
-          "latestOpens": 1,
-          "industry": "照明设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
           "code": "603895",
           "name": "天永智能",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "固态电池",
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "人形机器人+固态电池+锂电池装备",
-          "latestBoard": 1,
-          "latestSealTime": "10:09:48",
-          "latestOpens": 1,
-          "industry": "专用设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -25040,19 +25105,6 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "002045",
-          "name": "国光电器",
-          "primaryTheme": "PCB概念",
-          "appearances": 11,
-          "lastSeen": "2026-12-16",
-          "latestReason": "AI眼镜+智能音箱+PCB概念",
-          "latestBoard": 4,
-          "latestSealTime": "09:30:09",
-          "latestOpens": 18,
-          "industry": "消费电子",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "603399",
           "name": "永杉锂业",
           "primaryTheme": "锂电池概念",
@@ -25066,12 +25118,12 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "603196",
-          "name": "璞源材料",
-          "primaryTheme": "新零售",
-          "appearances": 4,
+          "code": "002045",
+          "name": "国光电器",
+          "primaryTheme": "PCB概念",
+          "appearances": 11,
           "lastSeen": "2026-12-16",
-          "latestReason": "新零售+PAA粘结剂+扭亏",
+          "latestReason": "AI眼镜+智能音箱+PCB概念",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -25209,25 +25261,25 @@
           "evidence": "近期涨停样本"
         },
         {
+          "code": "600135",
+          "name": "乐凯胶片",
+          "primaryTheme": "固态电池",
+          "appearances": 8,
+          "lastSeen": "2026-11-11",
+          "latestReason": "TAC膜+锂电隔膜+航天系",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
           "code": "300473",
           "name": "德尔股份",
           "primaryTheme": "固态电池",
           "appearances": 1,
           "lastSeen": "2026-11-11",
           "latestReason": "机器人概念+固态电池+汽车零部件",
-          "latestBoard": 1,
-          "latestSealTime": "10:00:54",
-          "latestOpens": 1,
-          "industry": "汽车零部",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "600135",
-          "name": "乐凯胶片",
-          "primaryTheme": "商业航天",
-          "appearances": 8,
-          "lastSeen": "2026-11-11",
-          "latestReason": "TAC膜+锂电隔膜+航天系",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -25536,7 +25588,7 @@
         {
           "code": "301513",
           "name": "尚水智能",
-          "primaryTheme": "锂电池概念",
+          "primaryTheme": "固态电池",
           "appearances": 4,
           "lastSeen": "2026-11-03",
           "latestReason": "固态电池设备+锂电智能装备+制浆龙头",
@@ -25549,7 +25601,7 @@
         {
           "code": "301487",
           "name": "盟固利",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "固态电池",
           "appearances": 1,
           "lastSeen": "2026-11-03",
           "latestReason": "人形机器人+三季报增长+固态电池",
@@ -25640,7 +25692,7 @@
         {
           "code": "300584",
           "name": "海辰药业",
-          "primaryTheme": "创新药",
+          "primaryTheme": "固态电池",
           "appearances": 2,
           "lastSeen": "2026-10-23",
           "latestReason": "创新药+固态电池+双主业",
@@ -26888,7 +26940,7 @@
         {
           "code": "688006",
           "name": "杭可科技",
-          "primaryTheme": "半导体设备",
+          "primaryTheme": "固态电池",
           "appearances": 1,
           "lastSeen": "2026-05-28",
           "latestReason": "固态电池+半导体设备+海外营收高增",
@@ -26927,7 +26979,7 @@
         {
           "code": "002091",
           "name": "江苏国泰",
-          "primaryTheme": "锂电池概念",
+          "primaryTheme": "固态电池",
           "appearances": 1,
           "lastSeen": "2026-05-08",
           "latestReason": "锂电池概念+固态电池+国企改革",
@@ -26953,7 +27005,7 @@
         {
           "code": "000338",
           "name": "潍柴动力",
-          "primaryTheme": "锂电池概念",
+          "primaryTheme": "数据中心",
           "appearances": 1,
           "lastSeen": "2026-05-06",
           "latestReason": "锂电池概念+订单需求饱满+数据中心",
@@ -26992,7 +27044,7 @@
         {
           "code": "000056",
           "name": "皇庭国际",
-          "primaryTheme": "新零售",
+          "primaryTheme": "固态电池",
           "appearances": 5,
           "lastSeen": "2026-04-21",
           "latestReason": "新零售+功率半导体+固态电池",
@@ -27122,7 +27174,7 @@
         {
           "code": "920010",
           "name": "凯添燃气",
-          "primaryTheme": "锂电池概念",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-03-03",
           "latestReason": "天然气+储能+锂电池概念",
@@ -27165,19 +27217,6 @@
           "appearances": 2,
           "lastSeen": "2026-02-05",
           "latestReason": "包装印刷",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002662",
-          "name": "峰璟股份",
-          "primaryTheme": "锂电池概念",
-          "appearances": 1,
-          "lastSeen": "2026-01-21",
-          "latestReason": "汽车零部件+锂电池概念+中德合资",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -27601,7 +27640,7 @@
       ],
       "events": [],
       "eventCount": 0,
-      "freshness": "2026-12-21"
+      "freshness": "2026-12-22"
     },
     {
       "id": "optical-link",
@@ -27702,9 +27741,9 @@
             "count": 1
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 1,
-        "heat": 56
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 0,
+        "heat": 55
       },
       "stocks": [
         {
@@ -27714,10 +27753,10 @@
           "appearances": 28,
           "lastSeen": "2026-12-21",
           "latestReason": "光纤概念+数据中心+储能",
-          "latestBoard": 1,
-          "latestSealTime": "09:59:03",
-          "latestOpens": 1,
-          "industry": "通信设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -27918,7 +27957,7 @@
         {
           "code": "600171",
           "name": "上海贝岭",
-          "primaryTheme": "存储芯片",
+          "primaryTheme": "光通信",
           "appearances": 3,
           "lastSeen": "2026-12-04",
           "latestReason": "智能电网",
@@ -28022,7 +28061,7 @@
         {
           "code": "300812",
           "name": "易天股份",
-          "primaryTheme": "先进封装",
+          "primaryTheme": "CPO概念",
           "appearances": 3,
           "lastSeen": "2026-11-20",
           "latestReason": "CPO概念+先进封装+扭亏",
@@ -28074,7 +28113,7 @@
         {
           "code": "688757",
           "name": "胜科纳米",
-          "primaryTheme": "先进封装",
+          "primaryTheme": "CPO概念",
           "appearances": 2,
           "lastSeen": "2026-11-18",
           "latestReason": "半导体检测+CPO概念+先进封装",
@@ -28464,7 +28503,7 @@
         {
           "code": "300504",
           "name": "天邑股份",
-          "primaryTheme": "光纤概念",
+          "primaryTheme": "光通信",
           "appearances": 2,
           "lastSeen": "2026-10-27",
           "latestReason": "光纤概念+光通信+卫星通信",
@@ -29218,7 +29257,7 @@
         {
           "code": "300480",
           "name": "光力科技",
-          "primaryTheme": "先进封装",
+          "primaryTheme": "CPO概念",
           "appearances": 2,
           "lastSeen": "2026-07-24",
           "latestReason": "半导体封测+第三代半导体+订单满产",
@@ -29231,7 +29270,7 @@
         {
           "code": "688618",
           "name": "三旺通信",
-          "primaryTheme": "光纤概念",
+          "primaryTheme": "储能",
           "appearances": 3,
           "lastSeen": "2026-07-23",
           "latestReason": "工业互联+光纤概念+储能",
@@ -29309,7 +29348,7 @@
         {
           "code": "300287",
           "name": "飞利信",
-          "primaryTheme": "算力租赁",
+          "primaryTheme": "CPO概念",
           "appearances": 1,
           "lastSeen": "2026-07-01",
           "latestReason": "机器人概念+CPO概念+算力租赁",
@@ -29387,7 +29426,7 @@
         {
           "code": "300227",
           "name": "光韵达",
-          "primaryTheme": "光纤概念",
+          "primaryTheme": "PCB概念",
           "appearances": 1,
           "lastSeen": "2026-06-25",
           "latestReason": "光纤概念+PCB概念",
@@ -29517,7 +29556,7 @@
         {
           "code": "300292",
           "name": "吴通控股",
-          "primaryTheme": "光纤概念",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-05-12",
           "latestReason": "光纤概念+储能+电信服务",
@@ -30023,8 +30062,8 @@
             "count": 2
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 4,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 0,
         "heat": 51
       },
       "stocks": [
@@ -30035,10 +30074,10 @@
           "appearances": 20,
           "lastSeen": "2026-12-21",
           "latestReason": "机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "10:11:57",
-          "latestOpens": 1,
-          "industry": "通用设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -30048,10 +30087,10 @@
           "appearances": 14,
           "lastSeen": "2026-12-21",
           "latestReason": "光学光电+植物照明+机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "09:36:09",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "照明设备",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -30061,10 +30100,10 @@
           "appearances": 13,
           "lastSeen": "2026-12-17",
           "latestReason": "光学光电+AI照明+工业照明",
-          "latestBoard": 3,
-          "latestSealTime": "09:58:24",
-          "latestOpens": 1,
-          "industry": "照明设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -30087,10 +30126,10 @@
           "appearances": 11,
           "lastSeen": "2026-12-16",
           "latestReason": "AI眼镜+智能音箱+PCB概念",
-          "latestBoard": 4,
-          "latestSealTime": "09:30:09",
-          "latestOpens": 18,
-          "industry": "消费电子",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -30837,7 +30876,7 @@
         {
           "code": "301489",
           "name": "思泉新材",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "消费电子",
           "appearances": 1,
           "lastSeen": "2026-09-03",
           "latestReason": "液冷服务器+算力散热+消费电子",
@@ -31409,7 +31448,7 @@
         {
           "code": "300331",
           "name": "苏大维格",
-          "primaryTheme": "光刻机",
+          "primaryTheme": "光学光电",
           "appearances": 1,
           "lastSeen": "2026-01-06",
           "latestReason": "光学光电+光刻机+微纳光学",
@@ -31785,7 +31824,7 @@
           "observed": true,
           "appearances": 11,
           "lastSeen": "2026-12-16",
-          "latestBoard": 4
+          "latestBoard": 0
         },
         {
           "name": "佳禾智能",
@@ -32051,10 +32090,10 @@
       ],
       "featured": true,
       "metrics": {
-        "sampleAppearances": 689,
+        "sampleAppearances": 690,
         "uniqueStocks": 178,
         "coreCandidates": 0,
-        "recent30Appearances": 11,
+        "recent30Appearances": 12,
         "series": [
           {
             "week": "2026-10-05",
@@ -32102,14 +32141,27 @@
           },
           {
             "week": "2026-12-21",
-            "count": 2
+            "count": 3
           }
         ],
-        "latestPoolDate": "2026-12-21",
+        "latestPoolDate": "2026-12-22",
         "latestBoard": 1,
-        "heat": 50
+        "heat": 51
       },
       "stocks": [
+        {
+          "code": "000908",
+          "name": "石药景峰",
+          "primaryTheme": "创新药",
+          "appearances": 5,
+          "lastSeen": "2026-12-22",
+          "latestReason": "创新药+心脑血管+抗肿瘤",
+          "latestBoard": 1,
+          "latestSealTime": "09:31:27",
+          "latestOpens": 0,
+          "industry": "化学制药",
+          "evidence": "近期涨停样本"
+        },
         {
           "code": "002317",
           "name": "众生药业",
@@ -32117,10 +32169,10 @@
           "appearances": 9,
           "lastSeen": "2026-12-21",
           "latestReason": "创新药+减肥药+抗流感",
-          "latestBoard": 1,
-          "latestSealTime": "10:56:18",
-          "latestOpens": 1,
-          "industry": "中药Ⅱ",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -32130,10 +32182,10 @@
           "appearances": 6,
           "lastSeen": "2026-12-21",
           "latestReason": "创新药",
-          "latestBoard": 1,
-          "latestSealTime": "09:37:15",
-          "latestOpens": 2,
-          "industry": "化学制药",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -32462,19 +32514,6 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "301080",
-          "name": "百普赛斯",
-          "primaryTheme": "创新药",
-          "appearances": 3,
-          "lastSeen": "2026-10-28",
-          "latestReason": "创新药+AI蛋白质设计+CGT",
-          "latestBoard": 1,
-          "latestSealTime": "11:20:48",
-          "latestOpens": 0,
-          "industry": "生物制品",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "300006",
           "name": "莱美药业",
           "primaryTheme": "创新药",
@@ -32494,6 +32533,19 @@
           "appearances": 6,
           "lastSeen": "2026-10-28",
           "latestReason": "创新药+中药+回购注销",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "301080",
+          "name": "百普赛斯",
+          "primaryTheme": "创新药",
+          "appearances": 3,
+          "lastSeen": "2026-10-28",
+          "latestReason": "创新药+AI蛋白质设计+CGT",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -32568,7 +32620,7 @@
         {
           "code": "300584",
           "name": "海辰药业",
-          "primaryTheme": "创新药",
+          "primaryTheme": "固态电池",
           "appearances": 2,
           "lastSeen": "2026-10-23",
           "latestReason": "创新药+固态电池+双主业",
@@ -33309,7 +33361,7 @@
         {
           "code": "688238",
           "name": "和元生物",
-          "primaryTheme": "医疗服务",
+          "primaryTheme": "创新药",
           "appearances": 2,
           "lastSeen": "2026-08-20",
           "latestReason": "细胞基因治疗CDMO+再生医学+AI制药",
@@ -33736,19 +33788,6 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "000908",
-          "name": "石药景峰",
-          "primaryTheme": "创新药",
-          "appearances": 4,
-          "lastSeen": "2026-08-06",
-          "latestReason": "创新药+心脑血管+抗肿瘤",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "002422",
           "name": "科伦药业",
           "primaryTheme": "创新药",
@@ -34093,10 +34132,10 @@
           "appearances": 1,
           "lastSeen": "2026-06-18",
           "latestReason": "创新药+CDMO+在手订单增长",
-          "latestBoard": 1,
-          "latestSealTime": "10:36:03",
-          "latestOpens": 2,
-          "industry": "医疗服务",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -34414,7 +34453,7 @@
         {
           "code": "300238",
           "name": "冠昊生物",
-          "primaryTheme": "创新药",
+          "primaryTheme": "医疗器械",
           "appearances": 1,
           "lastSeen": "2026-01-05",
           "latestReason": "人脑工程+医疗器械+创新药",
@@ -34428,7 +34467,7 @@
       "coreStocks": [],
       "events": [],
       "eventCount": 0,
-      "freshness": "2026-12-21"
+      "freshness": "2026-12-22"
     },
     {
       "id": "new-retail",
@@ -34476,10 +34515,10 @@
       ],
       "featured": false,
       "metrics": {
-        "sampleAppearances": 1211,
+        "sampleAppearances": 1213,
         "uniqueStocks": 222,
         "coreCandidates": 0,
-        "recent30Appearances": 44,
+        "recent30Appearances": 46,
         "series": [
           {
             "week": "2026-10-05",
@@ -34527,38 +34566,38 @@
           },
           {
             "week": "2026-12-21",
-            "count": 4
+            "count": 6
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 2,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 3,
         "heat": 67
       },
       "stocks": [
         {
-          "code": "002432",
-          "name": "九安医疗",
+          "code": "603696",
+          "name": "安记食品",
           "primaryTheme": "新零售",
-          "appearances": 21,
-          "lastSeen": "2026-12-21",
-          "latestReason": "新零售",
+          "appearances": 11,
+          "lastSeen": "2026-12-22",
+          "latestReason": "大消费+调味品+一季报增长",
           "latestBoard": 1,
-          "latestSealTime": "11:18:30",
-          "latestOpens": 3,
-          "industry": "医疗器械",
+          "latestSealTime": "10:53:49",
+          "latestOpens": 0,
+          "industry": "调味发酵",
           "evidence": "近期涨停样本"
         },
         {
-          "code": "603221",
-          "name": "爱丽家居",
-          "primaryTheme": "家居用品",
-          "appearances": 9,
-          "lastSeen": "2026-12-21",
-          "latestReason": "PVC弹性地板+北美产能+Home Depot供应链",
+          "code": "603196",
+          "name": "璞源材料",
+          "primaryTheme": "新零售",
+          "appearances": 5,
+          "lastSeen": "2026-12-22",
+          "latestReason": "锂电池",
           "latestBoard": 1,
-          "latestSealTime": "10:18:26",
+          "latestSealTime": "14:14:22",
           "latestOpens": 0,
-          "industry": "家居用品",
+          "industry": "电池",
           "evidence": "近期涨停样本"
         },
         {
@@ -34568,10 +34607,36 @@
           "appearances": 6,
           "lastSeen": "2026-12-21",
           "latestReason": "健康零食+IP经济+腾讯概念",
-          "latestBoard": 1,
-          "latestSealTime": "10:43:08",
-          "latestOpens": 0,
+          "latestBoard": 2,
+          "latestSealTime": "10:03:13",
+          "latestOpens": 1,
           "industry": "休闲食品",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "002432",
+          "name": "九安医疗",
+          "primaryTheme": "新零售",
+          "appearances": 21,
+          "lastSeen": "2026-12-21",
+          "latestReason": "新零售",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603221",
+          "name": "爱丽家居",
+          "primaryTheme": "家居用品",
+          "appearances": 9,
+          "lastSeen": "2026-12-21",
+          "latestReason": "PVC弹性地板+北美产能+Home Depot供应链",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -34581,10 +34646,10 @@
           "appearances": 4,
           "lastSeen": "2026-12-21",
           "latestReason": "短剧游戏+IP文创+国企改革",
-          "latestBoard": 1,
-          "latestSealTime": "09:34:54",
-          "latestOpens": 1,
-          "industry": "广告营销",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -34594,9 +34659,9 @@
           "appearances": 3,
           "lastSeen": "2026-12-18",
           "latestReason": "新零售+国企改革",
-          "latestBoard": 2,
-          "latestSealTime": "09:25:00",
-          "latestOpens": 0,
+          "latestBoard": 3,
+          "latestSealTime": "09:30:12",
+          "latestOpens": 1,
           "industry": "旅游及景",
           "evidence": "近期涨停样本"
         },
@@ -34653,19 +34718,6 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "603196",
-          "name": "璞源材料",
-          "primaryTheme": "新零售",
-          "appearances": 4,
-          "lastSeen": "2026-12-16",
-          "latestReason": "新零售+PAA粘结剂+扭亏",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "000759",
           "name": "中百集团",
           "primaryTheme": "新零售",
@@ -34698,19 +34750,6 @@
           "appearances": 11,
           "lastSeen": "2026-12-11",
           "latestReason": "粮食概念+大健康食品+国企改革",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "603696",
-          "name": "安记食品",
-          "primaryTheme": "新零售",
-          "appearances": 10,
-          "lastSeen": "2026-12-11",
-          "latestReason": "大消费+调味品+一季报增长",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -37138,7 +37177,7 @@
         {
           "code": "000056",
           "name": "皇庭国际",
-          "primaryTheme": "新零售",
+          "primaryTheme": "固态电池",
           "appearances": 5,
           "lastSeen": "2026-04-21",
           "latestReason": "新零售+功率半导体+固态电池",
@@ -37496,10 +37535,10 @@
       ],
       "featured": false,
       "metrics": {
-        "sampleAppearances": 1662,
+        "sampleAppearances": 1663,
         "uniqueStocks": 299,
         "coreCandidates": 32,
-        "recent30Appearances": 58,
+        "recent30Appearances": 59,
         "series": [
           {
             "week": "2026-10-05",
@@ -37547,14 +37586,27 @@
           },
           {
             "week": "2026-12-21",
-            "count": 18
+            "count": 19
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 3,
-        "heat": 72
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 1,
+        "heat": 71
       },
       "stocks": [
+        {
+          "code": "002642",
+          "name": "荣联科技",
+          "primaryTheme": "AI应用",
+          "appearances": 6,
+          "lastSeen": "2026-12-22",
+          "latestReason": "华为昇腾",
+          "latestBoard": 1,
+          "latestSealTime": "13:17:15",
+          "latestOpens": 3,
+          "industry": "IT服务Ⅱ",
+          "evidence": "近期涨停样本"
+        },
         {
           "code": "603039",
           "name": "泛微网络",
@@ -37562,10 +37614,10 @@
           "appearances": 12,
           "lastSeen": "2026-12-21",
           "latestReason": "AI智能体+信创+一季报增长",
-          "latestBoard": 1,
-          "latestSealTime": "10:55:07",
-          "latestOpens": 2,
-          "industry": "软件开发",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37575,10 +37627,10 @@
           "appearances": 12,
           "lastSeen": "2026-12-21",
           "latestReason": "软件服务",
-          "latestBoard": 1,
-          "latestSealTime": "09:34:58",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "软件开发",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37588,10 +37640,10 @@
           "appearances": 12,
           "lastSeen": "2026-12-21",
           "latestReason": "PCB概念+智慧水务+AI应用",
-          "latestBoard": 1,
-          "latestSealTime": "11:19:04",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "专用设备",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37601,10 +37653,10 @@
           "appearances": 12,
           "lastSeen": "2026-12-21",
           "latestReason": "AI运维+数据中心运维+短剧营销",
-          "latestBoard": 1,
-          "latestSealTime": "09:45:56",
-          "latestOpens": 4,
-          "industry": "IT服务Ⅱ",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37614,10 +37666,10 @@
           "appearances": 11,
           "lastSeen": "2026-12-21",
           "latestReason": "AI营销+液冷泵+半导体",
-          "latestBoard": 1,
-          "latestSealTime": "11:16:42",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "广告营销",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37627,10 +37679,10 @@
           "appearances": 11,
           "lastSeen": "2026-12-21",
           "latestReason": "AI营销+财税数字化+业绩增长",
-          "latestBoard": 1,
-          "latestSealTime": "09:39:34",
-          "latestOpens": 1,
-          "industry": "IT服务Ⅱ",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37640,10 +37692,10 @@
           "appearances": 10,
           "lastSeen": "2026-12-21",
           "latestReason": "影视院线+AI影视+知识产权运营",
-          "latestBoard": 1,
-          "latestSealTime": "10:03:26",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "影视院线",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37653,10 +37705,10 @@
           "appearances": 10,
           "lastSeen": "2026-12-21",
           "latestReason": "AI漫剧+出版发行+国企改革",
-          "latestBoard": 1,
-          "latestSealTime": "10:31:58",
-          "latestOpens": 1,
-          "industry": "出版",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37666,10 +37718,10 @@
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "量子科技",
-          "latestBoard": 1,
-          "latestSealTime": "10:13:03",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "IT服务Ⅱ",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37679,10 +37731,10 @@
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "文化传媒+数据中心+国企改革",
-          "latestBoard": 1,
-          "latestSealTime": "09:40:54",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "电视广播",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37692,10 +37744,10 @@
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "AI应用+算力+深圳国资",
-          "latestBoard": 1,
-          "latestSealTime": "09:39:03",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "计算机设",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37705,10 +37757,10 @@
           "appearances": 5,
           "lastSeen": "2026-12-21",
           "latestReason": "AI智能体+数字人民币+亏损收窄",
-          "latestBoard": 1,
-          "latestSealTime": "14:37:23",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "IT服务Ⅱ",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37718,10 +37770,10 @@
           "appearances": 4,
           "lastSeen": "2026-12-21",
           "latestReason": "短剧游戏+IP文创+国企改革",
-          "latestBoard": 1,
-          "latestSealTime": "09:34:54",
-          "latestOpens": 1,
-          "industry": "广告营销",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37731,10 +37783,10 @@
           "appearances": 4,
           "lastSeen": "2026-12-21",
           "latestReason": "软件服务+金融科技+数字人民币",
-          "latestBoard": 1,
-          "latestSealTime": "10:57:09",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "软件开发",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37744,10 +37796,10 @@
           "appearances": 4,
           "lastSeen": "2026-12-21",
           "latestReason": "AI智能体+AI智能体+亏损收窄",
-          "latestBoard": 1,
-          "latestSealTime": "09:31:50",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "软件开发",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37757,10 +37809,10 @@
           "appearances": 4,
           "lastSeen": "2026-12-21",
           "latestReason": "AI医疗概念+AI智能体+机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "10:05:40",
-          "latestOpens": 3,
-          "industry": "自动化设",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37770,10 +37822,10 @@
           "appearances": 3,
           "lastSeen": "2026-12-21",
           "latestReason": "阿里合作+算力租赁+软件服务",
-          "latestBoard": 1,
-          "latestSealTime": "09:44:57",
-          "latestOpens": 1,
-          "industry": "IT服务Ⅱ",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -37783,19 +37835,19 @@
           "appearances": 2,
           "lastSeen": "2026-12-21",
           "latestReason": "布局半导体检测 +电子市场+物业管理",
-          "latestBoard": 1,
-          "latestSealTime": "14:25:12",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "一般零售",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
-          "code": "002642",
-          "name": "荣联科技",
-          "primaryTheme": "AI应用",
-          "appearances": 5,
-          "lastSeen": "2026-12-18",
-          "latestReason": "软件服务+AI应用+国企改革",
+          "code": "001229",
+          "name": "魅视科技",
+          "primaryTheme": "商业航天",
+          "appearances": 14,
+          "lastSeen": "2026-12-17",
+          "latestReason": "AI视觉+边缘计算+光纤KVMS",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -37809,19 +37861,6 @@
           "appearances": 13,
           "lastSeen": "2026-12-17",
           "latestReason": "光学光电+AI照明+工业照明",
-          "latestBoard": 3,
-          "latestSealTime": "09:58:24",
-          "latestOpens": 1,
-          "industry": "照明设备",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "001229",
-          "name": "魅视科技",
-          "primaryTheme": "商业航天",
-          "appearances": 14,
-          "lastSeen": "2026-12-17",
-          "latestReason": "AI视觉+边缘计算+光纤KVMS",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -38910,7 +38949,7 @@
         {
           "code": "688109",
           "name": "品茗科技",
-          "primaryTheme": "机器人概念",
+          "primaryTheme": "AI智能体",
           "appearances": 2,
           "lastSeen": "2026-11-05",
           "latestReason": "机器人概念+AI智能体",
@@ -39014,7 +39053,7 @@
         {
           "code": "000681",
           "name": "视觉中国",
-          "primaryTheme": "AI营销",
+          "primaryTheme": "AI智能体",
           "appearances": 7,
           "lastSeen": "2026-11-02",
           "latestReason": "AI营销+AI智能体+MiniMax上市",
@@ -39573,7 +39612,7 @@
         {
           "code": "301025",
           "name": "读客文化",
-          "primaryTheme": "短剧游戏",
+          "primaryTheme": "文化传媒",
           "appearances": 3,
           "lastSeen": "2026-10-15",
           "latestReason": "即梦AI+短剧游戏+文化传媒",
@@ -40470,7 +40509,7 @@
         {
           "code": "600588",
           "name": "用友网络",
-          "primaryTheme": "AI应用",
+          "primaryTheme": "AI智能体",
           "appearances": 4,
           "lastSeen": "2026-07-31",
           "latestReason": "AI智能体+AI应用+SaaS",
@@ -40587,7 +40626,7 @@
         {
           "code": "002602",
           "name": "世纪华通",
-          "primaryTheme": "AI应用",
+          "primaryTheme": "游戏",
           "appearances": 1,
           "lastSeen": "2026-07-29",
           "latestReason": "游戏+半年报预增+AI应用",
@@ -41042,7 +41081,7 @@
         {
           "code": "300232",
           "name": "洲明科技",
-          "primaryTheme": "机器人概念",
+          "primaryTheme": "AI智能体",
           "appearances": 1,
           "lastSeen": "2026-03-05",
           "latestReason": "MicroLED+AI智能体+机器人概念",
@@ -41131,25 +41170,25 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "300921",
-          "name": "南凌科技",
-          "primaryTheme": "AI智能体",
-          "appearances": 1,
-          "lastSeen": "2026-01-26",
-          "latestReason": "AI智能体",
-          "latestBoard": 1,
-          "latestSealTime": "14:46:54",
-          "latestOpens": 0,
-          "industry": "通信服务",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "300639",
           "name": "凯普生物",
           "primaryTheme": "AI智能体",
           "appearances": 1,
           "lastSeen": "2026-01-26",
           "latestReason": "尼帕病毒+AI智能体",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "300921",
+          "name": "南凌科技",
+          "primaryTheme": "AI智能体",
+          "appearances": 1,
+          "lastSeen": "2026-01-26",
+          "latestReason": "AI智能体",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -41276,7 +41315,7 @@
         {
           "code": "688080",
           "name": "映翰通",
-          "primaryTheme": "机器人概念",
+          "primaryTheme": "AI智能体",
           "appearances": 1,
           "lastSeen": "2026-01-14",
           "latestReason": "工业互联+AI智能体+机器人概念",
@@ -41300,19 +41339,6 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "300229",
-          "name": "拓尔思",
-          "primaryTheme": "AI智能体",
-          "appearances": 1,
-          "lastSeen": "2026-01-12",
-          "latestReason": "AI智能体+全栈AI",
-          "latestBoard": 1,
-          "latestSealTime": "10:52:54",
-          "latestOpens": 0,
-          "industry": "软件开发",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "002555",
           "name": "三七互娱",
           "primaryTheme": "AI智能体",
@@ -41332,6 +41358,19 @@
           "appearances": 2,
           "lastSeen": "2026-01-12",
           "latestReason": "数据中心",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "300229",
+          "name": "拓尔思",
+          "primaryTheme": "AI智能体",
+          "appearances": 1,
+          "lastSeen": "2026-01-12",
+          "latestReason": "AI智能体+全栈AI",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -41562,7 +41601,7 @@
           "observed": true,
           "appearances": 12,
           "lastSeen": "2026-12-21",
-          "latestBoard": 1
+          "latestBoard": 0
         },
         {
           "name": "昆仑万维",
@@ -41654,7 +41693,7 @@
           "observed": true,
           "appearances": 11,
           "lastSeen": "2026-12-21",
-          "latestBoard": 1
+          "latestBoard": 0
         },
         {
           "name": "引力传媒",
@@ -41938,7 +41977,7 @@
           "observed": true,
           "appearances": 10,
           "lastSeen": "2026-12-21",
-          "latestBoard": 1
+          "latestBoard": 0
         },
         {
           "name": "博纳影业",
@@ -41988,7 +42027,7 @@
       ],
       "events": [],
       "eventCount": 0,
-      "freshness": "2026-12-21"
+      "freshness": "2026-12-22"
     },
     {
       "id": "commercial-space",
@@ -42035,10 +42074,10 @@
       ],
       "featured": false,
       "metrics": {
-        "sampleAppearances": 1835,
+        "sampleAppearances": 1836,
         "uniqueStocks": 292,
         "coreCandidates": 37,
-        "recent30Appearances": 53,
+        "recent30Appearances": 54,
         "series": [
           {
             "week": "2026-10-05",
@@ -42086,64 +42125,25 @@
           },
           {
             "week": "2026-12-21",
-            "count": 5
+            "count": 6
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 1,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 2,
         "heat": 70
       },
       "stocks": [
         {
-          "code": "000066",
-          "name": "中国长城",
-          "primaryTheme": "AI服务器",
-          "appearances": 10,
-          "lastSeen": "2026-12-21",
-          "latestReason": "CPU",
+          "code": "002366",
+          "name": "融发核电",
+          "primaryTheme": "可控核聚变",
+          "appearances": 7,
+          "lastSeen": "2026-12-22",
+          "latestReason": "可控核聚变+核电装备+国企改革",
           "latestBoard": 1,
-          "latestSealTime": "13:03:27",
-          "latestOpens": 2,
-          "industry": "计算机设",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "603051",
-          "name": "鹿山新材",
-          "primaryTheme": "人形机器人",
-          "appearances": 9,
-          "lastSeen": "2026-12-21",
-          "latestReason": "电子皮肤",
-          "latestBoard": 1,
-          "latestSealTime": "09:32:12",
-          "latestOpens": 0,
-          "industry": "化学制品",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "603135",
-          "name": "中重科技",
-          "primaryTheme": "机器人概念",
-          "appearances": 6,
-          "lastSeen": "2026-12-21",
-          "latestReason": "机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "14:48:35",
-          "latestOpens": 0,
-          "industry": "专用设备",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "003029",
-          "name": "吉大正元",
-          "primaryTheme": "商业航天",
-          "appearances": 5,
-          "lastSeen": "2026-12-21",
-          "latestReason": "数字货币+密码安全+商业航天",
-          "latestBoard": 1,
-          "latestSealTime": "09:30:54",
-          "latestOpens": 0,
-          "industry": "软件开发",
+          "latestSealTime": "10:27:03",
+          "latestOpens": 1,
+          "industry": "其他电源",
           "evidence": "近期涨停样本"
         },
         {
@@ -42153,10 +42153,62 @@
           "appearances": 4,
           "lastSeen": "2026-12-21",
           "latestReason": "商业航天",
-          "latestBoard": 1,
-          "latestSealTime": "10:18:31",
-          "latestOpens": 1,
+          "latestBoard": 2,
+          "latestSealTime": "09:37:27",
+          "latestOpens": 2,
           "industry": "军工电子",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "000066",
+          "name": "中国长城",
+          "primaryTheme": "AI服务器",
+          "appearances": 10,
+          "lastSeen": "2026-12-21",
+          "latestReason": "CPU",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603051",
+          "name": "鹿山新材",
+          "primaryTheme": "人形机器人",
+          "appearances": 9,
+          "lastSeen": "2026-12-21",
+          "latestReason": "电子皮肤",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603135",
+          "name": "中重科技",
+          "primaryTheme": "机器人概念",
+          "appearances": 6,
+          "lastSeen": "2026-12-21",
+          "latestReason": "机器人概念",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "003029",
+          "name": "吉大正元",
+          "primaryTheme": "商业航天",
+          "appearances": 5,
+          "lastSeen": "2026-12-21",
+          "latestReason": "数字货币+密码安全+商业航天",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -42734,7 +42786,7 @@
         {
           "code": "300812",
           "name": "易天股份",
-          "primaryTheme": "先进封装",
+          "primaryTheme": "CPO概念",
           "appearances": 3,
           "lastSeen": "2026-11-20",
           "latestReason": "CPO概念+先进封装+扭亏",
@@ -42786,7 +42838,7 @@
         {
           "code": "300324",
           "name": "旋极信息",
-          "primaryTheme": "商业航天",
+          "primaryTheme": "算力",
           "appearances": 3,
           "lastSeen": "2026-11-18",
           "latestReason": "AI芯片+行业数据智能+可信大模型",
@@ -42916,7 +42968,7 @@
         {
           "code": "600135",
           "name": "乐凯胶片",
-          "primaryTheme": "商业航天",
+          "primaryTheme": "固态电池",
           "appearances": 8,
           "lastSeen": "2026-11-11",
           "latestReason": "TAC膜+锂电隔膜+航天系",
@@ -43449,7 +43501,7 @@
         {
           "code": "300504",
           "name": "天邑股份",
-          "primaryTheme": "光纤概念",
+          "primaryTheme": "光通信",
           "appearances": 2,
           "lastSeen": "2026-10-27",
           "latestReason": "光纤概念+光通信+卫星通信",
@@ -44136,19 +44188,6 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "002366",
-          "name": "融发核电",
-          "primaryTheme": "可控核聚变",
-          "appearances": 6,
-          "lastSeen": "2026-08-26",
-          "latestReason": "可控核聚变+核电装备+国企改革",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "688143",
           "name": "长盈通",
           "primaryTheme": "商业航天",
@@ -44437,7 +44476,7 @@
         {
           "code": "300141",
           "name": "和顺电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "商业航天",
           "appearances": 3,
           "lastSeen": "2026-07-23",
           "latestReason": "机器人概念",
@@ -44775,7 +44814,7 @@
         {
           "code": "300129",
           "name": "泰胜风能",
-          "primaryTheme": "风电设备",
+          "primaryTheme": "商业航天",
           "appearances": 2,
           "lastSeen": "2026-07-03",
           "latestReason": "风电设备+商业航天+广州国资",
@@ -46450,7 +46489,7 @@
       ],
       "events": [],
       "eventCount": 0,
-      "freshness": "2026-12-21"
+      "freshness": "2026-12-22"
     },
     {
       "id": "energy-storage",
@@ -46551,9 +46590,9 @@
             "count": 4
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 1,
-        "heat": 61
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 0,
+        "heat": 60
       },
       "stocks": [
         {
@@ -46563,10 +46602,10 @@
           "appearances": 28,
           "lastSeen": "2026-12-21",
           "latestReason": "光纤概念+数据中心+储能",
-          "latestBoard": 1,
-          "latestSealTime": "09:59:03",
-          "latestOpens": 1,
-          "industry": "通信设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -46576,10 +46615,10 @@
           "appearances": 15,
           "lastSeen": "2026-12-21",
           "latestReason": "专业工程",
-          "latestBoard": 1,
-          "latestSealTime": "10:04:59",
-          "latestOpens": 1,
-          "industry": "装修装饰",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -46589,10 +46628,10 @@
           "appearances": 14,
           "lastSeen": "2026-12-21",
           "latestReason": "光学光电+植物照明+机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "09:36:09",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "照明设备",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -46602,10 +46641,10 @@
           "appearances": 12,
           "lastSeen": "2026-12-21",
           "latestReason": "光伏设备+TOPCon电池+储能",
-          "latestBoard": 1,
-          "latestSealTime": "10:29:21",
-          "latestOpens": 1,
-          "industry": "光伏设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -47183,7 +47222,7 @@
         {
           "code": "002922",
           "name": "伊戈尔",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "数据中心",
           "appearances": 8,
           "lastSeen": "2026-11-05",
           "latestReason": "电网设备+数据中心+海外工厂",
@@ -47196,7 +47235,7 @@
         {
           "code": "603063",
           "name": "禾望电气",
-          "primaryTheme": "风电设备",
+          "primaryTheme": "储能",
           "appearances": 8,
           "lastSeen": "2026-11-05",
           "latestReason": "风电设备+储能+氢能",
@@ -47287,7 +47326,7 @@
         {
           "code": "603115",
           "name": "海星股份",
-          "primaryTheme": "储能",
+          "primaryTheme": "AI服务器",
           "appearances": 30,
           "lastSeen": "2026-11-04",
           "latestReason": "工业金属",
@@ -47508,7 +47547,7 @@
         {
           "code": "002534",
           "name": "西子洁能",
-          "primaryTheme": "储能",
+          "primaryTheme": "可控核聚变",
           "appearances": 4,
           "lastSeen": "2026-10-28",
           "latestReason": "算力储能+燃机锅炉+在手订单",
@@ -48210,7 +48249,7 @@
         {
           "code": "002706",
           "name": "良信股份",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "数据中心",
           "appearances": 5,
           "lastSeen": "2026-08-13",
           "latestReason": "储能",
@@ -48431,7 +48470,7 @@
         {
           "code": "688618",
           "name": "三旺通信",
-          "primaryTheme": "光纤概念",
+          "primaryTheme": "储能",
           "appearances": 3,
           "lastSeen": "2026-07-23",
           "latestReason": "工业互联+光纤概念+储能",
@@ -48470,7 +48509,7 @@
         {
           "code": "002857",
           "name": "三晖电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "储能",
           "appearances": 4,
           "lastSeen": "2026-07-20",
           "latestReason": "电网设备+机器人概念+储能",
@@ -48886,7 +48925,7 @@
         {
           "code": "688663",
           "name": "新风光",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-05-18",
           "latestReason": "电网设备+磁悬浮合作+储能",
@@ -48899,7 +48938,7 @@
         {
           "code": "300292",
           "name": "吴通控股",
-          "primaryTheme": "光纤概念",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-05-12",
           "latestReason": "光纤概念+储能+电信服务",
@@ -49016,7 +49055,7 @@
         {
           "code": "002060",
           "name": "广东建工",
-          "primaryTheme": "基础建设",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-04-15",
           "latestReason": "基础建设+储能+抽水蓄能",
@@ -49055,7 +49094,7 @@
         {
           "code": "688226",
           "name": "威腾电气",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-04-03",
           "latestReason": "电网设备+光模块+储能",
@@ -49133,7 +49172,7 @@
         {
           "code": "300317",
           "name": "珈伟新能",
-          "primaryTheme": "电力",
+          "primaryTheme": "风电",
           "appearances": 3,
           "lastSeen": "2026-03-19",
           "latestReason": "电站收购+光伏照明+国企改革",
@@ -49172,7 +49211,7 @@
         {
           "code": "300880",
           "name": "迦南智能",
-          "primaryTheme": "电网设备",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-03-04",
           "latestReason": "电网设备+储能+充电桩",
@@ -49185,7 +49224,7 @@
         {
           "code": "920010",
           "name": "凯添燃气",
-          "primaryTheme": "锂电池概念",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-03-03",
           "latestReason": "天然气+储能+锂电池概念",
@@ -49635,10 +49674,10 @@
       ],
       "featured": false,
       "metrics": {
-        "sampleAppearances": 1233,
+        "sampleAppearances": 1234,
         "uniqueStocks": 175,
         "coreCandidates": 56,
-        "recent30Appearances": 20,
+        "recent30Appearances": 21,
         "series": [
           {
             "week": "2026-10-05",
@@ -49686,14 +49725,27 @@
           },
           {
             "week": "2026-12-21",
-            "count": 2
+            "count": 3
           }
         ],
-        "latestPoolDate": "2026-12-21",
+        "latestPoolDate": "2026-12-22",
         "latestBoard": 2,
         "heat": 56
       },
       "stocks": [
+        {
+          "code": "003026",
+          "name": "中晶科技",
+          "primaryTheme": "半导体",
+          "appearances": 7,
+          "lastSeen": "2026-12-22",
+          "latestReason": "半导体",
+          "latestBoard": 1,
+          "latestSealTime": "09:36:48",
+          "latestOpens": 4,
+          "industry": "半导体",
+          "evidence": "近期涨停样本"
+        },
         {
           "code": "002903",
           "name": "宇环数控",
@@ -49701,10 +49753,10 @@
           "appearances": 20,
           "lastSeen": "2026-12-21",
           "latestReason": "机器人概念",
-          "latestBoard": 1,
-          "latestSealTime": "10:11:57",
-          "latestOpens": 1,
-          "industry": "通用设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -49714,10 +49766,10 @@
           "appearances": 11,
           "lastSeen": "2026-12-21",
           "latestReason": "AI营销+液冷泵+半导体",
-          "latestBoard": 1,
-          "latestSealTime": "11:16:42",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "广告营销",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -49728,7 +49780,7 @@
           "lastSeen": "2026-12-18",
           "latestReason": "半导体设备+芯慧联增资+工业杀菌剂提价",
           "latestBoard": 2,
-          "latestSealTime": "10:16:50",
+          "latestSealTime": "00:00:00",
           "latestOpens": 0,
           "industry": "农化制品",
           "evidence": "近期涨停样本"
@@ -50670,19 +50722,6 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "003026",
-          "name": "中晶科技",
-          "primaryTheme": "半导体",
-          "appearances": 6,
-          "lastSeen": "2026-10-28",
-          "latestReason": "半导体",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "688252",
           "name": "天德钰",
           "primaryTheme": "半导体",
@@ -51400,7 +51439,7 @@
         {
           "code": "301369",
           "name": "联动科技",
-          "primaryTheme": "存储芯片",
+          "primaryTheme": "半导体",
           "appearances": 1,
           "lastSeen": "2026-07-21",
           "latestReason": "半导体+存储芯片+中报预增",
@@ -51465,7 +51504,7 @@
         {
           "code": "300671",
           "name": "富满微",
-          "primaryTheme": "存储芯片",
+          "primaryTheme": "半导体",
           "appearances": 1,
           "lastSeen": "2026-06-30",
           "latestReason": "半导体+存储芯片+中报预增",
@@ -51647,7 +51686,7 @@
         {
           "code": "300964",
           "name": "本川智能",
-          "primaryTheme": "机器人概念",
+          "primaryTheme": "PCB概念",
           "appearances": 3,
           "lastSeen": "2026-06-16",
           "latestReason": "元器件",
@@ -51712,7 +51751,7 @@
         {
           "code": "688006",
           "name": "杭可科技",
-          "primaryTheme": "半导体设备",
+          "primaryTheme": "固态电池",
           "appearances": 1,
           "lastSeen": "2026-05-28",
           "latestReason": "固态电池+半导体设备+海外营收高增",
@@ -51933,7 +51972,7 @@
         {
           "code": "688125",
           "name": "安达智能",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "AI服务器",
           "appearances": 1,
           "lastSeen": "2026-01-07",
           "latestReason": "人形机器人+AI服务器+半导体",
@@ -51959,7 +51998,7 @@
         {
           "code": "688416",
           "name": "恒烁股份",
-          "primaryTheme": "存储芯片",
+          "primaryTheme": "半导体",
           "appearances": 1,
           "lastSeen": "2026-01-05",
           "latestReason": "半导体+存储芯片+AI芯片",
@@ -52820,7 +52859,7 @@
       ],
       "events": [],
       "eventCount": 0,
-      "freshness": "2026-12-21"
+      "freshness": "2026-12-22"
     },
     {
       "id": "advanced-pcb",
@@ -52924,8 +52963,8 @@
             "count": 1
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 4,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 0,
         "heat": 55
       },
       "stocks": [
@@ -52936,10 +52975,10 @@
           "appearances": 12,
           "lastSeen": "2026-12-21",
           "latestReason": "PCB概念+智慧水务+AI应用",
-          "latestBoard": 1,
-          "latestSealTime": "11:19:04",
+          "latestBoard": 0,
+          "latestSealTime": "",
           "latestOpens": 0,
-          "industry": "专用设备",
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -52975,10 +53014,10 @@
           "appearances": 11,
           "lastSeen": "2026-12-16",
           "latestReason": "AI眼镜+智能音箱+PCB概念",
-          "latestBoard": 4,
-          "latestSealTime": "09:30:09",
-          "latestOpens": 18,
-          "industry": "消费电子",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -54128,7 +54167,7 @@
         {
           "code": "920223",
           "name": "荣亿精密",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "PCB概念",
           "appearances": 1,
           "lastSeen": "2026-08-31",
           "latestReason": "PCB概念+液冷服务器+汽车零部件",
@@ -54492,7 +54531,7 @@
         {
           "code": "920193",
           "name": "吉和昌",
-          "primaryTheme": "芯片",
+          "primaryTheme": "PCB概念",
           "appearances": 1,
           "lastSeen": "2026-07-03",
           "latestReason": "PCB概念+芯片+电解液",
@@ -54570,7 +54609,7 @@
         {
           "code": "300227",
           "name": "光韵达",
-          "primaryTheme": "光纤概念",
+          "primaryTheme": "PCB概念",
           "appearances": 1,
           "lastSeen": "2026-06-25",
           "latestReason": "光纤概念+PCB概念",
@@ -54713,7 +54752,7 @@
         {
           "code": "300964",
           "name": "本川智能",
-          "primaryTheme": "机器人概念",
+          "primaryTheme": "PCB概念",
           "appearances": 3,
           "lastSeen": "2026-06-16",
           "latestReason": "元器件",
@@ -54778,7 +54817,7 @@
         {
           "code": "300221",
           "name": "银禧科技",
-          "primaryTheme": "机器人概念",
+          "primaryTheme": "PCB概念",
           "appearances": 1,
           "lastSeen": "2026-06-09",
           "latestReason": "PCB概念+PPO树脂+机器人概念",
@@ -54830,7 +54869,7 @@
         {
           "code": "300576",
           "name": "容大感光",
-          "primaryTheme": "光刻机",
+          "primaryTheme": "PCB概念",
           "appearances": 1,
           "lastSeen": "2026-05-25",
           "latestReason": "光刻机+PCB概念+AI算力",
@@ -55218,37 +55257,11 @@
             "count": 4
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 3,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 4,
         "heat": 53
       },
       "stocks": [
-        {
-          "code": "600234",
-          "name": "科新发展",
-          "primaryTheme": "算力租赁",
-          "appearances": 15,
-          "lastSeen": "2026-12-21",
-          "latestReason": "装修装饰+定增+抖音概念",
-          "latestBoard": 1,
-          "latestSealTime": "09:30:17",
-          "latestOpens": 1,
-          "industry": "装修装饰",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "603955",
-          "name": "灵动股份",
-          "primaryTheme": "机器人概念",
-          "appearances": 11,
-          "lastSeen": "2026-12-21",
-          "latestReason": "羽毛球机器人+宠物经济+定增完成",
-          "latestBoard": 1,
-          "latestSealTime": "09:39:09",
-          "latestOpens": 0,
-          "industry": "基础建设",
-          "evidence": "近期涨停样本"
-        },
         {
           "code": "000736",
           "name": "中交发展",
@@ -55256,8 +55269,8 @@
           "appearances": 7,
           "lastSeen": "2026-12-21",
           "latestReason": "房地产开发+更名+数据中心",
-          "latestBoard": 1,
-          "latestSealTime": "13:00:06",
+          "latestBoard": 2,
+          "latestSealTime": "09:30:00",
           "latestOpens": 0,
           "industry": "房地产服",
           "evidence": "近期涨停样本"
@@ -55269,10 +55282,36 @@
           "appearances": 2,
           "lastSeen": "2026-12-21",
           "latestReason": "装修装饰+城市更新+国企改革",
-          "latestBoard": 1,
-          "latestSealTime": "09:30:00",
+          "latestBoard": 2,
+          "latestSealTime": "09:25:00",
           "latestOpens": 0,
           "industry": "装修装饰",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "600234",
+          "name": "科新发展",
+          "primaryTheme": "算力租赁",
+          "appearances": 15,
+          "lastSeen": "2026-12-21",
+          "latestReason": "装修装饰+定增+抖音概念",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
+          "evidence": "近期涨停样本"
+        },
+        {
+          "code": "603955",
+          "name": "灵动股份",
+          "primaryTheme": "机器人概念",
+          "appearances": 11,
+          "lastSeen": "2026-12-21",
+          "latestReason": "羽毛球机器人+宠物经济+定增完成",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -55308,7 +55347,7 @@
           "appearances": 7,
           "lastSeen": "2026-12-17",
           "latestReason": "房地产开发+股权收购+精密传动",
-          "latestBoard": 3,
+          "latestBoard": 4,
           "latestSealTime": "09:25:00",
           "latestOpens": 0,
           "industry": "房地产开",
@@ -56721,7 +56760,7 @@
         {
           "code": "002060",
           "name": "广东建工",
-          "primaryTheme": "基础建设",
+          "primaryTheme": "储能",
           "appearances": 1,
           "lastSeen": "2026-04-15",
           "latestReason": "基础建设+储能+抽水蓄能",
@@ -56734,7 +56773,7 @@
         {
           "code": "000010",
           "name": "美丽生态",
-          "primaryTheme": "基础建设",
+          "primaryTheme": "算力",
           "appearances": 4,
           "lastSeen": "2026-04-13",
           "latestReason": "基础建设+园林绿化+算力",
@@ -56913,10 +56952,10 @@
       ],
       "featured": false,
       "metrics": {
-        "sampleAppearances": 678,
+        "sampleAppearances": 679,
         "uniqueStocks": 101,
         "coreCandidates": 27,
-        "recent30Appearances": 19,
+        "recent30Appearances": 20,
         "series": [
           {
             "week": "2026-10-05",
@@ -56964,14 +57003,27 @@
           },
           {
             "week": "2026-12-21",
-            "count": 1
+            "count": 2
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 3,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 1,
         "heat": 52
       },
       "stocks": [
+        {
+          "code": "002366",
+          "name": "融发核电",
+          "primaryTheme": "可控核聚变",
+          "appearances": 7,
+          "lastSeen": "2026-12-22",
+          "latestReason": "可控核聚变+核电装备+国企改革",
+          "latestBoard": 1,
+          "latestSealTime": "10:27:03",
+          "latestOpens": 1,
+          "industry": "其他电源",
+          "evidence": "近期涨停样本"
+        },
         {
           "code": "600391",
           "name": "航发科技",
@@ -56979,10 +57031,10 @@
           "appearances": 16,
           "lastSeen": "2026-12-21",
           "latestReason": "航空装备",
-          "latestBoard": 1,
-          "latestSealTime": "11:19:25",
-          "latestOpens": 1,
-          "industry": "航空装备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -57005,10 +57057,10 @@
           "appearances": 13,
           "lastSeen": "2026-12-17",
           "latestReason": "光学光电+AI照明+工业照明",
-          "latestBoard": 3,
-          "latestSealTime": "09:58:24",
-          "latestOpens": 1,
-          "industry": "照明设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -57378,7 +57430,7 @@
         {
           "code": "002534",
           "name": "西子洁能",
-          "primaryTheme": "储能",
+          "primaryTheme": "可控核聚变",
           "appearances": 4,
           "lastSeen": "2026-10-28",
           "latestReason": "算力储能+燃机锅炉+在手订单",
@@ -57391,7 +57443,7 @@
         {
           "code": "002611",
           "name": "东方精工",
-          "primaryTheme": "人形机器人",
+          "primaryTheme": "可控核聚变",
           "appearances": 2,
           "lastSeen": "2026-10-28",
           "latestReason": "人形机器人+具身智能+可控核聚变",
@@ -57590,19 +57642,6 @@
           "appearances": 7,
           "lastSeen": "2026-08-27",
           "latestReason": "航空装备+摘帽+无人机",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
-          "code": "002366",
-          "name": "融发核电",
-          "primaryTheme": "可控核聚变",
-          "appearances": 6,
-          "lastSeen": "2026-08-26",
-          "latestReason": "可控核聚变+核电装备+国企改革",
           "latestBoard": 0,
           "latestSealTime": "",
           "latestOpens": 0,
@@ -58695,7 +58734,7 @@
       ],
       "events": [],
       "eventCount": 0,
-      "freshness": "2026-12-21"
+      "freshness": "2026-12-22"
     },
     {
       "id": "wind-power",
@@ -58743,10 +58782,10 @@
       ],
       "featured": false,
       "metrics": {
-        "sampleAppearances": 622,
+        "sampleAppearances": 623,
         "uniqueStocks": 89,
         "coreCandidates": 18,
-        "recent30Appearances": 14,
+        "recent30Appearances": 15,
         "series": [
           {
             "week": "2026-10-05",
@@ -58794,14 +58833,27 @@
           },
           {
             "week": "2026-12-21",
-            "count": 1
+            "count": 2
           }
         ],
-        "latestPoolDate": "2026-12-21",
+        "latestPoolDate": "2026-12-22",
         "latestBoard": 1,
-        "heat": 48
+        "heat": 49
       },
       "stocks": [
+        {
+          "code": "000795",
+          "name": "英洛华",
+          "primaryTheme": "人形机器人",
+          "appearances": 4,
+          "lastSeen": "2026-12-22",
+          "latestReason": "风电",
+          "latestBoard": 1,
+          "latestSealTime": "10:17:36",
+          "latestOpens": 3,
+          "industry": "金属新材",
+          "evidence": "近期涨停样本"
+        },
         {
           "code": "605289",
           "name": "罗曼股份",
@@ -58809,10 +58861,10 @@
           "appearances": 15,
           "lastSeen": "2026-12-21",
           "latestReason": "专业工程",
-          "latestBoard": 1,
-          "latestSealTime": "10:04:59",
-          "latestOpens": 1,
-          "industry": "装修装饰",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -59078,7 +59130,7 @@
         {
           "code": "603063",
           "name": "禾望电气",
-          "primaryTheme": "风电设备",
+          "primaryTheme": "储能",
           "appearances": 8,
           "lastSeen": "2026-11-05",
           "latestReason": "风电设备+储能+氢能",
@@ -59453,19 +59505,6 @@
           "evidence": "近期涨停样本"
         },
         {
-          "code": "000795",
-          "name": "英洛华",
-          "primaryTheme": "人形机器人",
-          "appearances": 3,
-          "lastSeen": "2026-08-25",
-          "latestReason": "风电",
-          "latestBoard": 0,
-          "latestSealTime": "",
-          "latestOpens": 0,
-          "industry": "",
-          "evidence": "近期涨停样本"
-        },
-        {
           "code": "605286",
           "name": "同力天启",
           "primaryTheme": "储能",
@@ -59741,7 +59780,7 @@
         {
           "code": "300129",
           "name": "泰胜风能",
-          "primaryTheme": "风电设备",
+          "primaryTheme": "商业航天",
           "appearances": 2,
           "lastSeen": "2026-07-03",
           "latestReason": "风电设备+商业航天+广州国资",
@@ -59806,7 +59845,7 @@
         {
           "code": "920662",
           "name": "方盛股份",
-          "primaryTheme": "液冷服务器",
+          "primaryTheme": "风电",
           "appearances": 1,
           "lastSeen": "2026-06-23",
           "latestReason": "液冷服务器+合作维谛技术+风电",
@@ -59923,7 +59962,7 @@
         {
           "code": "300317",
           "name": "珈伟新能",
-          "primaryTheme": "电力",
+          "primaryTheme": "风电",
           "appearances": 3,
           "lastSeen": "2026-03-19",
           "latestReason": "电站收购+光伏照明+国企改革",
@@ -60234,7 +60273,7 @@
       ],
       "events": [],
       "eventCount": 0,
-      "freshness": "2026-12-21"
+      "freshness": "2026-12-22"
     },
     {
       "id": "brain-computer",
@@ -60334,7 +60373,7 @@
             "count": 0
           }
         ],
-        "latestPoolDate": "2026-12-21",
+        "latestPoolDate": "2026-12-22",
         "latestBoard": 0,
         "heat": 42
       },
@@ -60758,7 +60797,7 @@
         {
           "code": "300238",
           "name": "冠昊生物",
-          "primaryTheme": "创新药",
+          "primaryTheme": "医疗器械",
           "appearances": 1,
           "lastSeen": "2026-01-05",
           "latestReason": "人脑工程+医疗器械+创新药",
@@ -60990,8 +61029,8 @@
             "count": 1
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 1,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 0,
         "heat": 41
       },
       "stocks": [
@@ -61002,10 +61041,10 @@
           "appearances": 21,
           "lastSeen": "2026-12-21",
           "latestReason": "新零售",
-          "latestBoard": 1,
-          "latestSealTime": "11:18:30",
-          "latestOpens": 3,
-          "industry": "医疗器械",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -61388,7 +61427,7 @@
         {
           "code": "688238",
           "name": "和元生物",
-          "primaryTheme": "医疗服务",
+          "primaryTheme": "创新药",
           "appearances": 2,
           "lastSeen": "2026-08-20",
           "latestReason": "细胞基因治疗CDMO+再生医学+AI制药",
@@ -61856,7 +61895,7 @@
         {
           "code": "300238",
           "name": "冠昊生物",
-          "primaryTheme": "创新药",
+          "primaryTheme": "医疗器械",
           "appearances": 1,
           "lastSeen": "2026-01-05",
           "latestReason": "人脑工程+医疗器械+创新药",
@@ -62011,8 +62050,8 @@
             "count": 1
           }
         ],
-        "latestPoolDate": "2026-12-21",
-        "latestBoard": 1,
+        "latestPoolDate": "2026-12-22",
+        "latestBoard": 0,
         "heat": 37
       },
       "stocks": [
@@ -62023,10 +62062,10 @@
           "appearances": 12,
           "lastSeen": "2026-12-21",
           "latestReason": "光伏设备+TOPCon电池+储能",
-          "latestBoard": 1,
-          "latestSealTime": "10:29:21",
-          "latestOpens": 1,
-          "industry": "光伏设备",
+          "latestBoard": 0,
+          "latestSealTime": "",
+          "latestOpens": 0,
+          "industry": "",
           "evidence": "近期涨停样本"
         },
         {
@@ -63116,7 +63155,7 @@
             "count": 0
           }
         ],
-        "latestPoolDate": "2026-12-21",
+        "latestPoolDate": "2026-12-22",
         "latestBoard": 0,
         "heat": 30
       },
@@ -63737,16 +63776,448 @@
   ],
   "stocks": [
     {
+      "code": "603178",
+      "name": "圣龙股份",
+      "primaryTheme": "机器人概念",
+      "appearances": 11,
+      "lastSeen": "2026-12-22",
+      "latestReason": "机器人关节驱动+飞行汽车+泵类",
+      "latestBoard": 1,
+      "latestSealTime": "09:32:26",
+      "latestOpens": 0,
+      "industry": "汽车零部",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "autonomous-driving",
+        "robotics"
+      ],
+      "themeNames": [
+        "智能驾驶与FSD",
+        "人形机器人"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "603696",
+      "name": "安记食品",
+      "primaryTheme": "新零售",
+      "appearances": 11,
+      "lastSeen": "2026-12-22",
+      "latestReason": "大消费+调味品+一季报增长",
+      "latestBoard": 1,
+      "latestSealTime": "10:53:49",
+      "latestOpens": 0,
+      "industry": "调味发酵",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "new-retail"
+      ],
+      "themeNames": [
+        "新零售与黄金消费"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "002366",
+      "name": "融发核电",
+      "primaryTheme": "可控核聚变",
+      "appearances": 7,
+      "lastSeen": "2026-12-22",
+      "latestReason": "可控核聚变+核电装备+国企改革",
+      "latestBoard": 1,
+      "latestSealTime": "10:27:03",
+      "latestOpens": 1,
+      "industry": "其他电源",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "robotics",
+        "commercial-space",
+        "fusion"
+      ],
+      "themeNames": [
+        "人形机器人",
+        "商业航天",
+        "可控核聚变"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "002918",
+      "name": "蒙娜丽莎",
+      "primaryTheme": "数据中心",
+      "appearances": 7,
+      "lastSeen": "2026-12-22",
+      "latestReason": "装饰建材+先进陶瓷",
+      "latestBoard": 1,
+      "latestSealTime": "10:14:48",
+      "latestOpens": 1,
+      "industry": "家居用品",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "ai-infra",
+        "memory-advanced-packaging"
+      ],
+      "themeNames": [
+        "AI算力基建",
+        "存储与先进封装"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "003026",
+      "name": "中晶科技",
+      "primaryTheme": "半导体",
+      "appearances": 7,
+      "lastSeen": "2026-12-22",
+      "latestReason": "半导体",
+      "latestBoard": 1,
+      "latestSealTime": "09:36:48",
+      "latestOpens": 4,
+      "industry": "半导体",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "semiconductor"
+      ],
+      "themeNames": [
+        "半导体设备与芯片"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "603677",
+      "name": "奇精机械",
+      "primaryTheme": "机器人概念",
+      "appearances": 6,
+      "lastSeen": "2026-12-22",
+      "latestReason": "机器人概念",
+      "latestBoard": 1,
+      "latestSealTime": "09:33:24",
+      "latestOpens": 1,
+      "industry": "家电零部",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "robotics"
+      ],
+      "themeNames": [
+        "人形机器人"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "002642",
+      "name": "荣联科技",
+      "primaryTheme": "AI应用",
+      "appearances": 6,
+      "lastSeen": "2026-12-22",
+      "latestReason": "华为昇腾",
+      "latestBoard": 1,
+      "latestSealTime": "13:17:15",
+      "latestOpens": 3,
+      "industry": "IT服务Ⅱ",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "603196",
+      "name": "璞源材料",
+      "primaryTheme": "新零售",
+      "appearances": 5,
+      "lastSeen": "2026-12-22",
+      "latestReason": "锂电池",
+      "latestBoard": 1,
+      "latestSealTime": "14:14:22",
+      "latestOpens": 0,
+      "industry": "电池",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solid-state-battery",
+        "new-retail"
+      ],
+      "themeNames": [
+        "固态电池",
+        "新零售与黄金消费"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "000908",
+      "name": "石药景峰",
+      "primaryTheme": "创新药",
+      "appearances": 5,
+      "lastSeen": "2026-12-22",
+      "latestReason": "创新药+心脑血管+抗肿瘤",
+      "latestBoard": 1,
+      "latestSealTime": "09:31:27",
+      "latestOpens": 0,
+      "industry": "化学制药",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "innovative-drug"
+      ],
+      "themeNames": [
+        "创新药"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "000795",
+      "name": "英洛华",
+      "primaryTheme": "人形机器人",
+      "appearances": 4,
+      "lastSeen": "2026-12-22",
+      "latestReason": "风电",
+      "latestBoard": 1,
+      "latestSealTime": "10:17:36",
+      "latestOpens": 3,
+      "industry": "金属新材",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "robotics",
+        "wind-power"
+      ],
+      "themeNames": [
+        "人形机器人",
+        "风电与海风"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "002406",
+      "name": "远东传动",
+      "primaryTheme": "机器人概念",
+      "appearances": 4,
+      "lastSeen": "2026-12-22",
+      "latestReason": "汽车零部件+参股黄河信产+机器人",
+      "latestBoard": 1,
+      "latestSealTime": "13:30:57",
+      "latestOpens": 0,
+      "industry": "汽车零部",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "robotics"
+      ],
+      "themeNames": [
+        "人形机器人"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "603352",
+      "name": "至信股份",
+      "primaryTheme": "机器人概念",
+      "appearances": 2,
+      "lastSeen": "2026-12-22",
+      "latestReason": "汽车冲焊件+机器人+新能源",
+      "latestBoard": 1,
+      "latestSealTime": "09:53:07",
+      "latestOpens": 0,
+      "industry": "汽车零部",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "robotics"
+      ],
+      "themeNames": [
+        "人形机器人"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "002662",
+      "name": "峰璟股份",
+      "primaryTheme": "锂电池概念",
+      "appearances": 2,
+      "lastSeen": "2026-12-22",
+      "latestReason": "汽车零部件+锂电池概念+中德合资",
+      "latestBoard": 1,
+      "latestSealTime": "09:42:27",
+      "latestOpens": 1,
+      "industry": "汽车零部",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solid-state-battery"
+      ],
+      "themeNames": [
+        "固态电池"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "002101",
+      "name": "广东鸿图",
+      "primaryTheme": "机器人概念",
+      "appearances": 1,
+      "lastSeen": "2026-12-22",
+      "latestReason": "机器人概念",
+      "latestBoard": 1,
+      "latestSealTime": "09:41:18",
+      "latestOpens": 0,
+      "industry": "汽车零部",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "robotics"
+      ],
+      "themeNames": [
+        "人形机器人"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "605118",
+      "name": "力鼎光电",
+      "primaryTheme": "机器人概念",
+      "appearances": 11,
+      "lastSeen": "2026-12-21",
+      "latestReason": "光学镜头+机器视觉+低空经济",
+      "latestBoard": 2,
+      "latestSealTime": "09:25:02",
+      "latestOpens": 7,
+      "industry": "计算机设",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "robotics"
+      ],
+      "themeNames": [
+        "人形机器人"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "000736",
+      "name": "中交发展",
+      "primaryTheme": "房地产开发",
+      "appearances": 7,
+      "lastSeen": "2026-12-21",
+      "latestReason": "房地产开发+更名+数据中心",
+      "latestBoard": 2,
+      "latestSealTime": "09:30:00",
+      "latestOpens": 0,
+      "industry": "房地产服",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "ai-infra",
+        "real-estate"
+      ],
+      "themeNames": [
+        "AI算力基建",
+        "地产与基建"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "603777",
+      "name": "来伊份",
+      "primaryTheme": "新零售",
+      "appearances": 6,
+      "lastSeen": "2026-12-21",
+      "latestReason": "健康零食+IP经济+腾讯概念",
+      "latestBoard": 2,
+      "latestSealTime": "10:03:13",
+      "latestOpens": 1,
+      "industry": "休闲食品",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "new-retail"
+      ],
+      "themeNames": [
+        "新零售与黄金消费"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "603712",
+      "name": "七一二",
+      "primaryTheme": "商业航天",
+      "appearances": 4,
+      "lastSeen": "2026-12-21",
+      "latestReason": "商业航天",
+      "latestBoard": 2,
+      "latestSealTime": "09:37:27",
+      "latestOpens": 2,
+      "industry": "军工电子",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "commercial-space"
+      ],
+      "themeNames": [
+        "商业航天"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "002482",
+      "name": "广田集团",
+      "primaryTheme": "装修装饰",
+      "appearances": 2,
+      "lastSeen": "2026-12-21",
+      "latestReason": "装修装饰+城市更新+国企改革",
+      "latestBoard": 2,
+      "latestSealTime": "09:25:00",
+      "latestOpens": 0,
+      "industry": "装修装饰",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "real-estate"
+      ],
+      "themeNames": [
+        "地产与基建"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "002491",
       "name": "通鼎互联",
       "primaryTheme": "数据中心",
       "appearances": 28,
       "lastSeen": "2026-12-21",
       "latestReason": "光纤概念+数据中心+储能",
-      "latestBoard": 1,
-      "latestSealTime": "09:59:03",
-      "latestOpens": 1,
-      "industry": "通信设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "ai-infra",
@@ -63769,10 +64240,10 @@
       "appearances": 21,
       "lastSeen": "2026-12-21",
       "latestReason": "新零售",
-      "latestBoard": 1,
-      "latestSealTime": "11:18:30",
-      "latestOpens": 3,
-      "industry": "医疗器械",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "new-retail",
@@ -63793,10 +64264,10 @@
       "appearances": 20,
       "lastSeen": "2026-12-21",
       "latestReason": "机器人概念",
-      "latestBoard": 1,
-      "latestSealTime": "10:11:57",
-      "latestOpens": 1,
-      "industry": "通用设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics",
@@ -63819,10 +64290,10 @@
       "appearances": 16,
       "lastSeen": "2026-12-21",
       "latestReason": "柔性传感器+人形机器人+功能性涂布",
-      "latestBoard": 1,
-      "latestSealTime": "10:36:17",
-      "latestOpens": 3,
-      "industry": "塑料",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics"
@@ -63841,10 +64312,10 @@
       "appearances": 16,
       "lastSeen": "2026-12-21",
       "latestReason": "航空装备",
-      "latestBoard": 1,
-      "latestSealTime": "11:19:25",
-      "latestOpens": 1,
-      "industry": "航空装备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "fusion"
@@ -63863,10 +64334,10 @@
       "appearances": 15,
       "lastSeen": "2026-12-21",
       "latestReason": "专业工程",
-      "latestBoard": 1,
-      "latestSealTime": "10:04:59",
-      "latestOpens": 1,
-      "industry": "装修装饰",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "ai-infra",
@@ -63891,10 +64362,10 @@
       "appearances": 15,
       "lastSeen": "2026-12-21",
       "latestReason": "装修装饰+定增+抖音概念",
-      "latestBoard": 1,
-      "latestSealTime": "09:30:17",
-      "latestOpens": 1,
-      "industry": "装修装饰",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "compute-service",
@@ -63915,10 +64386,10 @@
       "appearances": 14,
       "lastSeen": "2026-12-21",
       "latestReason": "光学光电+植物照明+机器人概念",
-      "latestBoard": 1,
-      "latestSealTime": "09:36:09",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "照明设备",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics",
@@ -63941,10 +64412,10 @@
       "appearances": 12,
       "lastSeen": "2026-12-21",
       "latestReason": "软件服务",
-      "latestBoard": 1,
-      "latestSealTime": "09:34:58",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "软件开发",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "post-quantum",
@@ -63965,10 +64436,10 @@
       "appearances": 12,
       "lastSeen": "2026-12-21",
       "latestReason": "量子科技",
-      "latestBoard": 1,
-      "latestSealTime": "10:16:54",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "软件开发",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics"
@@ -63987,10 +64458,10 @@
       "appearances": 12,
       "lastSeen": "2026-12-21",
       "latestReason": "PCB概念+智慧水务+AI应用",
-      "latestBoard": 1,
-      "latestSealTime": "11:19:04",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "专用设备",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics",
@@ -64015,10 +64486,10 @@
       "appearances": 12,
       "lastSeen": "2026-12-21",
       "latestReason": "AI运维+数据中心运维+短剧营销",
-      "latestBoard": 1,
-      "latestSealTime": "09:45:56",
-      "latestOpens": 4,
-      "industry": "IT服务Ⅱ",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "ai-infra",
@@ -64039,10 +64510,10 @@
       "appearances": 12,
       "lastSeen": "2026-12-21",
       "latestReason": "AI智能体+信创+一季报增长",
-      "latestBoard": 1,
-      "latestSealTime": "10:55:07",
-      "latestOpens": 2,
-      "industry": "软件开发",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "media-ai"
@@ -64062,10 +64533,10 @@
       "appearances": 12,
       "lastSeen": "2026-12-21",
       "latestReason": "光伏设备+TOPCon电池+储能",
-      "latestBoard": 1,
-      "latestSealTime": "10:29:21",
-      "latestOpens": 1,
-      "industry": "光伏设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "energy-storage",
@@ -64086,10 +64557,10 @@
       "appearances": 11,
       "lastSeen": "2026-12-21",
       "latestReason": "羽毛球机器人+宠物经济+定增完成",
-      "latestBoard": 1,
-      "latestSealTime": "09:39:09",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "基础建设",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics",
@@ -64104,38 +64575,16 @@
       ]
     },
     {
-      "code": "605118",
-      "name": "力鼎光电",
-      "primaryTheme": "机器人概念",
-      "appearances": 11,
-      "lastSeen": "2026-12-21",
-      "latestReason": "光学镜头+机器视觉+低空经济",
-      "latestBoard": 1,
-      "latestSealTime": "09:30:18",
-      "latestOpens": 0,
-      "industry": "计算机设",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "robotics"
-      ],
-      "themeNames": [
-        "人形机器人"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "002131",
       "name": "利欧股份",
       "primaryTheme": "AI营销",
       "appearances": 11,
       "lastSeen": "2026-12-21",
       "latestReason": "AI营销+液冷泵+半导体",
-      "latestBoard": 1,
-      "latestSealTime": "11:16:42",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "广告营销",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "media-ai",
@@ -64157,10 +64606,10 @@
       "appearances": 11,
       "lastSeen": "2026-12-21",
       "latestReason": "AI营销+财税数字化+业绩增长",
-      "latestBoard": 1,
-      "latestSealTime": "09:39:34",
-      "latestOpens": 1,
-      "industry": "IT服务Ⅱ",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "media-ai"
@@ -64179,10 +64628,10 @@
       "appearances": 10,
       "lastSeen": "2026-12-21",
       "latestReason": "无人驾驶+上海出租车+间接投资长江存储",
-      "latestBoard": 1,
-      "latestSealTime": "09:30:02",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "铁路公路",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "autonomous-driving",
@@ -64205,10 +64654,10 @@
       "appearances": 10,
       "lastSeen": "2026-12-21",
       "latestReason": "机器人概念+新能源电机轴+汽车传动",
-      "latestBoard": 1,
-      "latestSealTime": "11:03:34",
-      "latestOpens": 1,
-      "industry": "汽车零部",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics",
@@ -64229,10 +64678,10 @@
       "appearances": 10,
       "lastSeen": "2026-12-21",
       "latestReason": "CPU",
-      "latestBoard": 1,
-      "latestSealTime": "13:03:27",
-      "latestOpens": 2,
-      "industry": "计算机设",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "ai-infra",
@@ -64255,10 +64704,10 @@
       "appearances": 10,
       "lastSeen": "2026-12-21",
       "latestReason": "影视院线+AI影视+知识产权运营",
-      "latestBoard": 1,
-      "latestSealTime": "10:03:26",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "影视院线",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "media-ai"
@@ -64278,10 +64727,10 @@
       "appearances": 10,
       "lastSeen": "2026-12-21",
       "latestReason": "AI漫剧+出版发行+国企改革",
-      "latestBoard": 1,
-      "latestSealTime": "10:31:58",
-      "latestOpens": 1,
-      "industry": "出版",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "media-ai"
@@ -64300,10 +64749,10 @@
       "appearances": 9,
       "lastSeen": "2026-12-21",
       "latestReason": "电子皮肤",
-      "latestBoard": 1,
-      "latestSealTime": "09:32:12",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "化学制品",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics",
@@ -64326,10 +64775,10 @@
       "appearances": 9,
       "lastSeen": "2026-12-21",
       "latestReason": "机器人概念+精密结构件+云母制品",
-      "latestBoard": 1,
-      "latestSealTime": "09:59:13",
-      "latestOpens": 1,
-      "industry": "汽车零部",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics"
@@ -64348,10 +64797,10 @@
       "appearances": 9,
       "lastSeen": "2026-12-21",
       "latestReason": "创新药+减肥药+抗流感",
-      "latestBoard": 1,
-      "latestSealTime": "10:56:18",
-      "latestOpens": 1,
-      "industry": "中药Ⅱ",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "innovative-drug"
@@ -64370,10 +64819,10 @@
       "appearances": 9,
       "lastSeen": "2026-12-21",
       "latestReason": "PVC弹性地板+北美产能+Home Depot供应链",
-      "latestBoard": 1,
-      "latestSealTime": "10:18:26",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "家居用品",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "new-retail"
@@ -64392,10 +64841,10 @@
       "appearances": 8,
       "lastSeen": "2026-12-21",
       "latestReason": "量子科技",
-      "latestBoard": 1,
-      "latestSealTime": "09:53:03",
-      "latestOpens": 1,
-      "industry": "照明设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "solid-state-battery"
@@ -64414,10 +64863,10 @@
       "appearances": 7,
       "lastSeen": "2026-12-21",
       "latestReason": "量子科技",
-      "latestBoard": 1,
-      "latestSealTime": "10:13:03",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "IT服务Ⅱ",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "post-quantum",
@@ -64438,10 +64887,10 @@
       "appearances": 7,
       "lastSeen": "2026-12-21",
       "latestReason": "机器人概念+工业缝纫机+海外市场",
-      "latestBoard": 1,
-      "latestSealTime": "10:55:21",
-      "latestOpens": 1,
-      "industry": "专用设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics"
@@ -64456,14 +64905,14 @@
     {
       "code": "603895",
       "name": "天永智能",
-      "primaryTheme": "人形机器人",
+      "primaryTheme": "固态电池",
       "appearances": 7,
       "lastSeen": "2026-12-21",
       "latestReason": "人形机器人+固态电池+锂电池装备",
-      "latestBoard": 1,
-      "latestSealTime": "10:09:48",
-      "latestOpens": 1,
-      "industry": "专用设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics",
@@ -64478,40 +64927,16 @@
       ]
     },
     {
-      "code": "000736",
-      "name": "中交发展",
-      "primaryTheme": "房地产开发",
-      "appearances": 7,
-      "lastSeen": "2026-12-21",
-      "latestReason": "房地产开发+更名+数据中心",
-      "latestBoard": 1,
-      "latestSealTime": "13:00:06",
-      "latestOpens": 0,
-      "industry": "房地产服",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "ai-infra",
-        "real-estate"
-      ],
-      "themeNames": [
-        "AI算力基建",
-        "地产与基建"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "002238",
       "name": "天威视讯",
       "primaryTheme": "数据中心",
       "appearances": 7,
       "lastSeen": "2026-12-21",
       "latestReason": "文化传媒+数据中心+国企改革",
-      "latestBoard": 1,
-      "latestSealTime": "09:40:54",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "电视广播",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "ai-infra",
@@ -64532,10 +64957,10 @@
       "appearances": 7,
       "lastSeen": "2026-12-21",
       "latestReason": "AI应用+算力+深圳国资",
-      "latestBoard": 1,
-      "latestSealTime": "09:39:03",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "计算机设",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "compute-service",
@@ -64556,10 +64981,10 @@
       "appearances": 7,
       "lastSeen": "2026-12-21",
       "latestReason": "算力租赁+广电5G+国企改革",
-      "latestBoard": 1,
-      "latestSealTime": "11:21:44",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "电视广播",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "compute-service"
@@ -64578,10 +65003,10 @@
       "appearances": 6,
       "lastSeen": "2026-12-21",
       "latestReason": "机器人概念",
-      "latestBoard": 1,
-      "latestSealTime": "14:48:35",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "专用设备",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics",
@@ -64602,10 +65027,10 @@
       "appearances": 6,
       "lastSeen": "2026-12-21",
       "latestReason": "创新药",
-      "latestBoard": 1,
-      "latestSealTime": "09:37:15",
-      "latestOpens": 2,
-      "industry": "化学制药",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "innovative-drug"
@@ -64618,38 +65043,16 @@
       ]
     },
     {
-      "code": "603777",
-      "name": "来伊份",
-      "primaryTheme": "新零售",
-      "appearances": 6,
-      "lastSeen": "2026-12-21",
-      "latestReason": "健康零食+IP经济+腾讯概念",
-      "latestBoard": 1,
-      "latestSealTime": "10:43:08",
-      "latestOpens": 0,
-      "industry": "休闲食品",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "new-retail"
-      ],
-      "themeNames": [
-        "新零售与黄金消费"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "600446",
       "name": "金证股份",
       "primaryTheme": "AI应用",
       "appearances": 5,
       "lastSeen": "2026-12-21",
       "latestReason": "AI智能体+数字人民币+亏损收窄",
-      "latestBoard": 1,
-      "latestSealTime": "14:37:23",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "IT服务Ⅱ",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "media-ai"
@@ -64668,10 +65071,10 @@
       "appearances": 5,
       "lastSeen": "2026-12-21",
       "latestReason": "数字货币+密码安全+商业航天",
-      "latestBoard": 1,
-      "latestSealTime": "09:30:54",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "软件开发",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "commercial-space"
@@ -64690,10 +65093,10 @@
       "appearances": 4,
       "lastSeen": "2026-12-21",
       "latestReason": "汽车零部件+人形机器人+一体压铸",
-      "latestBoard": 1,
-      "latestSealTime": "13:55:30",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "汽车零部",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics"
@@ -64712,10 +65115,10 @@
       "appearances": 4,
       "lastSeen": "2026-12-21",
       "latestReason": "麒麟OS+信创+国企改革",
-      "latestBoard": 1,
-      "latestSealTime": "09:44:45",
-      "latestOpens": 1,
-      "industry": "IT服务Ⅱ",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics"
@@ -64734,10 +65137,10 @@
       "appearances": 4,
       "lastSeen": "2026-12-21",
       "latestReason": "AI医疗概念+AI智能体+机器人概念",
-      "latestBoard": 1,
-      "latestSealTime": "10:05:40",
-      "latestOpens": 3,
-      "industry": "自动化设",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics",
@@ -64758,10 +65161,10 @@
       "appearances": 4,
       "lastSeen": "2026-12-21",
       "latestReason": "短剧游戏+IP文创+国企改革",
-      "latestBoard": 1,
-      "latestSealTime": "09:34:54",
-      "latestOpens": 1,
-      "industry": "广告营销",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "new-retail",
@@ -64782,10 +65185,10 @@
       "appearances": 4,
       "lastSeen": "2026-12-21",
       "latestReason": "软件服务+金融科技+数字人民币",
-      "latestBoard": 1,
-      "latestSealTime": "10:57:09",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "软件开发",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "media-ai"
@@ -64804,10 +65207,10 @@
       "appearances": 4,
       "lastSeen": "2026-12-21",
       "latestReason": "AI智能体+AI智能体+亏损收窄",
-      "latestBoard": 1,
-      "latestSealTime": "09:31:50",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "软件开发",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "media-ai"
@@ -64820,38 +65223,16 @@
       ]
     },
     {
-      "code": "603712",
-      "name": "七一二",
-      "primaryTheme": "商业航天",
-      "appearances": 4,
-      "lastSeen": "2026-12-21",
-      "latestReason": "商业航天",
-      "latestBoard": 1,
-      "latestSealTime": "10:18:31",
-      "latestOpens": 1,
-      "industry": "军工电子",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "commercial-space"
-      ],
-      "themeNames": [
-        "商业航天"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "600650",
       "name": "锦江在线",
       "primaryTheme": "无人驾驶",
       "appearances": 3,
       "lastSeen": "2026-12-21",
       "latestReason": "无人驾驶+上海国资改革",
-      "latestBoard": 1,
-      "latestSealTime": "09:32:04",
-      "latestOpens": 3,
-      "industry": "铁路公路",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "autonomous-driving"
@@ -64870,10 +65251,10 @@
       "appearances": 3,
       "lastSeen": "2026-12-21",
       "latestReason": "软件服务+一季报预增+AI安全",
-      "latestBoard": 1,
-      "latestSealTime": "09:51:21",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "软件开发",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics"
@@ -64892,10 +65273,10 @@
       "appearances": 3,
       "lastSeen": "2026-12-21",
       "latestReason": "阿里合作+算力租赁+软件服务",
-      "latestBoard": 1,
-      "latestSealTime": "09:44:57",
-      "latestOpens": 1,
-      "industry": "IT服务Ⅱ",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "compute-service",
@@ -64916,10 +65297,10 @@
       "appearances": 2,
       "lastSeen": "2026-12-21",
       "latestReason": "布局半导体检测 +电子市场+物业管理",
-      "latestBoard": 1,
-      "latestSealTime": "14:25:12",
+      "latestBoard": 0,
+      "latestSealTime": "",
       "latestOpens": 0,
-      "industry": "一般零售",
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "media-ai"
@@ -64932,38 +65313,16 @@
       ]
     },
     {
-      "code": "002482",
-      "name": "广田集团",
-      "primaryTheme": "装修装饰",
-      "appearances": 2,
-      "lastSeen": "2026-12-21",
-      "latestReason": "装修装饰+城市更新+国企改革",
-      "latestBoard": 1,
-      "latestSealTime": "09:30:00",
-      "latestOpens": 0,
-      "industry": "装修装饰",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "real-estate"
-      ],
-      "themeNames": [
-        "地产与基建"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "002139",
       "name": "拓邦股份",
       "primaryTheme": "机器人概念",
       "appearances": 1,
       "lastSeen": "2026-12-21",
       "latestReason": "机器人概念",
-      "latestBoard": 1,
-      "latestSealTime": "11:18:42",
-      "latestOpens": 1,
-      "industry": "消费电子",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics"
@@ -64982,16 +65341,38 @@
       "appearances": 1,
       "lastSeen": "2026-12-21",
       "latestReason": "机器人概念",
-      "latestBoard": 1,
-      "latestSealTime": "13:02:15",
-      "latestOpens": 3,
-      "industry": "通用设备",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "近期涨停样本",
       "themeIds": [
         "robotics"
       ],
       "themeNames": [
         "人形机器人"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "000796",
+      "name": "凯撒旅业",
+      "primaryTheme": "新零售",
+      "appearances": 3,
+      "lastSeen": "2026-12-18",
+      "latestReason": "新零售+国企改革",
+      "latestBoard": 3,
+      "latestSealTime": "09:30:12",
+      "latestOpens": 1,
+      "industry": "旅游及景",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "new-retail"
+      ],
+      "themeNames": [
+        "新零售与黄金消费"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -65005,7 +65386,7 @@
       "lastSeen": "2026-12-18",
       "latestReason": "半导体设备+芯慧联增资+工业杀菌剂提价",
       "latestBoard": 2,
-      "latestSealTime": "10:16:50",
+      "latestSealTime": "00:00:00",
       "latestOpens": 0,
       "industry": "农化制品",
       "evidence": "近期涨停样本",
@@ -65020,28 +65401,6 @@
         "光刻机与光学元件",
         "存储与先进封装",
         "半导体设备与芯片"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
-      "code": "000796",
-      "name": "凯撒旅业",
-      "primaryTheme": "新零售",
-      "appearances": 3,
-      "lastSeen": "2026-12-18",
-      "latestReason": "新零售+国企改革",
-      "latestBoard": 2,
-      "latestSealTime": "09:25:00",
-      "latestOpens": 0,
-      "industry": "旅游及景",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "new-retail"
-      ],
-      "themeNames": [
-        "新零售与黄金消费"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -65355,7 +65714,7 @@
     {
       "code": "002617",
       "name": "露笑科技",
-      "primaryTheme": "电网设备",
+      "primaryTheme": "算力",
       "appearances": 6,
       "lastSeen": "2026-12-18",
       "latestReason": "碳化硅衬底+12英寸突破+半导体材料",
@@ -65395,28 +65754,6 @@
       "themeNames": [
         "人形机器人",
         "AI算力基建"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
-      "code": "002642",
-      "name": "荣联科技",
-      "primaryTheme": "AI应用",
-      "appearances": 5,
-      "lastSeen": "2026-12-18",
-      "latestReason": "软件服务+AI应用+国企改革",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "media-ai"
-      ],
-      "themeNames": [
-        "AI应用与传媒"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -65491,39 +65828,13 @@
       ]
     },
     {
-      "code": "002724",
-      "name": "海洋王",
-      "primaryTheme": "光学光电",
-      "appearances": 13,
-      "lastSeen": "2026-12-17",
-      "latestReason": "光学光电+AI照明+工业照明",
-      "latestBoard": 3,
-      "latestSealTime": "09:58:24",
-      "latestOpens": 1,
-      "industry": "照明设备",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "ai-edge",
-        "media-ai",
-        "fusion"
-      ],
-      "themeNames": [
-        "AI端侧与智能终端",
-        "AI应用与传媒",
-        "可控核聚变"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "000573",
       "name": "粤宏远Ａ",
       "primaryTheme": "房地产开发",
       "appearances": 7,
       "lastSeen": "2026-12-17",
       "latestReason": "房地产开发+股权收购+精密传动",
-      "latestBoard": 3,
+      "latestBoard": 4,
       "latestSealTime": "09:25:00",
       "latestOpens": 0,
       "industry": "房地产开",
@@ -65605,6 +65916,32 @@
       ],
       "themeNames": [
         "新零售与黄金消费"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "002724",
+      "name": "海洋王",
+      "primaryTheme": "光学光电",
+      "appearances": 13,
+      "lastSeen": "2026-12-17",
+      "latestReason": "光学光电+AI照明+工业照明",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "ai-edge",
+        "media-ai",
+        "fusion"
+      ],
+      "themeNames": [
+        "AI端侧与智能终端",
+        "AI应用与传媒",
+        "可控核聚变"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -66078,33 +66415,6 @@
       ]
     },
     {
-      "code": "002045",
-      "name": "国光电器",
-      "primaryTheme": "PCB概念",
-      "appearances": 11,
-      "lastSeen": "2026-12-16",
-      "latestReason": "AI眼镜+智能音箱+PCB概念",
-      "latestBoard": 4,
-      "latestSealTime": "09:30:09",
-      "latestOpens": 18,
-      "industry": "消费电子",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "solid-state-battery",
-        "ai-edge",
-        "advanced-pcb"
-      ],
-      "themeNames": [
-        "固态电池",
-        "AI端侧与智能终端",
-        "高阶PCB"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本",
-        "产业核心候选"
-      ]
-    },
-    {
       "code": "603399",
       "name": "永杉锂业",
       "primaryTheme": "锂电池概念",
@@ -66248,6 +66558,33 @@
       ],
       "evidenceTypes": [
         "近期涨停样本"
+      ]
+    },
+    {
+      "code": "002045",
+      "name": "国光电器",
+      "primaryTheme": "PCB概念",
+      "appearances": 11,
+      "lastSeen": "2026-12-16",
+      "latestReason": "AI眼镜+智能音箱+PCB概念",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "solid-state-battery",
+        "ai-edge",
+        "advanced-pcb"
+      ],
+      "themeNames": [
+        "固态电池",
+        "AI端侧与智能终端",
+        "高阶PCB"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本",
+        "产业核心候选"
       ]
     },
     {
@@ -66486,30 +66823,6 @@
       ]
     },
     {
-      "code": "603196",
-      "name": "璞源材料",
-      "primaryTheme": "新零售",
-      "appearances": 4,
-      "lastSeen": "2026-12-16",
-      "latestReason": "新零售+PAA粘结剂+扭亏",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "solid-state-battery",
-        "new-retail"
-      ],
-      "themeNames": [
-        "固态电池",
-        "新零售与黄金消费"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "601777",
       "name": "千里科技",
       "primaryTheme": "无人驾驶",
@@ -66685,28 +66998,6 @@
       ],
       "themeNames": [
         "AI应用与传媒"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
-      "code": "603696",
-      "name": "安记食品",
-      "primaryTheme": "新零售",
-      "appearances": 10,
-      "lastSeen": "2026-12-11",
-      "latestReason": "大消费+调味品+一季报增长",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "new-retail"
-      ],
-      "themeNames": [
-        "新零售与黄金消费"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -68036,30 +68327,6 @@
       ]
     },
     {
-      "code": "603178",
-      "name": "圣龙股份",
-      "primaryTheme": "机器人概念",
-      "appearances": 10,
-      "lastSeen": "2026-12-08",
-      "latestReason": "机器人关节驱动+飞行汽车+泵类",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "autonomous-driving",
-        "robotics"
-      ],
-      "themeNames": [
-        "智能驾驶与FSD",
-        "人形机器人"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "001282",
       "name": "三联锻造",
       "primaryTheme": "人形机器人",
@@ -69317,10 +69584,10 @@
       "appearances": 0,
       "lastSeen": "2026-12-06",
       "latestReason": "加密货币暴跌！后量子密码PQC概念股持续引起关注",
-      "latestBoard": 1,
-      "latestSealTime": "09:31:31",
-      "latestOpens": 2,
-      "industry": "计算机设",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
       "evidence": "公开页线索",
       "themeIds": [
         "post-quantum"
@@ -69893,7 +70160,7 @@
     {
       "code": "600171",
       "name": "上海贝岭",
-      "primaryTheme": "存储芯片",
+      "primaryTheme": "光通信",
       "appearances": 3,
       "lastSeen": "2026-12-04",
       "latestReason": "智能电网",
@@ -71950,7 +72217,7 @@
     {
       "code": "300812",
       "name": "易天股份",
-      "primaryTheme": "先进封装",
+      "primaryTheme": "CPO概念",
       "appearances": 3,
       "lastSeen": "2026-11-20",
       "latestReason": "CPO概念+先进封装+扭亏",
@@ -72288,7 +72555,7 @@
     {
       "code": "601616",
       "name": "广电电气",
-      "primaryTheme": "电网设备",
+      "primaryTheme": "数据中心",
       "appearances": 7,
       "lastSeen": "2026-11-19",
       "latestReason": "电网设备+数据中心+出口",
@@ -73209,7 +73476,7 @@
     {
       "code": "300324",
       "name": "旋极信息",
-      "primaryTheme": "商业航天",
+      "primaryTheme": "算力",
       "appearances": 3,
       "lastSeen": "2026-11-18",
       "latestReason": "AI芯片+行业数据智能+可信大模型",
@@ -73280,7 +73547,7 @@
     {
       "code": "688757",
       "name": "胜科纳米",
-      "primaryTheme": "先进封装",
+      "primaryTheme": "CPO概念",
       "appearances": 2,
       "lastSeen": "2026-11-18",
       "latestReason": "半导体检测+CPO概念+先进封装",
@@ -75198,30 +75465,6 @@
       ]
     },
     {
-      "code": "300473",
-      "name": "德尔股份",
-      "primaryTheme": "固态电池",
-      "appearances": 1,
-      "lastSeen": "2026-11-11",
-      "latestReason": "机器人概念+固态电池+汽车零部件",
-      "latestBoard": 1,
-      "latestSealTime": "10:00:54",
-      "latestOpens": 1,
-      "industry": "汽车零部",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "robotics",
-        "solid-state-battery"
-      ],
-      "themeNames": [
-        "人形机器人",
-        "固态电池"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "002980",
       "name": "华盛昌",
       "primaryTheme": "CPO概念",
@@ -75708,7 +75951,7 @@
     {
       "code": "600135",
       "name": "乐凯胶片",
-      "primaryTheme": "商业航天",
+      "primaryTheme": "固态电池",
       "appearances": 8,
       "lastSeen": "2026-11-11",
       "latestReason": "TAC膜+锂电隔膜+航天系",
@@ -76298,6 +76541,30 @@
       ],
       "themeNames": [
         "储能系统"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "300473",
+      "name": "德尔股份",
+      "primaryTheme": "固态电池",
+      "appearances": 1,
+      "lastSeen": "2026-11-11",
+      "latestReason": "机器人概念+固态电池+汽车零部件",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "robotics",
+        "solid-state-battery"
+      ],
+      "themeNames": [
+        "人形机器人",
+        "固态电池"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -78528,7 +78795,7 @@
     {
       "code": "002922",
       "name": "伊戈尔",
-      "primaryTheme": "电网设备",
+      "primaryTheme": "数据中心",
       "appearances": 8,
       "lastSeen": "2026-11-05",
       "latestReason": "电网设备+数据中心+海外工厂",
@@ -78600,7 +78867,7 @@
     {
       "code": "603063",
       "name": "禾望电气",
-      "primaryTheme": "风电设备",
+      "primaryTheme": "储能",
       "appearances": 8,
       "lastSeen": "2026-11-05",
       "latestReason": "风电设备+储能+氢能",
@@ -79032,7 +79299,7 @@
     {
       "code": "688109",
       "name": "品茗科技",
-      "primaryTheme": "机器人概念",
+      "primaryTheme": "AI智能体",
       "appearances": 2,
       "lastSeen": "2026-11-05",
       "latestReason": "机器人概念+AI智能体",
@@ -79200,7 +79467,7 @@
     {
       "code": "603115",
       "name": "海星股份",
-      "primaryTheme": "储能",
+      "primaryTheme": "AI服务器",
       "appearances": 30,
       "lastSeen": "2026-11-04",
       "latestReason": "工业金属",
@@ -81330,7 +81597,7 @@
     {
       "code": "301513",
       "name": "尚水智能",
-      "primaryTheme": "锂电池概念",
+      "primaryTheme": "固态电池",
       "appearances": 4,
       "lastSeen": "2026-11-03",
       "latestReason": "固态电池设备+锂电智能装备+制浆龙头",
@@ -81508,7 +81775,7 @@
     {
       "code": "301487",
       "name": "盟固利",
-      "primaryTheme": "人形机器人",
+      "primaryTheme": "固态电池",
       "appearances": 1,
       "lastSeen": "2026-11-03",
       "latestReason": "人形机器人+三季报增长+固态电池",
@@ -81898,7 +82165,7 @@
     {
       "code": "000681",
       "name": "视觉中国",
-      "primaryTheme": "AI营销",
+      "primaryTheme": "AI智能体",
       "appearances": 7,
       "lastSeen": "2026-11-02",
       "latestReason": "AI营销+AI智能体+MiniMax上市",
@@ -83455,7 +83722,7 @@
     {
       "code": "300177",
       "name": "中海达",
-      "primaryTheme": "人形机器人",
+      "primaryTheme": "机器人概念",
       "appearances": 1,
       "lastSeen": "2026-10-29",
       "latestReason": "机器人概念+人形机器人+高精度导航",
@@ -83513,28 +83780,6 @@
       ],
       "themeNames": [
         "AI应用与传媒"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
-      "code": "301080",
-      "name": "百普赛斯",
-      "primaryTheme": "创新药",
-      "appearances": 3,
-      "lastSeen": "2026-10-28",
-      "latestReason": "创新药+AI蛋白质设计+CGT",
-      "latestBoard": 1,
-      "latestSealTime": "11:20:48",
-      "latestOpens": 0,
-      "industry": "生物制品",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "innovative-drug"
-      ],
-      "themeNames": [
-        "创新药"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -83845,28 +84090,6 @@
       ]
     },
     {
-      "code": "003026",
-      "name": "中晶科技",
-      "primaryTheme": "半导体",
-      "appearances": 6,
-      "lastSeen": "2026-10-28",
-      "latestReason": "半导体",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "semiconductor"
-      ],
-      "themeNames": [
-        "半导体设备与芯片"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "002265",
       "name": "建设工业",
       "primaryTheme": "机器人概念",
@@ -84112,7 +84335,7 @@
     {
       "code": "002534",
       "name": "西子洁能",
-      "primaryTheme": "储能",
+      "primaryTheme": "可控核聚变",
       "appearances": 4,
       "lastSeen": "2026-10-28",
       "latestReason": "算力储能+燃机锅炉+在手订单",
@@ -84272,6 +84495,28 @@
       ]
     },
     {
+      "code": "301080",
+      "name": "百普赛斯",
+      "primaryTheme": "创新药",
+      "appearances": 3,
+      "lastSeen": "2026-10-28",
+      "latestReason": "创新药+AI蛋白质设计+CGT",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "innovative-drug"
+      ],
+      "themeNames": [
+        "创新药"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
       "code": "688315",
       "name": "诺禾致源",
       "primaryTheme": "创新药",
@@ -84342,7 +84587,7 @@
     {
       "code": "002611",
       "name": "东方精工",
-      "primaryTheme": "人形机器人",
+      "primaryTheme": "可控核聚变",
       "appearances": 2,
       "lastSeen": "2026-10-28",
       "latestReason": "人形机器人+具身智能+可控核聚变",
@@ -84909,7 +85154,7 @@
     {
       "code": "300504",
       "name": "天邑股份",
-      "primaryTheme": "光纤概念",
+      "primaryTheme": "光通信",
       "appearances": 2,
       "lastSeen": "2026-10-27",
       "latestReason": "光纤概念+光通信+卫星通信",
@@ -85431,28 +85676,6 @@
       ]
     },
     {
-      "code": "300307",
-      "name": "慈星股份",
-      "primaryTheme": "机器人概念",
-      "appearances": 1,
-      "lastSeen": "2026-10-23",
-      "latestReason": "机器人概念+电子皮肤+针织机械",
-      "latestBoard": 1,
-      "latestSealTime": "09:34:48",
-      "latestOpens": 1,
-      "industry": "专用设备",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "robotics"
-      ],
-      "themeNames": [
-        "人形机器人"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "002354",
       "name": "天娱数科",
       "primaryTheme": "AI营销",
@@ -85603,28 +85826,6 @@
       "appearances": 5,
       "lastSeen": "2026-10-23",
       "latestReason": "AI眼镜+机器人+智能终端",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "robotics"
-      ],
-      "themeNames": [
-        "人形机器人"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
-      "code": "603677",
-      "name": "奇精机械",
-      "primaryTheme": "机器人概念",
-      "appearances": 5,
-      "lastSeen": "2026-10-23",
-      "latestReason": "机器人概念+国企改革+家电零部件",
       "latestBoard": 0,
       "latestSealTime": "",
       "latestOpens": 0,
@@ -85926,7 +86127,7 @@
     {
       "code": "300584",
       "name": "海辰药业",
-      "primaryTheme": "创新药",
+      "primaryTheme": "固态电池",
       "appearances": 2,
       "lastSeen": "2026-10-23",
       "latestReason": "创新药+固态电池+双主业",
@@ -86013,6 +86214,28 @@
       ],
       "themeNames": [
         "新零售与黄金消费"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "300307",
+      "name": "慈星股份",
+      "primaryTheme": "机器人概念",
+      "appearances": 1,
+      "lastSeen": "2026-10-23",
+      "latestReason": "机器人概念+电子皮肤+针织机械",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "robotics"
+      ],
+      "themeNames": [
+        "人形机器人"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -88372,7 +88595,7 @@
     {
       "code": "301025",
       "name": "读客文化",
-      "primaryTheme": "短剧游戏",
+      "primaryTheme": "文化传媒",
       "appearances": 3,
       "lastSeen": "2026-10-15",
       "latestReason": "即梦AI+短剧游戏+文化传媒",
@@ -91355,7 +91578,7 @@
     {
       "code": "601567",
       "name": "三星电气",
-      "primaryTheme": "电网设备",
+      "primaryTheme": "数据中心",
       "appearances": 3,
       "lastSeen": "2026-09-24",
       "latestReason": "智能电网+荷兰9.49订单+康复连锁",
@@ -93136,7 +93359,7 @@
     {
       "code": "600577",
       "name": "精达股份",
-      "primaryTheme": "人形机器人",
+      "primaryTheme": "数据中心",
       "appearances": 2,
       "lastSeen": "2026-09-18",
       "latestReason": "电磁线+人形机器人+数据中心",
@@ -94499,28 +94722,6 @@
       ]
     },
     {
-      "code": "002918",
-      "name": "蒙娜丽莎",
-      "primaryTheme": "数据中心",
-      "appearances": 6,
-      "lastSeen": "2026-09-14",
-      "latestReason": "装饰建材+先进陶瓷",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "ai-infra"
-      ],
-      "themeNames": [
-        "AI算力基建"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "300903",
       "name": "科翔股份",
       "primaryTheme": "PCB概念",
@@ -95024,7 +95225,7 @@
     {
       "code": "603650",
       "name": "彤程新材",
-      "primaryTheme": "光刻机",
+      "primaryTheme": "芯片",
       "appearances": 6,
       "lastSeen": "2026-09-09",
       "latestReason": "光刻机+芯片+国产替代",
@@ -96473,7 +96674,7 @@
     {
       "code": "301489",
       "name": "思泉新材",
-      "primaryTheme": "液冷服务器",
+      "primaryTheme": "消费电子",
       "appearances": 1,
       "lastSeen": "2026-09-03",
       "latestReason": "液冷服务器+算力散热+消费电子",
@@ -97164,7 +97365,7 @@
     {
       "code": "920223",
       "name": "荣亿精密",
-      "primaryTheme": "液冷服务器",
+      "primaryTheme": "PCB概念",
       "appearances": 1,
       "lastSeen": "2026-08-31",
       "latestReason": "PCB概念+液冷服务器+汽车零部件",
@@ -97819,32 +98020,6 @@
       ]
     },
     {
-      "code": "002366",
-      "name": "融发核电",
-      "primaryTheme": "可控核聚变",
-      "appearances": 6,
-      "lastSeen": "2026-08-26",
-      "latestReason": "可控核聚变+核电装备+国企改革",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "robotics",
-        "commercial-space",
-        "fusion"
-      ],
-      "themeNames": [
-        "人形机器人",
-        "商业航天",
-        "可控核聚变"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "600362",
       "name": "江西铜业",
       "primaryTheme": "锂电池概念",
@@ -98197,30 +98372,6 @@
       ],
       "themeNames": [
         "半导体材料"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
-      "code": "000795",
-      "name": "英洛华",
-      "primaryTheme": "人形机器人",
-      "appearances": 3,
-      "lastSeen": "2026-08-25",
-      "latestReason": "风电",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "robotics",
-        "wind-power"
-      ],
-      "themeNames": [
-        "人形机器人",
-        "风电与海风"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -99100,7 +99251,7 @@
     {
       "code": "688238",
       "name": "和元生物",
-      "primaryTheme": "医疗服务",
+      "primaryTheme": "创新药",
       "appearances": 2,
       "lastSeen": "2026-08-20",
       "latestReason": "细胞基因治疗CDMO+再生医学+AI制药",
@@ -101105,7 +101256,7 @@
     {
       "code": "002706",
       "name": "良信股份",
-      "primaryTheme": "电网设备",
+      "primaryTheme": "数据中心",
       "appearances": 5,
       "lastSeen": "2026-08-13",
       "latestReason": "储能",
@@ -102707,28 +102858,6 @@
       ]
     },
     {
-      "code": "000908",
-      "name": "石药景峰",
-      "primaryTheme": "创新药",
-      "appearances": 4,
-      "lastSeen": "2026-08-06",
-      "latestReason": "创新药+心脑血管+抗肿瘤",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "innovative-drug"
-      ],
-      "themeNames": [
-        "创新药"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "688693",
       "name": "锴威特",
       "primaryTheme": "半导体",
@@ -104132,7 +104261,7 @@
     {
       "code": "600588",
       "name": "用友网络",
-      "primaryTheme": "AI应用",
+      "primaryTheme": "AI智能体",
       "appearances": 4,
       "lastSeen": "2026-07-31",
       "latestReason": "AI智能体+AI应用+SaaS",
@@ -105084,7 +105213,7 @@
     {
       "code": "002602",
       "name": "世纪华通",
-      "primaryTheme": "AI应用",
+      "primaryTheme": "游戏",
       "appearances": 1,
       "lastSeen": "2026-07-29",
       "latestReason": "游戏+半年报预增+AI应用",
@@ -105244,7 +105373,7 @@
     {
       "code": "002158",
       "name": "汉钟精机",
-      "primaryTheme": "液冷服务器",
+      "primaryTheme": "芯片",
       "appearances": 6,
       "lastSeen": "2026-07-27",
       "latestReason": "磁悬浮压缩机+半导体真空泵+光伏真空泵",
@@ -105625,7 +105754,7 @@
     {
       "code": "300480",
       "name": "光力科技",
-      "primaryTheme": "先进封装",
+      "primaryTheme": "CPO概念",
       "appearances": 2,
       "lastSeen": "2026-07-24",
       "latestReason": "半导体封测+第三代半导体+订单满产",
@@ -105932,7 +106061,7 @@
     {
       "code": "300141",
       "name": "和顺电气",
-      "primaryTheme": "电网设备",
+      "primaryTheme": "商业航天",
       "appearances": 3,
       "lastSeen": "2026-07-23",
       "latestReason": "机器人概念",
@@ -105982,7 +106111,7 @@
     {
       "code": "688618",
       "name": "三旺通信",
-      "primaryTheme": "光纤概念",
+      "primaryTheme": "储能",
       "appearances": 3,
       "lastSeen": "2026-07-23",
       "latestReason": "工业互联+光纤概念+储能",
@@ -106884,7 +107013,7 @@
     {
       "code": "301369",
       "name": "联动科技",
-      "primaryTheme": "存储芯片",
+      "primaryTheme": "半导体",
       "appearances": 1,
       "lastSeen": "2026-07-21",
       "latestReason": "半导体+存储芯片+中报预增",
@@ -107048,7 +107177,7 @@
     {
       "code": "002857",
       "name": "三晖电气",
-      "primaryTheme": "电网设备",
+      "primaryTheme": "储能",
       "appearances": 4,
       "lastSeen": "2026-07-20",
       "latestReason": "电网设备+机器人概念+储能",
@@ -108822,7 +108951,7 @@
     {
       "code": "301202",
       "name": "朗威股份",
-      "primaryTheme": "液冷服务器",
+      "primaryTheme": "算力",
       "appearances": 1,
       "lastSeen": "2026-07-08",
       "latestReason": "液冷服务器+数据中心+算力",
@@ -109468,7 +109597,7 @@
     {
       "code": "300129",
       "name": "泰胜风能",
-      "primaryTheme": "风电设备",
+      "primaryTheme": "商业航天",
       "appearances": 2,
       "lastSeen": "2026-07-03",
       "latestReason": "风电设备+商业航天+广州国资",
@@ -109697,7 +109826,7 @@
     {
       "code": "920193",
       "name": "吉和昌",
-      "primaryTheme": "芯片",
+      "primaryTheme": "PCB概念",
       "appearances": 1,
       "lastSeen": "2026-07-03",
       "latestReason": "PCB概念+芯片+电解液",
@@ -110625,7 +110754,7 @@
     {
       "code": "300287",
       "name": "飞利信",
-      "primaryTheme": "算力租赁",
+      "primaryTheme": "CPO概念",
       "appearances": 1,
       "lastSeen": "2026-07-01",
       "latestReason": "机器人概念+CPO概念+算力租赁",
@@ -111312,7 +111441,7 @@
     {
       "code": "300671",
       "name": "富满微",
-      "primaryTheme": "存储芯片",
+      "primaryTheme": "半导体",
       "appearances": 1,
       "lastSeen": "2026-06-30",
       "latestReason": "半导体+存储芯片+中报预增",
@@ -112464,7 +112593,7 @@
     {
       "code": "300227",
       "name": "光韵达",
-      "primaryTheme": "光纤概念",
+      "primaryTheme": "PCB概念",
       "appearances": 1,
       "lastSeen": "2026-06-25",
       "latestReason": "光纤概念+PCB概念",
@@ -112888,7 +113017,7 @@
     {
       "code": "920662",
       "name": "方盛股份",
-      "primaryTheme": "液冷服务器",
+      "primaryTheme": "风电",
       "appearances": 1,
       "lastSeen": "2026-06-23",
       "latestReason": "液冷服务器+合作维谛技术+风电",
@@ -113203,28 +113332,6 @@
       ]
     },
     {
-      "code": "688131",
-      "name": "皓元医药",
-      "primaryTheme": "创新药",
-      "appearances": 1,
-      "lastSeen": "2026-06-18",
-      "latestReason": "创新药+CDMO+在手订单增长",
-      "latestBoard": 1,
-      "latestSealTime": "10:36:03",
-      "latestOpens": 2,
-      "industry": "医疗服务",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "innovative-drug"
-      ],
-      "themeNames": [
-        "创新药"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "603616",
       "name": "韩建河山",
       "primaryTheme": "水泥",
@@ -113356,6 +113463,28 @@
       ],
       "themeNames": [
         "人形机器人"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "688131",
+      "name": "皓元医药",
+      "primaryTheme": "创新药",
+      "appearances": 1,
+      "lastSeen": "2026-06-18",
+      "latestReason": "创新药+CDMO+在手订单增长",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "innovative-drug"
+      ],
+      "themeNames": [
+        "创新药"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -113816,7 +113945,7 @@
     {
       "code": "300964",
       "name": "本川智能",
-      "primaryTheme": "机器人概念",
+      "primaryTheme": "PCB概念",
       "appearances": 3,
       "lastSeen": "2026-06-16",
       "latestReason": "元器件",
@@ -114897,7 +115026,7 @@
     {
       "code": "600067",
       "name": "冠城新材",
-      "primaryTheme": "电网设备",
+      "primaryTheme": "人形机器人",
       "appearances": 1,
       "lastSeen": "2026-06-11",
       "latestReason": "电网设备+人形机器人+地产剥离",
@@ -115139,7 +115268,7 @@
     {
       "code": "300221",
       "name": "银禧科技",
-      "primaryTheme": "机器人概念",
+      "primaryTheme": "PCB概念",
       "appearances": 1,
       "lastSeen": "2026-06-09",
       "latestReason": "PCB概念+PPO树脂+机器人概念",
@@ -115567,28 +115696,6 @@
       ],
       "themeNames": [
         "地产与基建"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
-      "code": "002406",
-      "name": "远东传动",
-      "primaryTheme": "机器人概念",
-      "appearances": 3,
-      "lastSeen": "2026-06-05",
-      "latestReason": "汽车零部件+参股黄河信产+机器人",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "robotics"
-      ],
-      "themeNames": [
-        "人形机器人"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -116066,7 +116173,7 @@
     {
       "code": "688107",
       "name": "安路科技",
-      "primaryTheme": "人形机器人",
+      "primaryTheme": "数据中心",
       "appearances": 1,
       "lastSeen": "2026-06-01",
       "latestReason": "数据中心+人形机器人+FPGA芯片",
@@ -116443,7 +116550,7 @@
     {
       "code": "300975",
       "name": "商络电子",
-      "primaryTheme": "存储芯片",
+      "primaryTheme": "机器人概念",
       "appearances": 3,
       "lastSeen": "2026-05-28",
       "latestReason": "存储芯片+机器人概念+业绩预增",
@@ -116511,7 +116618,7 @@
     {
       "code": "688006",
       "name": "杭可科技",
-      "primaryTheme": "半导体设备",
+      "primaryTheme": "固态电池",
       "appearances": 1,
       "lastSeen": "2026-05-28",
       "latestReason": "固态电池+半导体设备+海外营收高增",
@@ -116771,7 +116878,7 @@
     {
       "code": "300576",
       "name": "容大感光",
-      "primaryTheme": "光刻机",
+      "primaryTheme": "PCB概念",
       "appearances": 1,
       "lastSeen": "2026-05-25",
       "latestReason": "光刻机+PCB概念+AI算力",
@@ -117344,7 +117451,7 @@
     {
       "code": "688663",
       "name": "新风光",
-      "primaryTheme": "电网设备",
+      "primaryTheme": "储能",
       "appearances": 1,
       "lastSeen": "2026-05-18",
       "latestReason": "电网设备+磁悬浮合作+储能",
@@ -117680,7 +117787,7 @@
     {
       "code": "300292",
       "name": "吴通控股",
-      "primaryTheme": "光纤概念",
+      "primaryTheme": "储能",
       "appearances": 1,
       "lastSeen": "2026-05-12",
       "latestReason": "光纤概念+储能+电信服务",
@@ -118031,7 +118138,7 @@
     {
       "code": "002091",
       "name": "江苏国泰",
-      "primaryTheme": "锂电池概念",
+      "primaryTheme": "固态电池",
       "appearances": 1,
       "lastSeen": "2026-05-08",
       "latestReason": "锂电池概念+固态电池+国企改革",
@@ -118297,7 +118404,7 @@
     {
       "code": "000338",
       "name": "潍柴动力",
-      "primaryTheme": "锂电池概念",
+      "primaryTheme": "数据中心",
       "appearances": 1,
       "lastSeen": "2026-05-06",
       "latestReason": "锂电池概念+订单需求饱满+数据中心",
@@ -119196,7 +119303,7 @@
     {
       "code": "000056",
       "name": "皇庭国际",
-      "primaryTheme": "新零售",
+      "primaryTheme": "固态电池",
       "appearances": 5,
       "lastSeen": "2026-04-21",
       "latestReason": "新零售+功率半导体+固态电池",
@@ -119673,7 +119780,7 @@
     {
       "code": "002060",
       "name": "广东建工",
-      "primaryTheme": "基础建设",
+      "primaryTheme": "储能",
       "appearances": 1,
       "lastSeen": "2026-04-15",
       "latestReason": "基础建设+储能+抽水蓄能",
@@ -119815,7 +119922,7 @@
     {
       "code": "000010",
       "name": "美丽生态",
-      "primaryTheme": "基础建设",
+      "primaryTheme": "算力",
       "appearances": 4,
       "lastSeen": "2026-04-13",
       "latestReason": "基础建设+园林绿化+算力",
@@ -119905,7 +120012,7 @@
     {
       "code": "603088",
       "name": "宁波精达",
-      "primaryTheme": "液冷服务器",
+      "primaryTheme": "机器人概念",
       "appearances": 3,
       "lastSeen": "2026-04-10",
       "latestReason": "液冷服务器+机器人概念+国企改革",
@@ -120334,7 +120441,7 @@
     {
       "code": "688226",
       "name": "威腾电气",
-      "primaryTheme": "电网设备",
+      "primaryTheme": "储能",
       "appearances": 1,
       "lastSeen": "2026-04-03",
       "latestReason": "电网设备+光模块+储能",
@@ -121163,7 +121270,7 @@
     {
       "code": "300317",
       "name": "珈伟新能",
-      "primaryTheme": "电力",
+      "primaryTheme": "风电",
       "appearances": 3,
       "lastSeen": "2026-03-19",
       "latestReason": "电站收购+光伏照明+国企改革",
@@ -121211,7 +121318,7 @@
     {
       "code": "301128",
       "name": "强瑞技术",
-      "primaryTheme": "液冷服务器",
+      "primaryTheme": "芯片",
       "appearances": 1,
       "lastSeen": "2026-03-18",
       "latestReason": "液冷服务器+机器人概念+芯片",
@@ -121647,7 +121754,7 @@
     {
       "code": "300232",
       "name": "洲明科技",
-      "primaryTheme": "机器人概念",
+      "primaryTheme": "AI智能体",
       "appearances": 1,
       "lastSeen": "2026-03-05",
       "latestReason": "MicroLED+AI智能体+机器人概念",
@@ -121740,7 +121847,7 @@
     {
       "code": "300880",
       "name": "迦南智能",
-      "primaryTheme": "电网设备",
+      "primaryTheme": "储能",
       "appearances": 1,
       "lastSeen": "2026-03-04",
       "latestReason": "电网设备+储能+充电桩",
@@ -121786,7 +121893,7 @@
     {
       "code": "920010",
       "name": "凯添燃气",
-      "primaryTheme": "锂电池概念",
+      "primaryTheme": "储能",
       "appearances": 1,
       "lastSeen": "2026-03-03",
       "latestReason": "天然气+储能+锂电池概念",
@@ -122988,7 +123095,7 @@
     {
       "code": "300689",
       "name": "澄天伟业",
-      "primaryTheme": "液冷服务器",
+      "primaryTheme": "芯片",
       "appearances": 1,
       "lastSeen": "2026-01-27",
       "latestReason": "液冷服务器+芯片+智能卡",
@@ -123004,28 +123111,6 @@
       "themeNames": [
         "AI算力基建",
         "存储与先进封装"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
-      "code": "300921",
-      "name": "南凌科技",
-      "primaryTheme": "AI智能体",
-      "appearances": 1,
-      "lastSeen": "2026-01-26",
-      "latestReason": "AI智能体",
-      "latestBoard": 1,
-      "latestSealTime": "14:46:54",
-      "latestOpens": 0,
-      "industry": "通信服务",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "media-ai"
-      ],
-      "themeNames": [
-        "AI应用与传媒"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -123082,6 +123167,28 @@
       "appearances": 1,
       "lastSeen": "2026-01-26",
       "latestReason": "尼帕病毒+AI智能体",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "300921",
+      "name": "南凌科技",
+      "primaryTheme": "AI智能体",
+      "appearances": 1,
+      "lastSeen": "2026-01-26",
+      "latestReason": "AI智能体",
       "latestBoard": 0,
       "latestSealTime": "",
       "latestOpens": 0,
@@ -123372,28 +123479,6 @@
       ],
       "themeNames": [
         "半导体设备与芯片"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
-      "code": "002662",
-      "name": "峰璟股份",
-      "primaryTheme": "锂电池概念",
-      "appearances": 1,
-      "lastSeen": "2026-01-21",
-      "latestReason": "汽车零部件+锂电池概念+中德合资",
-      "latestBoard": 0,
-      "latestSealTime": "",
-      "latestOpens": 0,
-      "industry": "",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "solid-state-battery"
-      ],
-      "themeNames": [
-        "固态电池"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -123923,7 +124008,7 @@
     {
       "code": "688080",
       "name": "映翰通",
-      "primaryTheme": "机器人概念",
+      "primaryTheme": "AI智能体",
       "appearances": 1,
       "lastSeen": "2026-01-14",
       "latestReason": "工业互联+AI智能体+机器人概念",
@@ -124329,28 +124414,6 @@
       ]
     },
     {
-      "code": "300229",
-      "name": "拓尔思",
-      "primaryTheme": "AI智能体",
-      "appearances": 1,
-      "lastSeen": "2026-01-12",
-      "latestReason": "AI智能体+全栈AI",
-      "latestBoard": 1,
-      "latestSealTime": "10:52:54",
-      "latestOpens": 0,
-      "industry": "软件开发",
-      "evidence": "近期涨停样本",
-      "themeIds": [
-        "media-ai"
-      ],
-      "themeNames": [
-        "AI应用与传媒"
-      ],
-      "evidenceTypes": [
-        "近期涨停样本"
-      ]
-    },
-    {
       "code": "300409",
       "name": "道氏技术",
       "primaryTheme": "人脑工程",
@@ -124490,6 +124553,28 @@
       ],
       "themeNames": [
         "新零售与黄金消费"
+      ],
+      "evidenceTypes": [
+        "近期涨停样本"
+      ]
+    },
+    {
+      "code": "300229",
+      "name": "拓尔思",
+      "primaryTheme": "AI智能体",
+      "appearances": 1,
+      "lastSeen": "2026-01-12",
+      "latestReason": "AI智能体+全栈AI",
+      "latestBoard": 0,
+      "latestSealTime": "",
+      "latestOpens": 0,
+      "industry": "",
+      "evidence": "近期涨停样本",
+      "themeIds": [
+        "media-ai"
+      ],
+      "themeNames": [
+        "AI应用与传媒"
       ],
       "evidenceTypes": [
         "近期涨停样本"
@@ -125172,7 +125257,7 @@
     {
       "code": "688125",
       "name": "安达智能",
-      "primaryTheme": "人形机器人",
+      "primaryTheme": "AI服务器",
       "appearances": 1,
       "lastSeen": "2026-01-07",
       "latestReason": "人形机器人+AI服务器+半导体",
@@ -125220,7 +125305,7 @@
     {
       "code": "301256",
       "name": "华融化学",
-      "primaryTheme": "光刻机",
+      "primaryTheme": "芯片",
       "appearances": 1,
       "lastSeen": "2026-01-07",
       "latestReason": "光刻机+芯片+氢氧化钾",
@@ -125295,7 +125380,7 @@
     {
       "code": "300331",
       "name": "苏大维格",
-      "primaryTheme": "光刻机",
+      "primaryTheme": "光学光电",
       "appearances": 1,
       "lastSeen": "2026-01-06",
       "latestReason": "光学光电+光刻机+微纳光学",
@@ -125461,7 +125546,7 @@
     {
       "code": "688416",
       "name": "恒烁股份",
-      "primaryTheme": "存储芯片",
+      "primaryTheme": "半导体",
       "appearances": 1,
       "lastSeen": "2026-01-05",
       "latestReason": "半导体+存储芯片+AI芯片",
@@ -125485,7 +125570,7 @@
     {
       "code": "300238",
       "name": "冠昊生物",
-      "primaryTheme": "创新药",
+      "primaryTheme": "医疗器械",
       "appearances": 1,
       "lastSeen": "2026-01-05",
       "latestReason": "人脑工程+医疗器械+创新药",

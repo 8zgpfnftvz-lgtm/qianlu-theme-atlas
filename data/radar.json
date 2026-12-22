@@ -1,116 +1,44 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T03:11:02+08:00",
-    "marketDate": "2026-12-21",
+    "generatedAt": "2026-12-23T00:08:08+08:00",
+    "marketDate": "2026-12-22",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
     "sourceWarning": ""
   },
   "newThemes": [
     {
-      "term": "量子科技",
-      "stockCount": 8,
-      "articleCount": 0,
-      "stocks": [
-        "吉大正元",
-        "格尔软件",
-        "信雅达",
-        "星光股份",
-        "声迅股份",
-        "神州信息",
-        "天融信",
-        "恒宝股份"
-      ],
-      "confidence": 88,
-      "state": "共识增强",
-      "sourceTitles": []
-    },
-    {
-      "term": "AI安全",
+      "term": "食品饮料",
       "stockCount": 3,
-      "articleCount": 1,
+      "articleCount": 0,
       "stocks": [
-        "三六零",
-        "中新赛克",
-        "启明星辰"
+        "良品铺子",
+        "安记食品",
+        "日辰股份"
       ],
-      "confidence": 55,
+      "confidence": 47,
       "state": "正在形成",
-      "sourceTitles": [
-        "AI安全与抗量子密码板块全景"
-      ]
+      "sourceTitles": []
     },
     {
-      "term": "数据安全",
-      "stockCount": 2,
-      "articleCount": 1,
-      "stocks": [
-        "中国软件",
-        "金证股份"
-      ],
-      "confidence": 42,
-      "state": "正在形成",
-      "sourceTitles": [
-        "数据安全的底座：容灾备份"
-      ]
-    },
-    {
-      "term": "电子皮肤",
-      "stockCount": 1,
-      "articleCount": 2,
-      "stocks": [
-        "鹿山新材"
-      ],
-      "confidence": 37,
-      "state": "正在形成",
-      "sourceTitles": [
-        "【织物电子皮肤催化】特斯拉招聘智能纺织品供应商，布局纺织物皮肤",
-        "❗️【天风电新】模塑科技更新：深度卡位T链注塑件，电子皮肤打开第二增长空间-1221"
-      ]
-    },
-    {
-      "term": "DeepSeek",
+      "term": "华为昇腾",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "浙大网新",
-        "九安医疗"
+        "荣联科技",
+        "远东传动"
       ],
       "confidence": 34,
       "state": "新线索",
       "sourceTitles": []
     },
     {
-      "term": "军工",
+      "term": "锂电池",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "七一二",
-        "航发科技"
-      ],
-      "confidence": 34,
-      "state": "新线索",
-      "sourceTitles": []
-    },
-    {
-      "term": "合成生物",
-      "stockCount": 2,
-      "articleCount": 0,
-      "stocks": [
-        "宁科生物",
-        "红太阳"
-      ],
-      "confidence": 34,
-      "state": "新线索",
-      "sourceTitles": []
-    },
-    {
-      "term": "数据采集",
-      "stockCount": 2,
-      "articleCount": 0,
-      "stocks": [
-        "力鼎光电",
-        "福莱新材"
+        "峰璟股份",
+        "璞源材料"
       ],
       "confidence": 34,
       "state": "新线索",
@@ -119,18 +47,36 @@
   ],
   "mysticThemes": [
     {
-      "term": "龙字辈",
-      "stockCount": 3,
+      "term": "华字辈",
+      "stockCount": 7,
       "articleCount": 1,
       "stocks": [
-        "龙版传媒",
-        "龙溪股份",
-        "安培龙"
+        "大庆华科",
+        "英洛华",
+        "北方华创",
+        "华胜天成",
+        "华大九天",
+        "华辰装备",
+        "4 华润双鹤"
       ],
-      "confidence": 55,
+      "confidence": 72,
       "state": "情绪映射",
       "sourceTitles": [
-        "宇信科技：金融IT加密安全龙头，明确定位为后量子密码迁移规划师和建设者"
+        "【华鑫汽车&机器人】灵巧手更新1222：北美CSP明显加大硬件采购力度，"
+      ]
+    },
+    {
+      "term": "北字辈",
+      "stockCount": 2,
+      "articleCount": 1,
+      "stocks": [
+        "北方稀土",
+        "北方华创"
+      ],
+      "confidence": 42,
+      "state": "情绪映射",
+      "sourceTitles": [
+        "【华鑫汽车&机器人】灵巧手更新1222：北美CSP明显加大硬件采购力度，"
       ]
     }
   ]
