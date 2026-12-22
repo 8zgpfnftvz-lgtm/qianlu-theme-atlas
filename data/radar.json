@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T00:08:08+08:00",
+    "generatedAt": "2026-12-23T00:56:52+08:00",
     "marketDate": "2026-12-22",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
@@ -48,7 +48,7 @@
   "mysticThemes": [
     {
       "term": "华字辈",
-      "stockCount": 7,
+      "stockCount": 6,
       "articleCount": 1,
       "stocks": [
         "大庆华科",
@@ -56,8 +56,7 @@
         "北方华创",
         "华胜天成",
         "华大九天",
-        "华辰装备",
-        "4 华润双鹤"
+        "华辰装备"
       ],
       "confidence": 72,
       "state": "情绪映射",
@@ -70,8 +69,8 @@
       "stockCount": 2,
       "articleCount": 1,
       "stocks": [
-        "北方稀土",
-        "北方华创"
+        "北方华创",
+        "北方稀土"
       ],
       "confidence": 42,
       "state": "情绪映射",
