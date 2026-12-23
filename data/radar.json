@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23T23:58:44+08:00",
+    "generatedAt": "2026-12-24T00:43:15+08:00",
     "marketDate": "2026-12-23",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
@@ -19,6 +19,20 @@
       "confidence": 47,
       "state": "正在形成",
       "sourceTitles": []
+    },
+    {
+      "term": "3D打印",
+      "stockCount": 1,
+      "articleCount": 2,
+      "stocks": [
+        "长江材料"
+      ],
+      "confidence": 37,
+      "state": "正在形成",
+      "sourceTitles": [
+        "行业调研｜3D打印：AI建模降低使用门槛，耗材需求高增",
+        "重视3D打印，Claude官号今日狂推3D打印，用自然语言即可3D建模，细节修改"
+      ]
     },
     {
       "term": "存储",
@@ -60,15 +74,14 @@
   "mysticThemes": [
     {
       "term": "东方系",
-      "stockCount": 4,
+      "stockCount": 3,
       "articleCount": 1,
       "stocks": [
         "东方海洋",
         "东方嘉盛",
-        "东方通信",
-        "1 东方海洋"
+        "东方通信"
       ],
-      "confidence": 68,
+      "confidence": 55,
       "state": "情绪映射",
       "sourceTitles": [
         "600776东方通信：电科系+东方+老妖+网安，重视重视重视！"
