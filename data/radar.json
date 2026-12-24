@@ -1,70 +1,44 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T00:43:15+08:00",
-    "marketDate": "2026-12-23",
+    "generatedAt": "2026-12-24T23:54:29+08:00",
+    "marketDate": "2026-12-24",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
     "sourceWarning": ""
   },
   "newThemes": [
     {
-      "term": "水产品",
+      "term": "量子科技",
       "stockCount": 3,
       "articleCount": 0,
       "stocks": [
-        "东方海洋",
-        "好当家",
-        "百洋股份"
+        "天融信",
+        "楚天龙",
+        "信雅达"
       ],
       "confidence": 47,
       "state": "正在形成",
       "sourceTitles": []
     },
     {
-      "term": "3D打印",
-      "stockCount": 1,
-      "articleCount": 2,
-      "stocks": [
-        "长江材料"
-      ],
-      "confidence": 37,
-      "state": "正在形成",
-      "sourceTitles": [
-        "行业调研｜3D打印：AI建模降低使用门槛，耗材需求高增",
-        "重视3D打印，Claude官号今日狂推3D打印，用自然语言即可3D建模，细节修改"
-      ]
-    },
-    {
-      "term": "存储",
+      "term": "专用设备",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "爱丽家居",
-        "迪生力"
+        "艾艾精工",
+        "中化装备"
       ],
       "confidence": 34,
       "state": "新线索",
       "sourceTitles": []
     },
     {
-      "term": "家电",
+      "term": "灵巧手",
       "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "嘉美包装",
-        "九阳股份"
-      ],
-      "confidence": 34,
-      "state": "新线索",
-      "sourceTitles": []
-    },
-    {
-      "term": "量子科技",
-      "stockCount": 2,
-      "articleCount": 0,
-      "stocks": [
-        "恒宝股份",
-        "东信和平"
+        "雷赛智能",
+        "征和工业"
       ],
       "confidence": 34,
       "state": "新线索",
@@ -73,18 +47,32 @@
   ],
   "mysticThemes": [
     {
-      "term": "东方系",
-      "stockCount": 3,
-      "articleCount": 1,
+      "term": "南字辈",
+      "stockCount": 2,
+      "articleCount": 2,
       "stocks": [
-        "东方海洋",
-        "东方嘉盛",
-        "东方通信"
+        "南方精工",
+        "南模生物"
       ],
-      "confidence": 55,
+      "confidence": 50,
       "state": "情绪映射",
       "sourceTitles": [
-        "600776东方通信：电科系+东方+老妖+网安，重视重视重视！"
+        "【官方合集】公社招聘new、文章排序、清朗行动、工分指南、站规、活动等",
+        "GPT-Ada机械臂催化落地：南方精工卡位RV轴承，智信精密嵌入思灵产线"
+      ]
+    },
+    {
+      "term": "华字辈",
+      "stockCount": 2,
+      "articleCount": 1,
+      "stocks": [
+        "华翔股份",
+        "大庆华科"
+      ],
+      "confidence": 42,
+      "state": "情绪映射",
+      "sourceTitles": [
+        "大涨148%，网安新分支，华尔街买爆打印机！"
       ]
     }
   ]
