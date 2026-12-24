@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24T23:54:29+08:00",
+    "generatedAt": "2026-12-25T00:37:02+08:00",
     "marketDate": "2026-12-24",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
@@ -48,13 +48,14 @@
   "mysticThemes": [
     {
       "term": "南字辈",
-      "stockCount": 2,
+      "stockCount": 3,
       "articleCount": 2,
       "stocks": [
+        "南模生物",
         "南方精工",
-        "南模生物"
+        "南天信息"
       ],
-      "confidence": 50,
+      "confidence": 63,
       "state": "情绪映射",
       "sourceTitles": [
         "【官方合集】公社招聘new、文章排序、清朗行动、工分指南、站规、活动等",
@@ -63,13 +64,14 @@
     },
     {
       "term": "华字辈",
-      "stockCount": 2,
+      "stockCount": 3,
       "articleCount": 1,
       "stocks": [
         "华翔股份",
-        "大庆华科"
+        "大庆华科",
+        "7 华润双鹤"
       ],
-      "confidence": 42,
+      "confidence": 55,
       "state": "情绪映射",
       "sourceTitles": [
         "大涨148%，网安新分支，华尔街买爆打印机！"
