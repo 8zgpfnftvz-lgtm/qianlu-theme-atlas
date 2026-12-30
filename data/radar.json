@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T01:23:17+08:00",
-    "marketDate": "2026-12-29",
+    "generatedAt": "2026-12-31T00:28:56+08:00",
+    "marketDate": "2026-12-30",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
     "sourceWarning": ""
@@ -10,65 +10,76 @@
     {
       "term": "网络安全",
       "stockCount": 5,
-      "articleCount": 3,
+      "articleCount": 5,
       "stocks": [
-        "星网锐捷",
-        "证通电子",
-        "恒为科技",
-        "航天信息",
-        "中国长城"
+        "榕基软件",
+        "电科数字",
+        "中安科",
+        "国安股份",
+        "科安达"
       ],
       "confidence": 88,
       "state": "共识增强",
       "sourceTitles": [
-        "【国信计算机】我们发布网安系列深度之二：AI重塑网络安全产业，行业新一轮增长周期有望开启，",
-        "网络交换机：网络安全第一道控制点。",
-        "上海点名AI网络安全！旗天科技，银行反黑产的“齐天大圣”"
+        "网络安全更新",
+        "国投智能：网络安全业务相对最纯的的三家央企之一",
+        "“国产排名第一 网络安全大模型” 登顶CyberSec-Eval"
       ]
     },
     {
-      "term": "数据安全",
-      "stockCount": 6,
+      "term": "中字头",
+      "stockCount": 5,
       "articleCount": 0,
       "stocks": [
-        "中新赛克",
-        "东方中科",
-        "启明星辰",
-        "深桑达Ａ",
-        "中科金财",
-        "新炬网络"
+        "中铝国际",
+        "中国海诚",
+        "中成股份",
+        "中南股份",
+        "中国一重"
       ],
-      "confidence": 86,
+      "confidence": 73,
       "state": "共识增强",
       "sourceTitles": []
     },
     {
-      "term": "量子科技",
-      "stockCount": 4,
+      "term": "装修家具",
+      "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "海能达",
-        "天奥电子",
-        "吉大正元",
-        "声迅股份"
+        "广田集团",
+        "法狮龙"
       ],
-      "confidence": 60,
-      "state": "共识增强",
+      "confidence": 34,
+      "state": "新线索",
       "sourceTitles": []
     },
     {
-      "term": "旅游",
-      "stockCount": 3,
+      "term": "金属钨",
+      "stockCount": 2,
       "articleCount": 0,
       "stocks": [
-        "西安饮食",
-        "曲江文旅",
-        "峨眉山Ａ"
+        "盛龙股份",
+        "章源钨业"
       ],
-      "confidence": 47,
-      "state": "正在形成",
+      "confidence": 34,
+      "state": "新线索",
       "sourceTitles": []
     }
   ],
-  "mysticThemes": []
+  "mysticThemes": [
+    {
+      "term": "南字辈",
+      "stockCount": 2,
+      "articleCount": 1,
+      "stocks": [
+        "中南股份",
+        "云南锗业"
+      ],
+      "confidence": 42,
+      "state": "情绪映射",
+      "sourceTitles": [
+        "【官方合集】公社招聘new、文章排序、清朗行动、工分指南、站规、活动等"
+      ]
+    }
+  ]
 }
