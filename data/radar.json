@@ -1,84 +1,128 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31T01:07:57+08:00",
-    "marketDate": "2026-12-30",
+    "generatedAt": "2027-01-01T00:43:20+08:00",
+    "marketDate": "2026-12-31",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
     "sourceWarning": ""
   },
   "newThemes": [
     {
-      "term": "网络安全",
-      "stockCount": 5,
-      "articleCount": 5,
+      "term": "数据安全",
+      "stockCount": 8,
+      "articleCount": 0,
       "stocks": [
-        "榕基软件",
-        "电科数字",
-        "中安科",
-        "国安股份",
-        "科安达"
+        "海量数据",
+        "京北方",
+        "航天发展",
+        "佳力图",
+        "延华智能",
+        "瑞斯康达",
+        "川大智胜",
+        "新炬网络"
+      ],
+      "confidence": 88,
+      "state": "共识增强",
+      "sourceTitles": []
+    },
+    {
+      "term": "网络安全",
+      "stockCount": 6,
+      "articleCount": 3,
+      "stocks": [
+        "证通电子",
+        "南天信息",
+        "紫光股份",
+        "三六零",
+        "用友网络",
+        "恒为科技"
       ],
       "confidence": 88,
       "state": "共识增强",
       "sourceTitles": [
-        "中孚信息：银行网络安全大动作来了，AI黑客攻击或催生新一轮安",
-        "国安股份：央企赋能网络安全自主可控的遗珠",
-        "“国产排名第一 网络安全大模型” 登顶CyberSec-Eval"
+        "容灾备份核心梳理 网络安全事件频发，数据灾备从最后一道保险升级为第一道防线",
+        "行业调研｜网络安全事件频发，数据灾备从最后一道保险升级为第一道防线",
+        "12月31日复盘笔记：网络安全/机器人/有色金属/华为/算力工程/AI短剧等"
       ]
     },
     {
-      "term": "中字头",
-      "stockCount": 5,
+      "term": "金属铜",
+      "stockCount": 6,
       "articleCount": 0,
       "stocks": [
-        "中铝国际",
-        "中国海诚",
-        "中成股份",
-        "中南股份",
-        "中国一重"
+        "金诚信",
+        "高争民爆",
+        "西部矿业",
+        "洛阳钼业",
+        "藏格矿业",
+        "北方铜业"
       ],
-      "confidence": 73,
+      "confidence": 86,
       "state": "共识增强",
       "sourceTitles": []
     },
     {
-      "term": "装修家具",
-      "stockCount": 2,
+      "term": "量子科技",
+      "stockCount": 4,
       "articleCount": 0,
       "stocks": [
-        "广田集团",
-        "法狮龙"
+        "信雅达",
+        "楚天龙",
+        "天融信",
+        "格尔软件"
       ],
-      "confidence": 34,
-      "state": "新线索",
+      "confidence": 60,
+      "state": "共识增强",
       "sourceTitles": []
     },
     {
-      "term": "金属钨",
+      "term": "短剧",
       "stockCount": 2,
-      "articleCount": 0,
+      "articleCount": 1,
       "stocks": [
-        "盛龙股份",
-        "章源钨业"
+        "慈文传媒",
+        "奥飞娱乐"
       ],
-      "confidence": 34,
-      "state": "新线索",
-      "sourceTitles": []
+      "confidence": 42,
+      "state": "正在形成",
+      "sourceTitles": [
+        "12月31日复盘笔记：网络安全/机器人/有色金属/华为/算力工程/AI短剧等"
+      ]
     }
   ],
   "mysticThemes": [
     {
-      "term": "南字辈",
-      "stockCount": 2,
+      "term": "华字辈",
+      "stockCount": 7,
       "articleCount": 1,
       "stocks": [
-        "中南股份",
-        "云南锗业"
+        "深中华A",
+        "华菱线缆",
+        "宁波华翔",
+        "延华智能",
+        "华大九天",
+        "1 华如科技",
+        "5 华润双鹤"
       ],
-      "confidence": 42,
+      "confidence": 72,
       "state": "情绪映射",
       "sourceTitles": [
-        "【官方合集】公社招聘new、文章排序、清朗行动、工分指南、站规、活动等"
+        "12月31日复盘笔记：网络安全/机器人/有色金属/华为/算力工程/AI短剧等"
+      ]
+    },
+    {
+      "term": "龙字辈",
+      "stockCount": 3,
+      "articleCount": 1,
+      "stocks": [
+        "楚天龙",
+        "龙蟠科技",
+        "盛龙股份"
+      ],
+      "confidence": 55,
+      "state": "情绪映射",
+      "sourceTitles": [
+        "新材料龙头，几个细分领域全球第一名，且全面日美国产替代，后面的主流"
       ]
     }
   ]
