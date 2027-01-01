@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T01:20:44+08:00",
+    "generatedAt": "2027-01-02T00:54:30+08:00",
     "marketDate": "2026-12-31",
     "jiuyanTitleCount": 20,
     "note": "新题材为自动聚类线索；玄学概念只表示名称或情绪映射，不代表公司业务。",
@@ -28,7 +28,7 @@
     {
       "term": "网络安全",
       "stockCount": 6,
-      "articleCount": 3,
+      "articleCount": 1,
       "stocks": [
         "证通电子",
         "南天信息",
@@ -40,9 +40,7 @@
       "confidence": 88,
       "state": "共识增强",
       "sourceTitles": [
-        "12月31日复盘笔记：网络安全/机器人/有色金属/华为/算力工程/AI短剧等",
-        "行业调研｜网络安全事件频发，数据灾备从最后一道保险升级为第一道防线",
-        "容灾备份核心梳理 网络安全事件频发，数据灾备从最后一道保险升级为第一道防线"
+        "行业调研｜网络安全事件频发，数据灾备从最后一道保险升级为第一道防线"
       ]
     },
     {
@@ -78,51 +76,101 @@
     {
       "term": "短剧",
       "stockCount": 2,
-      "articleCount": 1,
+      "articleCount": 0,
       "stocks": [
         "慈文传媒",
         "奥飞娱乐"
       ],
-      "confidence": 42,
-      "state": "正在形成",
-      "sourceTitles": [
-        "12月31日复盘笔记：网络安全/机器人/有色金属/华为/算力工程/AI短剧等"
-      ]
+      "confidence": 34,
+      "state": "新线索",
+      "sourceTitles": []
     }
   ],
   "mysticThemes": [
     {
       "term": "华字辈",
-      "stockCount": 7,
-      "articleCount": 1,
+      "stockCount": 5,
+      "articleCount": 0,
       "stocks": [
         "深中华A",
         "华菱线缆",
         "宁波华翔",
         "延华智能",
-        "华大九天",
-        "1 华如科技",
-        "5 华润双鹤"
+        "4 华润双鹤"
       ],
       "confidence": 72,
       "state": "情绪映射",
       "sourceTitles": [
-        "12月31日复盘笔记：网络安全/机器人/有色金属/华为/算力工程/AI短剧等"
+        "安字辈才是最佳网安？",
+        "后量子密码迁移不炒玄学：订单先落在芯片、证书、链路改造"
+      ]
+    },
+    {
+      "term": "北字辈",
+      "stockCount": 3,
+      "articleCount": 0,
+      "stocks": [
+        "京北方",
+        "常山北明",
+        "北方铜业"
+      ],
+      "confidence": 47,
+      "state": "情绪映射",
+      "sourceTitles": [
+        "安字辈才是最佳网安？",
+        "后量子密码迁移不炒玄学：订单先落在芯片、证书、链路改造"
+      ]
+    },
+    {
+      "term": "西字辈",
+      "stockCount": 2,
+      "articleCount": 0,
+      "stocks": [
+        "西部矿业",
+        "江西铜业"
+      ],
+      "confidence": 34,
+      "state": "情绪映射",
+      "sourceTitles": [
+        "安字辈才是最佳网安？",
+        "后量子密码迁移不炒玄学：订单先落在芯片、证书、链路改造"
       ]
     },
     {
       "term": "龙字辈",
-      "stockCount": 3,
-      "articleCount": 1,
+      "stockCount": 2,
+      "articleCount": 0,
       "stocks": [
         "楚天龙",
-        "龙蟠科技",
-        "盛龙股份"
+        "安培龙"
       ],
-      "confidence": 55,
+      "confidence": 34,
       "state": "情绪映射",
       "sourceTitles": [
-        "新材料龙头，几个细分领域全球第一名，且全面日美国产替代，后面的主流"
+        "安字辈才是最佳网安？",
+        "后量子密码迁移不炒玄学：订单先落在芯片、证书、链路改造"
+      ]
+    },
+    {
+      "term": "字辈",
+      "stockCount": 0,
+      "articleCount": 1,
+      "stocks": [],
+      "confidence": 28,
+      "state": "情绪映射",
+      "sourceTitles": [
+        "安字辈才是最佳网安？"
+      ]
+    },
+    {
+      "term": "玄学",
+      "stockCount": 0,
+      "articleCount": 1,
+      "stocks": [],
+      "confidence": 28,
+      "state": "情绪映射",
+      "sourceTitles": [
+        "后量子密码迁移不炒玄学：订单先落在芯片、证书、链路改造"
       ]
     }
   ]
